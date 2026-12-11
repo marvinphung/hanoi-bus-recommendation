@@ -19,6 +19,8 @@ Giảng viên hướng dẫn Trần Đình Khang
 
 ## Chạy bằng Docker Compose
 
+**Bản demo chạy ngay sau khi clone, không cần API key, tệp khóa hay tệp `.env`.** Docker Compose đã có cấu hình mặc định cho bản đồ OpenStreetMap, tìm địa điểm bằng Photon và hai cơ sở dữ liệu SQLite.
+
 Cài Docker có Compose, mở terminal và chạy
 
 ```bash
@@ -28,7 +30,18 @@ docker compose up -d --build
 docker compose ps
 ```
 
-Khi dịch vụ báo healthy, mở [trang chủ](http://localhost:8000). Hai tệp SQLite đã có sẵn. Lần dựng đầu cần mạng để tải ảnh Python. Nếu cổng 8000 đang bận, đặt HANOIBUS_PORT trong tệp .env theo .env.example. Dừng bằng `docker compose down`.
+Khi dịch vụ báo healthy, mở [trang chủ](http://localhost:8000). Hai tệp SQLite đã có sẵn. Lần dựng đầu cần mạng để tải ảnh Python. Dừng bằng `docker compose down`.
+
+### Tạo tệp môi trường khi cần đổi cấu hình
+
+Nếu cổng 8000 đang bận hoặc cần đổi dịch vụ bản đồ, hãy sao chép [tệp mẫu](.env.example) trong thư mục chứa `docker-compose.yml`. Bỏ qua bước sao chép nếu đã có `.env`.
+
+- Linux hoặc macOS dùng `cp .env.example .env`.
+- Windows PowerShell dùng `Copy-Item .env.example .env`.
+
+Ví dụ, sửa dòng đầu trong `.env` thành `HANOIBUS_PORT=8080`, lưu tệp rồi chạy `docker compose up -d`. Mở [localhost trên cổng 8080](http://localhost:8080) khi dịch vụ báo healthy.
+
+Có thể giữ nguyên các biến còn lại. `HANOIBUS_TILE_URL` và `HANOIBUS_TILE_ATTRIBUTION` đặt địa chỉ và dòng ghi nguồn bản đồ. `HANOIBUS_GEOCODER` đặt địa chỉ tra cứu địa điểm. `HANOIBUS_DISPLAY_DETOUR_RATIO` điều chỉnh cách chọn hành trình hiển thị. Trình duyệt nhận được URL bản đồ, vì vậy tránh đặt khóa bí mật trong URL này.
 
 ## Ba ca sử dụng
 
