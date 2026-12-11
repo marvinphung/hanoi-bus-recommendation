@@ -1,10 +1,10 @@
-# IT4341 · Nhóm 4 · V4 (rút gọn)
+# IT4341 · Nhóm 4 · Bản nộp cuối cùng
 
 Trên Overleaf chọn Upload Project và chọn ZIP nguồn. Đặt main.tex làm tài liệu chính, chọn pdfLaTeX và Recompile from scratch. Để biên dịch cục bộ, chạy ba lần tại thư mục chứa main.tex.
 
     pdflatex -interaction=nonstopmode -halt-on-error main.tex
 
-Sáu chương c1.tex đến c6.tex sử dụng hình đã kết xuất sẵn. Tài liệu tham khảo nằm cuối c6.tex. Bản đồ © OpenStreetMap contributors, ODbL 1.0. Lịch GTFS © World Bank Group, CC BY 4.0.
+Sáu chương c1.tex đến c6.tex sử dụng hình đã kết xuất sẵn. Bản đồ © OpenStreetMap contributors, ODbL 1.0. Lịch GTFS © World Bank Group, CC BY 4.0.
 
 ## Tái lập trong bản clone
 

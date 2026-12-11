@@ -1,15 +1,26 @@
-\chapter{Kết luận}
-Hệ thống kết hợp định tuyến đa tiêu chí theo vòng, lọc Pareto tùy chọn và TOPSIS để đề xuất lộ trình theo ưu tiên hành khách. Thử nghiệm Bách khoa -- Đại học Công nghệ cho thấy trọng số cân bằng chọn tuyến 26, còn chỉ ưu tiên thời gian chọn $25\to32$, tiết kiệm khoảng 104 giây với chi phí tăng 9.000 đồng.
+\chapter{Kết quả đạt được và kết luận}
+\section{Kết quả đạt được}
+Nhóm đã xây dựng ứng dụng web giúp hành khách tìm và so sánh các lộ trình xe buýt tại Hà Nội. Khi chọn một phương án trong danh sách, hành khách có thể theo dõi đường đi trên bản đồ và xem thời gian dự kiến, tiền vé, quãng đường đi bộ cùng số lần chuyển tuyến.
 
-Hệ thống còn giới hạn nhãn tìm kiếm, không xét ngoại lệ ngày lễ và dùng lịch năm 2018 cùng giá vé, đường đi bộ ước lượng. Cần cập nhật dữ liệu và kiểm chứng thực địa trước khi sử dụng để chỉ dẫn thực tế.
+Năm hành trình dưới đây cùng khởi hành lúc 07:30 ngày 12/06/2018 theo lịch dữ liệu của hệ thống. Nhóm chọn bộ trọng số cân bằng và tắt lọc Pareto để hiển thị nhiều lựa chọn.
+\newcommand{\anhketqua}[2]{%
+  \par\begingroup\centering\captionsetup{type=figure,justification=centering}
+  \includegraphics[width=\linewidth]{figures/demo/ket_qua_#1.png}\par
+  \caption{#2}\label{fig:kq_#1}\par\endgroup}
+\medskip
+\anhketqua{hust_uet}{Bách khoa đến Đại học Công nghệ, ĐHQGHN (144 Xuân Thủy)\protect\\ Tuyến 26 — 43,8 phút, 7.000 đồng, đi bộ 541 m}
+\clearpage
+\anhketqua{hust_ho_tay}{Bách khoa đến Hồ Tây (đường Thanh Niên)\protect\\ Tuyến 32 và 45 — 35,6 phút, 14.000 đồng, đi bộ 792 m}
+\vfill
+\anhketqua{hust_ho_guom}{Bách khoa đến Hồ Hoàn Kiếm\protect\\ Tuyến 08A — 22,7 phút, 7.000 đồng, đi bộ 884 m}
+\clearpage
+\anhketqua{hust_my_dinh}{Bách khoa đến Bến xe Mỹ Đình\protect\\ Tuyến 21B — 43,6 phút, 7.000 đồng, đi bộ 346 m}
+\vfill
+\anhketqua{giap_bat_cau_giay}{Bến xe Giáp Bát đến Công viên Cầu Giấy\protect\\ Tuyến 16 — 52,9 phút, 7.000 đồng, đi bộ 533 m}
+\clearpage
+\section{Kết luận}
+Hệ thống giúp hành khách lựa chọn lộ trình xe buýt theo nhu cầu di chuyển. Thuật toán tìm đường theo vòng sinh các hành trình khả thi theo lịch xe và các ràng buộc của hành khách. Khi người dùng bật bộ lọc Pareto, hệ thống loại các phương án bị phương án khác vượt trội.
 
-\begingroup\let\chapter\section
-\begin{thebibliography}{9}
-\bibitem{tdk12} Trần Đình Khang, \textit{Hệ trợ giúp quyết định}, học liệu Chương 1--2: Nhập môn; Ra quyết định và môi trường ra quyết định.
-\bibitem{tdk3} Trần Đình Khang, \textit{Hệ trợ giúp quyết định}, học liệu Chương 3: Mô hình hóa và các phương pháp quyết định đa thuộc tính.
-\bibitem{topsis-course} Tài liệu học phần \textit{Ví dụ phương pháp TOPSIS}, bảng tính chuẩn hóa, trọng số, nghiệm lý tưởng và xếp hạng.
-\bibitem{gtfs} World Bank Group. \textit{Hanoi, Vietnam -- General Transit Feed Specification (GTFS)}, bộ 0038236. Lịch năm 2018, công bố 12/06/2020, CC BY 4.0. Bản sáng và giữa ngày được thu thập qua bản sao ngày 08/12/2026 theo hồ sơ nguồn. \url{https://datacatalog.worldbank.org/search/dataset/0038236/hanoi-vietnam-general-transit-feed-specification-gtfs}.
-\bibitem{osm} \copyright\ OpenStreetMap contributors. Mạng đường Hà Nội, bản lưu ngày 18/05/2026, ODbL 1.0. Nền bản đồ minh họa truy cập ngày 11/12/2026. \url{https://www.openstreetmap.org/copyright}.
-\bibitem{fare} UBND thành phố Hà Nội. Biểu giá vé năm 2014 theo Quyết định 18/2014/QĐ-UBND, dẫn lại qua nguồn tổng hợp trong hồ sơ dữ liệu. \url{https://hoatieu.vn/phap-luat/gia-ve-xe-bus-ha-noi-210942}. Hồ sơ không ghi ngày truy cập nguồn này.
-\end{thebibliography}
-\endgroup
+TOPSIS xếp hạng các hành trình theo thời gian di chuyển, số lần chuyển tuyến, quãng đường đi bộ và chi phí vé. Hành khách có thể đổi trọng số để cân nhắc việc đi nhanh hơn, đi bộ ít hơn hoặc tiết kiệm chi phí. Nhóm đã triển khai ứng dụng web bằng Docker.
+
+Lịch xe thuộc năm 2018, chưa xét ngoại lệ ngày lễ. Giá vé và quãng đường đi bộ còn dựa trên ước lượng. Việc giới hạn số nhãn tại mỗi điểm dừng có thể khiến thuật toán bỏ sót hành trình khả thi. Vì vậy, cần cập nhật dữ liệu và kiểm chứng thực địa trước khi dùng hệ thống để chỉ dẫn đi lại.

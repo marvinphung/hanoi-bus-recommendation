@@ -15,7 +15,7 @@ Giảng viên hướng dẫn Trần Đình Khang
 
 ## Báo cáo nộp cuối cùng
 
-[Bản PDF rút gọn, 20 trang](reports/academic_report/Bao_cao_IT4341_Nhom4_RUT_GON.pdf) · [Tải ZIP Overleaf](reports/academic_report/Bao_cao_IT4341_Nhom4_Overleaf_RUT_GON.zip) · [Mã nguồn LaTeX](reports/academic_report/main.tex)
+[Bản PDF chính thức, 23 trang](reports/academic_report/Bao_cao_IT4341_Nhom4_FINAL.pdf) · [Tải ZIP Overleaf](reports/academic_report/Bao_cao_IT4341_Nhom4_Overleaf_FINAL.zip) · [Mã nguồn LaTeX](reports/academic_report/main.tex)
 
 ## Chạy bằng Docker Compose
 

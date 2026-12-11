@@ -36,7 +36,7 @@ Tìm trạm theo khoảng cách $d$. Đoạn đi bộ đầu/cuối ước lư�
 \mathrm{ThoiGianDiBo}=\frac{\mathrm{KhoangCachDiBo}}{60\,\mathrm{VanTocDiBo}} .
 \end{equation}
 
-Chuyển trạm dùng khoảng cách và thời gian trong \code{KET_NOI_DI_BO}, mỗi cạnh tối đa 500 m. Trong 114.854 cạnh, 80.772 được ước lượng theo đường OSM \cite{osm}; 34.066 cạnh gần và 16 cạnh dự phòng dùng hệ số $1{,}3$ trên khoảng cách thẳng. Các giá trị chưa được kiểm chứng ngoài thực địa.
+Chuyển trạm dùng khoảng cách và thời gian trong \code{KET_NOI_DI_BO}, mỗi cạnh tối đa 500 m. Trong 114.854 cạnh, 80.772 được ước lượng theo đường OSM; 34.066 cạnh gần và 16 cạnh dự phòng dùng hệ số $1{,}3$ trên khoảng cách thẳng. Các giá trị chưa được kiểm chứng ngoài thực địa.
 
 \subsection{Giãn cách và thời gian trên xe}
 Với các giờ khởi hành $t_1,\ldots,t_n$ (giây, đã sắp xếp) trên cùng hướng và khung giờ, khi $n\ge2$:
@@ -78,7 +78,7 @@ Gọi $a$ là giờ đến trạm, $p$ là giờ xe rời trạm lên, $b$ là g
 Không dùng nửa giãn cách khi có lịch chuyến. Nếu lỡ chuyến cuối, dừng nhánh; các mốc sau 24 giờ vẫn tính trên trục ngày dịch vụ.
 
 \subsection{Giá vé theo lượt}
-Với $\mathrm{LoaiVe}=\texttt{VE\_LUOT}$, tra $\mathrm{GiaVe}$ trong \code{BANG_GIA_VE}. Giá lịch sử \cite{fare} theo chiều dài ước lượng hướng dài nhất: dưới 25 km là 7.000 đồng, từ 25 đến dưới 30 km là 8.000 đồng, từ 30 km là 9.000 đồng. Không xét vé tháng. Tổng hợp tiêu chí theo Mục 2.4, đổi các thời lượng về phút.
+Với $\mathrm{LoaiVe}=\texttt{VE\_LUOT}$, tra $\mathrm{GiaVe}$ trong \code{BANG_GIA_VE}. Giá lịch sử theo chiều dài ước lượng hướng dài nhất: dưới 25 km là 7.000 đồng, từ 25 đến dưới 30 km là 8.000 đồng, từ 30 km là 9.000 đồng. Không xét vé tháng. Tổng hợp tiêu chí theo Mục 2.4, đổi các thời lượng về phút.
 
 \section{Thuật toán tìm lộ trình}
 Thuật toán lan truyền nhãn đa tiêu chí theo vòng; vòng $r$ tương ứng $r$ lượt lên xe. Nhãn lưu giờ đến, quãng đi bộ, tiền vé, nhãn cha và chặng vừa đi.
@@ -110,7 +110,7 @@ P=\{a\in F:\nexists b\in F\text{ trội }a\},\qquad
 Pareto chỉ xét tập đã sinh, không bảo đảm biên tối ưu toàn cục.
 
 \section{Phương pháp TOPSIS}\label{pp:topsis}
-Phương pháp TOPSIS đánh giá mức gần nghiệm tốt và xa nghiệm xấu \cite{tdk3,topsis-course}. Lập ma trận quyết định $M$ gồm các hàng $g(A_i)$ của $\mathcal{R}$. Với bốn mức ưu tiên hữu hạn $u_j\geq0$ và $u_*=\max_j u_j>0$, chuẩn hóa thành $W=(w_1,w_2,w_3,w_4)$ theo
+Phương pháp TOPSIS đánh giá mức gần nghiệm tốt và xa nghiệm xấu. Lập ma trận quyết định $M$ gồm các hàng $g(A_i)$ của $\mathcal{R}$. Với bốn mức ưu tiên hữu hạn $u_j\geq0$ và $u_*=\max_j u_j>0$, chuẩn hóa thành $W=(w_1,w_2,w_3,w_4)$ theo
 \begin{equation}
 w_j=\frac{u_j/u_*}{\sum_{k=1}^4 u_k/u_*},\qquad
 b_j=\sqrt{\sum_i M_{ij}^2},\qquad
