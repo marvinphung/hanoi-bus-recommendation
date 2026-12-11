@@ -1,4 +1,4 @@
-# IT4341 · Nhóm 4 · V3
+# IT4341 · Nhóm 4 · V4 (rút gọn)
 
 Trên Overleaf chọn Upload Project và chọn ZIP nguồn. Đặt main.tex làm tài liệu chính, chọn pdfLaTeX và Recompile from scratch. Để biên dịch cục bộ, chạy ba lần tại thư mục chứa main.tex.
 
@@ -17,3 +17,7 @@ Từ gốc dự án chạy docker compose up -d --build rồi đợi dịch vụ
     python scripts/check_topsis.py
 
 Ảnh sử dụng zoom Chromium 150% qua chrome.tabs.setZoom. Vùng cắt giữ nguyên độ phân giải gốc. Kết quả thực nghiệm lưu trong evidence. Các script chỉ phục vụ tái lập, không cần chạy khi biên dịch.
+
+## Bản rút gọn
+
+Giữ nguyên nội dung học thuật, số liệu thực nghiệm, schema 12 bảng và ERD của V3; rút gọn diễn giải, bỏ ảnh trùng thông tin, sắp lại các trang. Ảnh demo còn lại lấy từ V3, không chạy lại ứng dụng trong lần biên tập này.

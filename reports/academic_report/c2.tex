@@ -1,6 +1,6 @@
 \chapter{Mô hình hóa bài toán}
 \section{Mô hình hóa mạng lưới xe buýt}
-Trong $G=(V,E)$, đỉnh $s$ biểu diễn trạng thái ở trạm, còn $(h,k)$ là trạng thái trên xe tại vị trí $k$ của hướng $h$. Chỉ số $k$ phân biệt cả những lần cùng một hướng đi qua cùng một trạm. Hình~\ref{fig:doi-xe} minh họa vì sao hai trạm gần nhau vẫn cần một liên kết đi bộ khi đổi xe.
+Mạng xe buýt là đồ thị có hướng $G=(V,E)$. Đỉnh $s$ là trạng thái tại trạm; $(h,k)$ là trạng thái trên xe ở vị trí $k$ của hướng $h$, kể cả khi hướng đi qua một trạm nhiều lần. Các cạnh gồm đi bộ, lên xe, đi xe và xuống xe.
 \begin{figure}[H]\centering
 \begin{tikzpicture}[x=1cm,y=1cm,>=stealth,font=\small,
 tram/.style={draw,circle,minimum size=8mm},xe/.style={draw,rounded corners,fill=blue!7,minimum width=15mm,minimum height=8mm}]
@@ -8,10 +8,10 @@ tram/.style={draw,circle,minimum size=8mm},xe/.style={draw,rounded corners,fill=
 \node[tram] (b) at (3.5,0) {$s_2$};
 \node[tram] (c) at (7,0) {$s_3$};
 \node[tram] (d) at (10.5,0) {$s_4$};
-\node[xe] (e) at (0,1.6) {$(h,1)$};
-\node[xe] (f) at (3.5,1.6) {$(h,2)$};
-\node[xe] (g) at (7,1.6) {$(h',1)$};
-\node[xe] (i) at (10.5,1.6) {$(h',2)$};
+\node[xe] (e) at (0,1.15) {$(h,1)$};
+\node[xe] (f) at (3.5,1.15) {$(h,2)$};
+\node[xe] (g) at (7,1.15) {$(h',1)$};
+\node[xe] (i) at (10.5,1.15) {$(h',2)$};
 \draw[->] (a)--node[left]{Lên} (e);
 \draw[->] (e)--node[above]{Đi xe} (f);
 \draw[->] (f)--node[right]{Xuống} (b);
@@ -20,26 +20,25 @@ tram/.style={draw,circle,minimum size=8mm},xe/.style={draw,rounded corners,fill=
 \draw[->] (g)--node[above]{Đi xe} (i);
 \draw[->] (i)--node[right]{Xuống} (d);
 \end{tikzpicture}
-\caption{Một lần chuyển giữa hai hướng tuyến, minh họa theo thứ tự di chuyển.}\label{fig:doi-xe}
+\caption{Mô hình chuyển giữa hai hướng tuyến}\label{fig:doi-xe}
 \end{figure}
-Đồ thị có 6.864 mã trạm và 6.864 vị trí trên 204 hướng, tức 13.728 đỉnh. Có $6.864-204=6.660$ chặng đi xe liên tiếp, 6.660 vị trí lên xe (trừ cuối hướng), 6.660 vị trí xuống xe (trừ đầu hướng) và 114.854 liên kết đi bộ có hướng. Các thao tác lên, xuống được thực hiện ngầm khi quét lịch. Nhiều bản ghi thời gian cho cùng một chặng chỉ thay đổi trọng số theo giờ.
+Đồ thị có 13.728 đỉnh (6.864 trạm và 6.864 vị trí trên 204 hướng), 6.660 cạnh đi xe, 6.660 cạnh lên xe, 6.660 cạnh xuống xe và 114.854 cạnh đi bộ. Thao tác lên, xuống được thực hiện ngầm khi quét lịch.
 
 \section{Biến quyết định}
-Gọi $A=\{A_1,\ldots,A_m\}$ là các hành trình được sinh, $F$ là tập khả thi sau loại trùng, $\mathcal{R}$ là tập đưa vào xếp hạng và $H\subseteq \mathcal{R}$ là tập hiển thị ban đầu.
-Nếu $\mathcal{R}\ne\varnothing$, đặt $x_i=1$ khi chọn $A_i\in \mathcal{R}$ và $x_i=0$ nếu bỏ qua. Các tổng sau lấy trên $A_i\in \mathcal{R}$.
+Gọi $A$ là tập hành trình sinh được, $F$ là tập khả thi sau loại trùng, $\mathcal R$ là tập xếp hạng và $H\subseteq\mathcal R$ là tập hiển thị. Với $A_i\in\mathcal R$, đặt $x_i=1$ nếu chọn $A_i$, $x_i=0$ nếu không chọn.
 \section{Biến môi trường}
-\begin{table}[H]\centering\small
+\begin{table}[H]\centering\small\renewcommand{\arraystretch}{1.05}
 \caption{Thông tin được sử dụng khi sinh hành trình}
 \begin{tabularx}{\linewidth}{@{}llX@{}}\toprule
 Đại lượng & Đơn vị & Ý nghĩa và nguồn xác định\\\midrule
-$G$ & đỉnh, cạnh & Thứ tự trạm theo hướng và kết nối đi bộ.\\
-$\mathrm{GianCach}$ & phút & Khoảng cách thời gian giữa hai chuyến, theo khung.\\
-$\mathrm{ThoiGianChang}$ & phút & Thời gian tới trạm kế tiếp, tra theo hướng và khung.\\
-$\mathrm{GioTaiTram}$ & giây & Giờ đến, rời trạm tính từ đầu ngày dịch vụ.\\
-$\mathrm{GiaVe}$ & đồng & Giá lượt theo tuyến, lấy từ bảng giá.\\
-$\mathrm{KhoangCachDiBo}$ & m & Độ dài đoạn nối với trạm hoặc giữa hai trạm.\\
-$\mathrm{TrangThaiTuyen}$ & 0/1 & Có lịch phục vụ vào ngày đang xét.\\
-$\mathrm{KhaThi}_i$ & 0/1 & Tính được từ lịch, liên kết và điều kiện nối chuyến.\\\bottomrule
+$G$ & đỉnh, cạnh & Mạng trạm, hướng và cạnh đi bộ.\\
+$\mathrm{GianCach}$ & phút & Khoảng thời gian giữa hai chuyến.\\
+$\mathrm{ThoiGianChang}$ & phút & Thời gian đi tới trạm kế tiếp.\\
+$\mathrm{GioTaiTram}$ & giây & Giờ đến, rời trạm từ đầu ngày.\\
+$\mathrm{GiaVe}$ & đồng & Giá vé lượt theo tuyến.\\
+$\mathrm{KhoangCachDiBo}$ & m & Độ dài đoạn đi bộ.\\
+$\mathrm{TrangThaiTuyen}$ & 0/1 & Có lịch phục vụ vào ngày xét.\\
+$\mathrm{KhaThi}_i$ & 0/1 & Khả thi theo lịch và liên kết.\\\bottomrule
 \end{tabularx}
 \end{table}
 Vận tốc đi bộ thuộc mô hình. Hành khách đặt giới hạn và trọng số.
@@ -54,8 +53,8 @@ C_i =\sum_{u=1}^{\mathrm{SoLuotLenXe}_i}\mathrm{GiaVe}_{iu}.
 \end{align}
 Thời gian chờ bắt đầu sau đệm chuyển tuyến. Mỗi lượt lên xe phát sinh một vé.
 
-\clearpage\section{Hàm mục tiêu}
-Gọi $q_i$ là điểm TOPSIS của hành trình $A_i$ trong tập $\mathcal{R}$, tính theo trọng số của hành khách như Mục~\ref{pp:topsis}. Khi tập này khác rỗng, đề xuất là nghiệm của
+\section{Hàm mục tiêu}
+Với $q_i$ là điểm TOPSIS (Mục~\ref{pp:topsis}), hàm mục tiêu trên tập $\mathcal R\ne\varnothing$ là
 \begin{equation}
 \max Z=\sum_{i:A_i\in\mathcal R}q_i x_i.
 \end{equation}
@@ -65,4 +64,4 @@ Gọi $q_i$ là điểm TOPSIS của hành trình $A_i$ trong tập $\mathcal{R}
  \sum_i T_ix_i&\leq T_{\max}, &\sum_i N_ix_i&\leq N_{\max},\\
  \sum_i D_ix_i&\leq D_{\max}, &\sum_i C_ix_i&\leq C_{\max}.
 \end{align}
-Hai trạm tiếp cận phải nằm trong bán kính tra cứu ở hai đầu tương ứng. Mọi chặng phải nối được, đúng hướng, đúng thứ tự trạm và kịp chuyến. Với $\mathcal{R}=\varnothing$, không áp dụng điều kiện chọn một.
+Các tổng xét trên $A_i\in\mathcal R$. Trạm tiếp cận phải trong bán kính tìm kiếm; các chặng liên thông, đúng hướng, đúng thứ tự và kịp chuyến. Nếu $\mathcal R=\varnothing$, trả về không có hành trình.

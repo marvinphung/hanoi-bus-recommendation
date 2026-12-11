@@ -1,26 +1,26 @@
 \chapter{Cơ sở dữ liệu}
 \section{Tổng quan cơ sở dữ liệu}
-Tệp SQLite lịch sử gồm 12 bảng. Mạng có 102 tuyến, 204 hướng và 6.864 điểm dừng. Một tuyến có thể phục vụ nhiều trạm và một trạm có thể đón nhiều tuyến. Cặp (MA\_HUONG, THU\_TU) phân biệt các lần xe qua cùng một trạm trên một hướng.
+SQLite gồm 12 bảng: 102 tuyến, 204 hướng và 6.864 điểm dừng. Vị trí trạm được xác định bởi cặp (MA\_HUONG, THU\_TU).
 
 \section{Cấu trúc các bảng dữ liệu}
-Trong mỗi khung, PK là khóa chính, FK là khóa ngoại và UQ là ràng buộc duy nhất. Các trường có cùng mã khóa trong một bảng tạo thành một tổ hợp. Ví dụ, số hiệu tuyến chỉ duy nhất trong từng không gian mã.
+PK: khóa chính; FK: khóa ngoại; UQ: duy nhất. Các trường cùng mã khóa tạo thành một tổ hợp.
 \par\smallskip\noindent \raisebox{-\height}{\includegraphics[width=.472\linewidth]{figures/schema/TUYEN_DUONG.pdf}}\hfill \raisebox{-\height}{\includegraphics[width=.472\linewidth]{figures/schema/HUONG_TUYEN.pdf}}
 \par\smallskip\noindent \raisebox{-\height}{\includegraphics[width=.472\linewidth]{figures/schema/DIEM_DUNG.pdf}}\hfill \raisebox{-\height}{\includegraphics[width=.472\linewidth]{figures/schema/DIEM_DUNG_THEO_HUONG.pdf}}
 
 \clearpage
-\noindent\textbf{Lịch phục vụ.} Mỗi chuyến gắn với một hướng và một lịch tuần. Khi tra giờ tại trạm, hệ thống lấy mã chuyến và thứ tự dừng để xác định giờ đến, giờ đi theo giây kể từ đầu ngày dịch vụ. Lịch theo khung giờ cung cấp giãn cách để ước lượng các lượt bổ sung. Giá vé được tra theo tuyến và loại vé khi lên xe.
+\noindent\textbf{Lịch phục vụ.} Chuyến xe gắn với hướng và lịch tuần; giờ dừng tính bằng giây từ đầu ngày dịch vụ. Giãn cách dùng cho chuyến bổ sung, giá vé tra theo tuyến.
 \par\smallskip\noindent \raisebox{-\height}{\includegraphics[width=.472\linewidth]{figures/schema/KHUNG_GIO.pdf}}\hfill \raisebox{-\height}{\includegraphics[width=.472\linewidth]{figures/schema/LICH_DICH_VU.pdf}}
 \par\smallskip\noindent \raisebox{-\height}{\includegraphics[width=.472\linewidth]{figures/schema/LICH_HOAT_DONG.pdf}}\hfill \raisebox{-\height}{\includegraphics[width=.472\linewidth]{figures/schema/CHUYEN_XE.pdf}}
 \par\smallskip\noindent \raisebox{-\height}{\includegraphics[width=.472\linewidth]{figures/schema/GIO_DUNG_CHUYEN.pdf}}\hfill \raisebox{-\height}{\includegraphics[width=.472\linewidth]{figures/schema/BANG_GIA_VE.pdf}}
 
 \clearpage
-\noindent\textbf{Chặng xe và đi bộ.} Mạng có 6.660 chặng xe theo thứ tự dừng. Với 5 khung giờ, bảng thời gian có 33.300 dòng. Liên kết đi bộ có hướng, cho phép khoảng cách bằng 0 giữa hai mã trạm khác nhau nếu trùng tọa độ.
+\noindent\textbf{Chặng xe và đi bộ.} Có 6.660 chặng theo 5 khung giờ và các liên kết đi bộ có hướng (có thể bằng 0 nếu hai trạm trùng tọa độ).
 \par\smallskip\noindent \raisebox{-\height}{\includegraphics[width=1\linewidth]{figures/schema/THOI_GIAN_CHANG.pdf}}
 \par\smallskip\noindent \raisebox{-\height}{\includegraphics[width=1\linewidth]{figures/schema/KET_NOI_DI_BO.pdf}}
 
-\par\noindent\textbf{Đối chiếu giờ dừng.} Bảng GIO\_DUNG\_CHUYEN chỉ tham chiếu trực tiếp đến CHUYEN\_XE. Nhóm kiểm tra từng thứ tự dừng qua hướng của chuyến. Phép đối chiếu này giúp phát hiện giờ dừng thiếu hoặc sai vị trí mà khóa ngoại tới chuyến không thể kiểm tra.
+\par\noindent\textbf{Đối chiếu giờ dừng.} GIO\_DUNG\_CHUYEN chỉ có FK tới CHUYEN\_XE; thứ tự dừng được kiểm tra qua hướng của chuyến.
 \section{Sơ đồ thực thể liên kết}
-Hình~\ref{fig:erdtong} mô tả 16 quan hệ khóa ngoại. Hai khóa ghép của THOI\_GIAN\_CHANG đều tham chiếu cặp (MA\_HUONG, THU\_TU) của DIEM\_DUNG\_THEO\_HUONG. Vị trí cuối bằng vị trí đầu cộng một. Hai khóa của KET\_NOI\_DI\_BO lại tham chiếu hai mã trạm, với vai trò điểm đầu và điểm cuối riêng.
+ERD có 16 quan hệ FK. Hai FK ghép của THOI\_GIAN\_CHANG tham chiếu (MA\_HUONG, THU\_TU) của DIEM\_DUNG\_THEO\_HUONG (thứ tự cuối = đầu + 1); KET\_NOI\_DI\_BO có hai FK riêng tới DIEM\_DUNG.
 \begin{landscape}
 \begin{figure}[p]\centering
 \includegraphics[width=\linewidth,height=.90\textwidth,keepaspectratio]{figures/diagrams/erd_tong_the.pdf}

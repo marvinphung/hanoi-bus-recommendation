@@ -1,6 +1,6 @@
 \chapter{Ca sử dụng}
 \section{Tác nhân và phạm vi}
-Hành khách tìm đường rồi điều chỉnh ưu tiên hoặc so sánh các chặng của từng phương án như Hình~\ref{uc}.
+Tác nhân chính là hành khách, thực hiện ba ca sử dụng trong Hình~\ref{uc}.
 \section{Sơ đồ ca sử dụng}
 \begin{figure}[H]\centering
 \begin{tikzpicture}[font=\small]
@@ -15,33 +15,21 @@ Hành khách tìm đường rồi điều chỉnh ưu tiên hoặc so sánh các
 \caption{Ba ca sử dụng của hành khách}\label{uc}
 \end{figure}
 \section{Đặc tả các ca sử dụng}
-\textbf{UC-01. Tìm kiếm và đề xuất hành trình.} Hành khách chọn hai vị trí, giờ đi, lịch và các giới hạn. Hệ thống tìm đường, tính điểm rồi hiển thị các lựa chọn trên bản đồ. Nếu thiếu trạm trong bán kính hoặc hết chuyến, hệ thống nêu lý do và giữ nguyên điều kiện để hành khách điều chỉnh.
-
-\textbf{UC-02. Điều chỉnh mức độ ưu tiên.} Khi đã có kết quả, hành khách đổi trọng số hoặc bật, tắt lọc Pareto. Tổng trọng số phải dương. Hệ thống tính lại thứ hạng và cập nhật bản đồ. Nếu bộ lọc loại lựa chọn cũ, giao diện chọn phương án đứng đầu.
-
-\textbf{UC-03. Xem chi tiết và so sánh hành trình.} Khi có ít nhất một kết quả, hành khách chọn thẻ để xem trạm lên xuống, thời gian chờ và giá vé. Chọn thẻ khác để so sánh mà vẫn giữ thứ hạng. Nếu chỉ có một lựa chọn, hành khách chỉ xem được chi tiết.
-\newcommand{\anhTN}[3]{\begin{figure}[H]\centering
-\includegraphics[width=#1\linewidth,height=.35\textheight,keepaspectratio]{figures/demo/#2.png}
-\caption{#3}\label{fig:#2}\end{figure}}
-\clearpage
+\begin{table}[H]\centering\small
+\caption{Đặc tả các ca sử dụng}
+\begin{tabularx}{\linewidth}{@{}lYYY@{}}\toprule
+Mã & Đầu vào / điều kiện & Xử lý & Kết quả / ngoại lệ\\\midrule
+UC-01 & Điểm đi, đến, giờ đi, trọng số và giới hạn. & Tìm hành trình, lọc và xếp hạng. & Danh sách lộ trình hoặc lý do không có kết quả.\\
+UC-02 & Có kết quả; trọng số mới có tổng dương hoặc đổi Pareto. & Tính lại tập xếp hạng và TOPSIS. & Đề xuất mới; chọn hạng nhất nếu lựa chọn cũ bị loại.\\
+UC-03 & Có ít nhất một hành trình. & Chọn thẻ, xem các chặng và so sánh. & Trạm, thời gian, chi phí; nếu chỉ có một phương án thì xem chi tiết.\\\bottomrule
+\end{tabularx}
+\end{table}
 \section{Thực hiện UC-01 và kết quả}
-Nhóm chạy ứng dụng bằng Docker và truy cập qua Chromium tại \url{http://localhost:8000}.
-Ba ca cùng xuất phát lúc 07:30 ngày dịch vụ 12/06/2018, từ khuôn viên
-Đại học Bách khoa Hà Nội, 1 Đại Cồ Việt $(21{,}005527;\,105{,}843540)$,
-đến nhà E3, Trường Đại học Công nghệ, 144 Xuân Thủy
-$(21{,}038260;\,105{,}782700)$. Hai tọa độ biểu diễn địa điểm trong
-khuôn viên, không xác định chính xác cổng vào.
+Thử nghiệm Docker: Đại học Bách khoa Hà Nội $(21{,}005527;105{,}843540)$ đến nhà E3, Đại học Công nghệ -- ĐHQGHN (144 Xuân Thủy) $(21{,}038260;105{,}782700)$, lúc 07:30 ngày 12/06/2018 (tọa độ trong khuôn viên).
 
-Lịch lai kết hợp chuyến nguồn và chuyến ước lượng. Bán kính tìm trạm là
-600~m, giới hạn đi bộ 1\,600~m, chuyển tuyến hai lần, chi phí 35\,000~đồng
-và thời lượng 180~phút. Cấu hình gốc dùng $W=(0{,}40;0{,}20;0{,}25;0{,}15)$
-theo thứ tự $T,N,D,C$, tắt lọc Pareto.
-Các ca sau chỉ thay đổi yếu tố được nêu riêng.
+Dùng lịch lai, bán kính 600 m, đi bộ tối đa 1.600 m, tối đa 2 lần chuyển, 35.000 đồng và 180 phút. Trọng số cân bằng $W=(0{,}40;0{,}20;0{,}25;0{,}15)$ theo $T,N,D,C$; tắt Pareto.
 
-Có 90 điểm dừng gần nơi đi và 69 gần nơi đến. Sau ba vòng, cả 316
-lượt ghép chặng cuối đều đạt ràng buộc. Con số này không tính các nhãn
-bị loại sớm. Loại hai biến thể gần trùng còn 314 hành trình thuộc
-138 chuỗi tuyến. Bảng~\ref{tab:the} sắp theo vị trí thẻ, khác thứ hạng trên toàn tập.
+90 trạm gần điểm đi, 69 gần đích. Ba vòng sinh 316 lượt hoàn tất đạt ràng buộc; loại trùng còn 314 hành trình, 138 chuỗi tuyến (chưa tính nhãn bị loại sớm). Bảng~\ref{tab:the} theo thứ tự thẻ.
 \begin{table}[H]\centering\small
 \caption{Sáu thẻ đầu tiên khi tắt Pareto}\label{tab:the}
 \begin{tabular}{clrrrrrr}\toprule
@@ -53,25 +41,14 @@ A4&32&47,07&0&545,09&7\,000&0,96042&2\\
 A5&$21\mathrm{B}\to26$&43,80&1&540,97&14\,000&0,81802&6\\
 A6&35A&61,60&0&788,33&7\,000&0,81451&7\\\bottomrule
 \end{tabular}\end{table}
-\clearpage
+Tuyến 26 trội tuyến 32: cùng giá vé, nhanh hơn 3,27 phút, đi bộ ít hơn 4,12 m.
 \begin{figure}[H]\centering
-\includegraphics[width=.9\linewidth]{figures/demo/ban_do.png}
-\caption{Hành trình tuyến 26 từ Bách khoa đến Đại học Công nghệ trên nền OpenStreetMap}\label{fig:uc01_tim_lo_trinh}
+\includegraphics[width=.69\linewidth,height=.36\textheight,keepaspectratio]{figures/demo/ban_do.png}
+\caption{Lộ trình đề xuất tuyến 26 trên nền OpenStreetMap}\label{fig:uc01_tim_lo_trinh}
 \end{figure}
-Hình~\ref{fig:uc01_tim_lo_trinh} cho thấy tuyến 26 được đề xuất.
-Tuyến 32 cũng đi thẳng với cùng giá vé, nhưng lâu hơn 3,27 phút và
-phải đi bộ thêm 4,12~m. Vì thế A4 bị A1 trội và biến mất khi bật lọc.
-\begin{figure}[H]\centering
-\includegraphics[width=.92\linewidth]{figures/demo/so_vong_focus.png}
-\caption{Số vòng tìm kiếm và số ứng viên ở bước sinh hành trình}
-\end{figure}
-\clearpage
 \section{Thực hiện UC-02 và kết quả}
 \subsection{Điều chỉnh trọng số}
-Tắt lọc và đối chiếu mã hành trình cho thấy cả bốn cấu hình cùng xếp hạng
-314 lựa chọn. A1 có bộ tiêu chí $(43{,}80;0;540{,}97;7000)$, A2 có
-$(42{,}07;1;545{,}09;16000)$. Bảng~\ref{tab:weights} theo dõi đúng hai
-hành trình này, kể cả khi thay đổi vị trí trên màn hình.
+Giữ nguyên 314 ứng viên, đổi trọng số và theo dõi hai hành trình A1, A2.
 \begin{table}[H]\centering\small
 \caption{Điểm và hạng khi đổi trọng số, theo thứ tự $T,N,D,C$}\label{tab:weights}
 \begin{tabular}{llrrrr}\toprule
@@ -81,17 +58,13 @@ Cân bằng&40/20/25/15&0,98493&1&0,81149&9\\
 Ưu tiên ít đi bộ&10/10/75/5&0,98341&1&0,92210&9\\
 Chỉ thời gian&100/0/0/0&0,98318&3&1,00000&1\\\bottomrule
 \end{tabular}\end{table}
-Với 90\% cho thời gian, lợi thế không chuyển xe và giá thấp vẫn
-giúp A1 đứng đầu. Khi ba trọng số còn lại bằng 0, A2 và
-$25\to90\to32$ đều đạt $q=1$. Hệ thống đặt A2 trước vì chỉ chuyển
-một lần thay vì hai. Hình~\ref{fig:uc02_chi_thoi_gian} thể hiện thay đổi
-so với Hình~\ref{fig:uc01_tim_lo_trinh}.
+Ưu tiên thời gian 90\% vẫn chọn A1. Với 100\% thời gian, A2 và $25\to90\to32$ cùng đạt $q=1$; A2 đứng đầu do ít chuyển tuyến hơn.
 \begin{figure}[H]\centering
 \includegraphics[width=.455\linewidth,height=.36\textheight,keepaspectratio]{figures/demo/uc02_chi_thoi_gian_focus.png}\hspace{4mm}
 \includegraphics[width=.455\linewidth,height=.36\textheight,keepaspectratio]{figures/demo/pareto_tat_focus.png}
 \caption{Chỉ ưu tiên thời gian (trái) và ưu tiên cân bằng (phải)}\label{fig:uc02_chi_thoi_gian}\end{figure}
 
-\clearpage
+
 \subsection{Bật và tắt lọc Pareto}
 \begin{table}[H]\centering\small
 \caption{Hai chế độ lọc trên cùng tập hành trình khả thi}
@@ -102,20 +75,10 @@ Không bị trội / bị trội &5 / 309&5 / 309\\
 Đưa vào TOPSIS / số chuỗi còn lại &314 / 138&5 / 5\\
 Thẻ hiển thị ban đầu / tuyến đề xuất &6 / 26&5 / 26\\\bottomrule
 \end{tabular}\end{table}
-Khi tắt lọc, hệ thống vẫn tính quan hệ trội để giải thích kết quả. Việc loại 309 phương án
-làm thay đổi chuẩn cột và hai nghiệm lý tưởng. Vì vậy không thể suy ra
-chất lượng tuyến 26 giảm chỉ vì điểm đổi từ 0,98493 xuống 0,97112.
+Tắt lọc vẫn xác định biên Pareto để giải thích. Khi loại 309 phương án, TOPSIS phải tính lại; điểm giữa hai tập không so sánh trực tiếp.
 
-\begin{figure}[H]\centering
-\includegraphics[height=.50\textheight]{figures/demo/pareto_bat_focus.png}
-\caption{Năm hành trình khi bật lọc Pareto}\label{fig:pareto_bat_focus}
-\end{figure}
-\clearpage
 \subsection{Kiểm tra TOPSIS trên toàn bộ năm phương án sau lọc}
-Các hàng từ trên xuống ứng với $26$, $25\to32$, $26\to26$,
-$31\to38\to32$, $26\to18\to49$. Trường hợp $26\to26$ đổi chuyến
-cùng số tuyến để giảm đi bộ. Bốn cột lần lượt là phút, lần, mét và đồng.
-Các số chỉ được làm tròn khi trình bày.
+Ví dụ với đủ năm phương án Pareto, thứ tự hàng: 26, $25\to32$, $26\to26$ (đổi chuyến cùng tuyến), $31\to38\to32$, $26\to18\to49$. Các cột theo $T,N,D,C$; số liệu được làm tròn khi trình bày.
 \begingroup\small\renewcommand{\arraystretch}{1.03}
 \begin{equation}
  M=\begin{bmatrix}
@@ -161,45 +124,31 @@ $31\to38\to32$&0,15252&0,06323&0,29308&4\\
 $26\to18\to49$&0,18334&0,00800&0,04180&5\\\bottomrule
 \end{tabular}\end{table}
 \endgroup
-Ví dụ, $q_1\simeq0{,}18493/(0{,}18493+0{,}00550)\simeq0{,}9711$.
-Tính lại bằng Python từ bốn tiêu chí gốc, dùng chuẩn Euclid và
-không gọi hàm xếp hạng của ứng dụng, cho sai lệch tuyệt đối lớn nhất
-dưới $3\cdot10^{-16}$ đối với điểm của cả năm hàng. Kiểm tra từng cặp
-trong 314 phương án cũng xác nhận đúng năm mã hành trình trên biên.
+Ví dụ $q_1\simeq0{,}18493/(0{,}18493+0{,}00550)\simeq0{,}9711$. Tuyến 26 đứng đầu.
 
-\clearpage
 \section{Thực hiện UC-03 và kết quả}
-Khi trở về trọng số cân bằng và bật Pareto, chọn phương án thứ hai
-như Hình~\ref{fig:uc03_chuyen_tuyen}. Cả hai chuyến đều có trong lịch
-nguồn. Bảng~\ref{tab:legs} ghi thời điểm làm tròn đến giây.
+Với trọng số cân bằng, bật Pareto và chọn A2. Hai chuyến đều có lịch nguồn; thời điểm làm tròn đến giây.
 \begin{table}[H]\centering\small
 \caption{Hai lượt lên xe của hành trình A2}\label{tab:legs}
 \begin{tabularx}{\linewidth}{llX}\toprule
 Bắt đầu&Kết thúc&Hoạt động\\\midrule
 07:30:00&07:33:45&Đi bộ 298,75~m đến điểm 2301, đường Giải Phóng.\\
 07:33:45&07:37:38&Chờ chuyến 3513 trong 233,37 giây.\\
-07:37:38&07:51:32&Tuyến 25, hướng 72, chiều 2. Từ vị trí 6 đến 15, qua 9 chặng (10 điểm kể cả hai đầu), xuống tại Kim Mã.\\
+07:37:38&07:51:32&Tuyến 25, hướng 72, vị trí 6--15 (9 chặng); xuống Kim Mã.\\
 07:51:32&07:54:01&Đổi từ điểm 2310 sang 2771 cùng tọa độ, đệm 60 giây rồi chờ 89 giây.\\
-07:54:01&08:08:59&Tuyến 32, hướng 85, chiều 1, chuyến 4428. Từ vị trí 16 đến 23, qua 7 chặng (8 điểm), xuống tại Xuân Thủy.\\
+07:54:01&08:08:59&Tuyến 32, hướng 85, chuyến 4428, vị trí 16--23 (7 chặng); xuống Xuân Thủy.\\
 08:08:59&08:12:04&Đi bộ 246,34~m từ điểm 2778 đến E3.\\\bottomrule
 \end{tabularx}\end{table}
-A2 mất 42,07 phút, đi bộ 545,09~m, đổi xe một lần, trả
-$9\,000+7\,000=16\,000$ đồng. So với A1, khách tiết kiệm khoảng
-104 giây nhưng trả thêm 9\,000 đồng và phải nối chuyến tại Kim Mã.
-Ở UC-03, tuyến $25\to32$ cần đi bộ $298{,}753+0+246{,}337=545{,}090$ m. Hai mã trạm chuyển cùng tọa độ vẫn cần một phút đệm. Cộng các thành phần theo phút, chỉ làm tròn khi trình bày:
-\begin{equation}
-T_i\simeq6{,}8307+5{,}3729+28{,}8667+1=42{,}0703.
-\end{equation}
-Hai lượt lên cho $N_i=1$ và $C_i=9.000+7.000=16.000$ đồng. Chỉ khi mọi đoạn nối, giờ xe, hướng và ngày phục vụ đều hợp lệ thì $\mathrm{KhaThi}_i(t_0)=1$. Đây là tính khả thi theo lịch mô hình, chưa bảo đảm nối chuyến ngoài thực địa.
-
-\clearpage
+Kiểm tra các tiêu chí theo Mục 2.4:
+\begin{align*}
+T_2&\simeq6{,}8307+5{,}3729+28{,}8667+1=42{,}0703\text{ phút},\\
+D_2&=298{,}753+0+246{,}337=545{,}090\text{ m},\\
+N_2&=2-1=1,\qquad C_2=9\,000+7\,000=16\,000\text{ đồng}.
+\end{align*}
+So với A1, A2 tiết kiệm khoảng 104 giây nhưng tốn thêm 9.000 đồng và phải đổi xe tại Kim Mã.
 \begin{figure}[H]\centering
-\includegraphics[width=.62\linewidth]{figures/demo/uc03_chuyen_tuyen.png}
+\includegraphics[width=.61\linewidth,height=.40\textheight,keepaspectratio]{figures/demo/uc03_chuyen_tuyen.png}
 \caption{Điểm chuyển từ tuyến 25 sang tuyến 32 và hướng dẫn từng chặng}\label{fig:uc03_chuyen_tuyen}
 \end{figure}
 \section{Đánh giá kết quả thực nghiệm}
-Hình~\ref{fig:pareto_bat_focus} cho thấy năm lựa chọn còn lại khi bật bộ lọc. Để kiểm tra kết quả, nhóm lấy 314 hành trình trước lọc, so sánh từng cặp theo bốn tiêu chí rồi đối chiếu mã hành trình với kết quả trả về. Hai tập năm phần tử trùng nhau. Phép tính độc lập bằng Python dùng số liệu chưa làm tròn và tính lại điểm cho từng cấu hình. Sai lệch tuyệt đối lớn nhất nhỏ hơn $3\times10^{-16}$.
-
-Khi đối chiếu trên cùng truy vấn, thời gian đi ngắn nhất và điểm tổng hợp cao nhất có thể thuộc hai hành trình khác nhau. Khoảng thời gian tiết kiệm được khi đổi xe cần được cân nhắc cùng chi phí và khả năng nối chuyến.
-
-Bộ kiểm thử tự động đạt 184 trên 184 trường hợp. Nhóm cũng chạy 14 kịch bản với hai trạng thái của bộ lọc Pareto trước và sau khi tinh gọn cơ sở dữ liệu. Trong cả 28 lượt đối chiếu, mã hành trình, chuỗi tuyến, bốn giá trị tiêu chí, điểm TOPSIS và thứ hạng đều trùng khớp.
+Theo kết quả kiểm thử của nhóm, đối chiếu từng cặp trong 314 hành trình xác nhận đúng 5 phương án Pareto; tính TOPSIS độc lập bằng Python có sai lệch điểm nhỏ hơn $3\times10^{-16}$. Bộ kiểm thử đạt 184/184. So sánh 14 kịch bản ở hai chế độ Pareto trước/sau tinh gọn CSDL (28 lượt) cho cùng mã hành trình, chuỗi tuyến, tiêu chí, điểm và thứ hạng.

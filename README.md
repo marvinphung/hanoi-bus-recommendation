@@ -13,6 +13,10 @@ Giảng viên hướng dẫn Trần Đình Khang
 
 Ứng dụng giúp hành khách so sánh thời gian, số lần đổi xe, quãng đi bộ và tiền vé. Mạng xe buýt và lịch phục vụ dựa trên **dữ liệu lịch sử năm 2018**. Kết quả chỉ phục vụ học tập và thực nghiệm.
 
+## Báo cáo nộp cuối cùng
+
+[Bản PDF rút gọn, 20 trang](reports/academic_report/Bao_cao_IT4341_Nhom4_RUT_GON.pdf) · [Tải ZIP Overleaf](reports/academic_report/Bao_cao_IT4341_Nhom4_Overleaf_RUT_GON.zip) · [Mã nguồn LaTeX](reports/academic_report/main.tex)
+
 ## Chạy bằng Docker Compose
 
 Cài Docker có Compose, mở terminal và chạy

@@ -1,16 +1,15 @@
 \chapter{Phát biểu bài toán}
 \section{Phát biểu bài toán}
-Để đến trường, hành khách có thể chọn đi thẳng cho rẻ hoặc đổi xe để đến sớm hơn. Hệ thống giải quyết hai việc riêng biệt gồm sinh hành trình khả thi theo mạng, lịch và giới hạn của hành khách, sau đó xếp hạng theo ưu tiên của họ \cite{tdk12}.
+Hệ thống trợ giúp hành khách lựa chọn lộ trình xe buýt phù hợp với các ưu tiên cá nhân: thời gian, số lần chuyển tuyến, quãng đường đi bộ và chi phí. Hệ thống sinh các hành trình khả thi, sau đó đánh giá và xếp hạng để đề xuất phương án \cite{tdk12}.
 
-\textbf{Đầu vào.} Hai tọa độ, giờ khởi hành $t_0$ trong ngày dịch vụ 12/06/2018, bán kính tìm trạm, các mức trần về thời gian, số lần chuyển tuyến, quãng đi bộ và tiền vé. Người dùng chọn lịch nguồn hoặc lịch lai, bốn trọng số và trạng thái lọc Pareto.
+\textbf{Đầu vào:} điểm đi, điểm đến, giờ xuất phát $t_0$ trong ngày dịch vụ 12/06/2018, bán kính tìm trạm, giới hạn của bốn tiêu chí, trọng số, chế độ lịch (nguồn hoặc lai) và trạng thái lọc Pareto.
 
-\textbf{Đầu ra.} Mỗi hành trình có các chặng, trạm lên xuống, thời điểm, chi phí, điểm và hạng. Hành khách quyết định có theo đề xuất hay không. Nếu không tìm được phương án, hệ thống nêu lý do, giữ nguyên giới hạn.
+\textbf{Đầu ra:} danh sách hành trình có các chặng, trạm lên xuống, thời điểm, chi phí, điểm TOPSIS và thứ hạng. Nếu không có phương án phù hợp, hệ thống thông báo lý do và giữ nguyên ràng buộc.
 
 \section{Phạm vi dữ liệu}
-Hệ thống sử dụng cơ sở dữ liệu (CSDL) SQLite dựng từ lịch vận tải công cộng theo chuẩn GTFS của Ngân hàng Thế giới \cite{gtfs}. Lịch năm 2018 có những khoảng thiếu được ước lượng riêng. Bộ dữ liệu mô phỏng được lưu tách biệt. Nền địa lý OpenStreetMap (OSM) \cite{osm} có thể mới hơn lịch xe.
+CSDL SQLite được xây dựng từ dữ liệu GTFS Hà Nội năm 2018 của Ngân hàng Thế giới \cite{gtfs}, bổ sung lịch ước lượng cho các khoảng thiếu. Dữ liệu mô phỏng được lưu riêng; nền bản đồ OpenStreetMap (OSM) \cite{osm} có thể mới hơn lịch xe.
 
-Do dữ liệu nguồn thiếu hình tuyến, nhóm nối các trạm liên tiếp để xét giao với đa giác xấp xỉ Vành đai 3. Chỉ cần một mẫu dừng có trạm trong hoặc trên biên, hoặc đường nối cắt vùng, toàn bộ các hướng của tuyến được giữ. Trong 102 tuyến được chọn, 90 tuyến có trạm ngoài vùng. Hướng thứ hai của tuyến 60A đổi trạng thái trong/ngoài tới 9 lần theo chuỗi điểm dừng. Cắt tại biên sẽ phá vỡ tính liên tục của chính hành trình này.
+Giữ toàn bộ các hướng và điểm dừng của tuyến có trạm trong hoặc trên biên Vành đai 3, hoặc đoạn nối hai trạm cắt vùng xấp xỉ này. Không cắt tuyến tại ranh giới, kể cả khi tuyến đi ra rồi quay vào nhiều lần. Có 102 tuyến được chọn, trong đó 90 tuyến có trạm ngoài vùng. Dữ liệu chỉ phục vụ mô phỏng học thuật.
 
 \section{Sản phẩm và mã nguồn}
-Ứng dụng web gồm ba giao diện để tìm đường trên bản đồ, theo dõi quy trình xử lý và tra cứu cơ sở dữ liệu. Nhóm đóng gói ứng dụng bằng Docker. Mã nguồn tại \url{https://github.com/marvinphung/hanoi-bus-recommendation}.
-
+Ứng dụng web gồm ba giao diện: tìm lộ trình trên bản đồ, quan sát quy trình xử lý và tra cứu CSDL. Hệ thống triển khai bằng Docker. Mã nguồn: \url{https://github.com/marvinphung/hanoi-bus-recommendation}.
