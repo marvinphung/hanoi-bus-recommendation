@@ -9,3 +9,7 @@ Xem [chuyển đổi](DATABASE_MIGRATION.md), [kiểm thử](TEST_RESULTS.md) v�
 ## Giới hạn
 
 Dữ liệu lịch sử năm 2018, thiếu nguồn GTFS buổi chiều riêng. Lịch tuần chưa xét ngày lễ. Một phần lịch, giá vé và quãng đi bộ là ước lượng. Giới hạn số nhãn có thể bỏ sót hành trình. Bản đồ trực tuyến và tìm kiếm địa chỉ ngoài phụ thuộc mạng.
+
+## Xác minh từ GitHub
+
+Đã clone sạch [commit ứng dụng 6b65afbc2429676cd7a4401caadf0c2255cfb8d7](https://github.com/marvinphung/hanoi-bus-recommendation/commit/6b65afbc2429676cd7a4401caadf0c2255cfb8d7), dựng Docker Compose và khởi động lại container. Cả ba trang và API sức khỏe trả HTTP 200. Bản clone đạt 184/184 kiểm thử, khớp 28/28 lượt đối chiếu, không ghi nhận lỗi Chromium. Xem [bằng chứng](clone-validation.json). Mã kiểm tra hai tệp bàn giao nằm trong artifacts.sha256.

@@ -1,0 +1,20 @@
+{
+  "commit": "6b65afbc2429676cd7a4401caadf0c2255cfb8d7",
+  "http": [
+    "200 http://localhost:8000/",
+    "200 http://localhost:8000/workflow",
+    "200 http://localhost:8000/database",
+    "200 http://localhost:8000/api/health"
+  ],
+  "pytest": "184 passed in 11.80s",
+  "browser_errors": [],
+  "max_error": {
+    "balanced": 1.6653345369377348e-16,
+    "pareto": 1.249000902703301e-16,
+    "time": 2.220446049250313e-16,
+    "walk": 2.220446049250313e-16,
+    "custom3": 2.0816681711721685e-16,
+    "before": 1.6653345369377348e-16
+  },
+  "matched_scenarios": 28
+}
