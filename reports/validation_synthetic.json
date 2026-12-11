@@ -1,0 +1,421 @@
+{
+  "db": "xe_buyt_ha_noi_mo_phong.sqlite3",
+  "mode": "synthetic",
+  "thoi_diem": "2026-12-11T12:35:23+00:00",
+  "tong_hop": {
+    "tong": 45,
+    "pass": 44,
+    "fail_hard": 0,
+    "warn": 1
+  },
+  "ket_qua": [
+    {
+      "id": "S01",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "PRAGMA foreign_key_check rỗng",
+      "gia_tri": 0
+    },
+    {
+      "id": "S02",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "PRAGMA integrity_check",
+      "gia_tri": "ok"
+    },
+    {
+      "id": "S03",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Khóa ngoại được bật trên kết nối kiểm tra",
+      "gia_tri": null
+    },
+    {
+      "id": "S04",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Mười hai bảng nghiệp vụ tồn tại và không rỗng",
+      "gia_tri": {
+        "KHUNG_GIO": 5,
+        "LICH_DICH_VU": 1,
+        "TUYEN_DUONG": 45,
+        "DIEM_DUNG": 873,
+        "HUONG_TUYEN": 90,
+        "DIEM_DUNG_THEO_HUONG": 4546,
+        "LICH_HOAT_DONG": 450,
+        "THOI_GIAN_CHANG": 22280,
+        "BANG_GIA_VE": 270,
+        "KET_NOI_DI_BO": 4082,
+        "CHUYEN_XE": 7146,
+        "GIO_DUNG_CHUYEN": 370626
+      }
+    },
+    {
+      "id": "S05",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "THU_TU liên tục 1..n, khớp SO_DIEM_DUNG, ≥ 2 điểm/hướng",
+      "gia_tri": 0
+    },
+    {
+      "id": "S06",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Mọi chặng liên tiếp có thời gian cho mọi khung giờ có lịch",
+      "gia_tri": 0
+    },
+    {
+      "id": "S07",
+      "nhom": "cau_truc",
+      "muc_do": "WARN",
+      "ket_qua": "PASS",
+      "chi_tiet": "Không có thời gian chặng cho khung giờ không có lịch",
+      "gia_tri": 0
+    },
+    {
+      "id": "S08",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Không có mẫu dừng trùng lặp trong cùng tuyến",
+      "gia_tri": 0
+    },
+    {
+      "id": "S08b",
+      "nhom": "cau_truc",
+      "muc_do": "WARN",
+      "ket_qua": "PASS",
+      "chi_tiet": "Không có hai tuyến khác nhau dùng chuỗi điểm dừng giống hệt",
+      "gia_tri": 0
+    },
+    {
+      "id": "S09",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Không có điểm dừng mồ côi",
+      "gia_tri": 0
+    },
+    {
+      "id": "S10",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Tuyến có hướng; hướng có lịch; tuyến có vé lượt",
+      "gia_tri": {
+        "tuyen_khong_huong": 0,
+        "huong_khong_lich": 0,
+        "tuyen_khong_ve_luot": 0
+      }
+    },
+    {
+      "id": "S11",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Unicode tiếng Việt được giữ nguyên (không ký tự thay thế)",
+      "gia_tri": 917
+    },
+    {
+      "id": "S12_DIEM_DUNG",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Mọi bản ghi DIEM_DUNG có ánh xạ mã gốc trong BAN_DO_MA",
+      "gia_tri": 0
+    },
+    {
+      "id": "S12_TUYEN_DUONG",
+      "nhom": "cau_truc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Mọi bản ghi TUYEN_DUONG có ánh xạ mã gốc trong BAN_DO_MA",
+      "gia_tri": 0
+    },
+    {
+      "id": "G01",
+      "nhom": "dia_ly",
+      "muc_do": "WARN",
+      "ket_qua": "PASS",
+      "chi_tiet": "Tọa độ nằm trong khung Hà Nội mở rộng (20.5–21.5N, 105.2–106.2E)",
+      "gia_tri": 0
+    },
+    {
+      "id": "G01b",
+      "nhom": "dia_ly",
+      "muc_do": "WARN",
+      "ket_qua": "PASS",
+      "chi_tiet": "Điểm dừng ngoại thành xa (> 35 km từ Hồ Gươm) – chỉ gắn cờ, không xóa",
+      "gia_tri": 0
+    },
+    {
+      "id": "G02",
+      "nhom": "dia_ly",
+      "muc_do": "WARN",
+      "ket_qua": "PASS",
+      "chi_tiet": "Số điểm dừng trùng tọa độ chính xác (điểm khác tuyến cùng vị trí vật lý – giữ nguyên, không gộp)",
+      "gia_tri": 0
+    },
+    {
+      "id": "G03",
+      "nhom": "dia_ly",
+      "muc_do": "WARN",
+      "ket_qua": "PASS",
+      "chi_tiet": "Khoảng cách chặng liên tiếp ≤ 5 km",
+      "gia_tri": 0
+    },
+    {
+      "id": "G03b",
+      "nhom": "dia_ly",
+      "muc_do": "WARN",
+      "ket_qua": "PASS",
+      "chi_tiet": "Không có chặng dài 0 m (hai điểm liên tiếp trùng tọa độ)",
+      "gia_tri": 0
+    },
+    {
+      "id": "G04",
+      "nhom": "pham_vi",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Đa giác VĐ3 hợp lệ, khép kín, có nguồn & nhãn xấp xỉ",
+      "gia_tri": "Valid Geometry"
+    },
+    {
+      "id": "G05",
+      "nhom": "pham_vi",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Mọi tuyến giữ lại có bằng chứng giao/điểm trong VĐ3",
+      "gia_tri": 0
+    },
+    {
+      "id": "G05b",
+      "nhom": "pham_vi",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Không tuyến nào có điểm trong VĐ3 bị loại nhầm",
+      "gia_tri": 2
+    },
+    {
+      "id": "G07",
+      "nhom": "pham_vi",
+      "muc_do": "INFO",
+      "ket_qua": "PASS",
+      "chi_tiet": "Thống kê phạm vi",
+      "gia_tri": {
+        "diem_trong": 653,
+        "diem_tren_bien": 21,
+        "diem_ngoai_duoc_giu": 199,
+        "tuyen_giu": 45,
+        "tuyen_loai": 2,
+        "tuyen_cat_bien": 32
+      }
+    },
+    {
+      "id": "G08",
+      "nhom": "pham_vi",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Điểm dừng ngoài VĐ3 của tuyến được giữ vẫn được giữ",
+      "gia_tri": 199
+    },
+    {
+      "id": "T01",
+      "nhom": "thoi_gian",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Giãn cách > 0, giờ kết thúc ≥ giờ bắt đầu",
+      "gia_tri": null
+    },
+    {
+      "id": "T01b",
+      "nhom": "thoi_gian",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Giờ bắt đầu nằm trong khung giờ khai báo",
+      "gia_tri": 0
+    },
+    {
+      "id": "T01c",
+      "nhom": "thoi_gian",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "GIO_BAT_DAU (HH:MM:SS, cho phép >24h) khớp GIAY_BAT_DAU",
+      "gia_tri": null
+    },
+    {
+      "id": "T02",
+      "nhom": "thoi_gian",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Thời gian chặng > 0",
+      "gia_tri": null
+    },
+    {
+      "id": "T02b",
+      "nhom": "thoi_gian",
+      "muc_do": "WARN",
+      "ket_qua": "PASS",
+      "chi_tiet": "Không có chặng vận tốc bất thường (giữ giá trị nguồn, gắn cờ)",
+      "gia_tri": {}
+    },
+    {
+      "id": "T03",
+      "nhom": "thoi_gian",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Giờ đến/rời theo thứ tự không giảm trong mỗi chuyến",
+      "gia_tri": null
+    },
+    {
+      "id": "T03b",
+      "nhom": "thoi_gian",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Mỗi chuyến có giờ tại đúng mọi điểm của hướng",
+      "gia_tri": 0
+    },
+    {
+      "id": "T04",
+      "nhom": "thoi_gian",
+      "muc_do": "INFO",
+      "ket_qua": "PASS",
+      "chi_tiet": "Số mốc giờ ≥ 24:00:00 (lưu dạng giây từ đầu ngày dịch vụ, không cắt)",
+      "gia_tri": 0
+    },
+    {
+      "id": "T03c",
+      "nhom": "thoi_gian",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Thứ tự giờ dừng thuộc đúng hướng của chuyến",
+      "gia_tri": 0
+    },
+    {
+      "id": "T05",
+      "nhom": "thoi_gian",
+      "muc_do": "WARN",
+      "ket_qua": "PASS",
+      "chi_tiet": "Lịch dịch vụ còn hiệu lực (cảnh báo nếu là lịch lịch sử)",
+      "gia_tri": [
+        {
+          "MA_DICH_VU": "MP_HANG_NGAY",
+          "NGAY_BAT_DAU": "2026-01-01",
+          "NGAY_KET_THUC": "2026-12-31",
+          "LA_LICH_SU": 0
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "nhom": "thoi_gian",
+      "muc_do": "WARN",
+      "ket_qua": "WARN",
+      "chi_tiet": "Tỷ lệ dòng lịch là ước lượng/mô phỏng < 50%",
+      "gia_tri": 1.0
+    },
+    {
+      "id": "F01",
+      "nhom": "gia_ve",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Giá ≥ 0, đơn vị VND",
+      "gia_tri": null
+    },
+    {
+      "id": "F02",
+      "nhom": "gia_ve",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Mọi giá vé có trạng thái nguồn gốc (ước lượng được gắn nhãn)",
+      "gia_tri": null
+    },
+    {
+      "id": "F03",
+      "nhom": "gia_ve",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Vé tháng không bị tính theo lượt lên xe",
+      "gia_tri": null
+    },
+    {
+      "id": "W01",
+      "nhom": "di_bo",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Không tự liên kết, không trùng liên kết có hướng",
+      "gia_tri": null
+    },
+    {
+      "id": "W02",
+      "nhom": "di_bo",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Khoảng cách đi bộ ≤ 500 m và ≥ khoảng cách chim bay",
+      "gia_tri": null
+    },
+    {
+      "id": "W03",
+      "nhom": "di_bo",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "ThoiGianDiBo = KhoangCachDiBo / 1.33 m/s",
+      "gia_tri": null
+    },
+    {
+      "id": "W04",
+      "nhom": "di_bo",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Liên kết ước lượng/mô phỏng có DA_KIEM_CHUNG = false",
+      "gia_tri": null
+    },
+    {
+      "id": "W05",
+      "nhom": "di_bo",
+      "muc_do": "INFO",
+      "ket_qua": "PASS",
+      "chi_tiet": "Phân bố phương pháp tính khoảng cách đi bộ",
+      "gia_tri": {
+        "MANG_DUONG_OSM": 4038,
+        "HAVERSINE_X_HE_SO": 44
+      }
+    },
+    {
+      "id": "P01",
+      "nhom": "nguon_goc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "Mọi bản ghi vận hành có trạng thái nguồn gốc hợp lệ",
+      "gia_tri": 0
+    },
+    {
+      "id": "P02",
+      "nhom": "nguon_goc",
+      "muc_do": "HARD",
+      "ket_qua": "PASS",
+      "chi_tiet": "CSDL ghi rõ chế độ dữ liệu và có phải demo mặc định",
+      "gia_tri": "MO_PHONG"
+    }
+  ],
+  "so_dong": {
+    "KHUNG_GIO": 5,
+    "LICH_DICH_VU": 1,
+    "TUYEN_DUONG": 45,
+    "DIEM_DUNG": 873,
+    "HUONG_TUYEN": 90,
+    "DIEM_DUNG_THEO_HUONG": 4546,
+    "LICH_HOAT_DONG": 450,
+    "THOI_GIAN_CHANG": 22280,
+    "BANG_GIA_VE": 270,
+    "KET_NOI_DI_BO": 4082,
+    "CHUYEN_XE": 7146,
+    "GIO_DUNG_CHUYEN": 370626
+  }
+}

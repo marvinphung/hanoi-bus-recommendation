@@ -73,7 +73,8 @@ def run():
         scope = pickle.load(f)
     with open(INTERIM / "osm_roads.pkl", "rb") as f:
         osm = pickle.load(f)
-    attempts = read_json(INTERIM.parent / "metadata" / "source_attempts.json")["attempts"]
+    history = INTERIM.parent / "metadata" / "source_attempts.json"
+    attempts = read_json(history)["attempts"] if history.exists() else []
 
     def success_url(key):
         ok = [a for a in attempts if a["source_key"] == key and a["status"] == "downloaded"]
@@ -178,7 +179,7 @@ def run():
                              "NGAY_KET_THUC": f"{c.end_date[:4]}-{c.end_date[4:6]}-{c.end_date[6:]}",
                              "LA_LICH_SU": 1, "MA_NGUON": 1,
                              "GHI_CHU": "Lịch của feed 2018; đã hết hiệu lực. Không đổi ngày dữ liệu."} for c in cal.itertuples()])
-    ngoai_le = pd.DataFrame(columns=["MA_DICH_VU", "NGAY", "LOAI_NGOAI_LE", "MA_NGUON"])  # feed không có calendar_dates.txt
+
 
     # ---------------- KHUNG_GIO
     kg = pd.DataFrame([{"MA_KHUNG_GIO": k["ma"], "TEN_KHUNG_GIO": k["ten"], "GIAY_BAT_DAU": hms_to_seconds(k["bat_dau"]),
@@ -221,7 +222,7 @@ def run():
     ], ignore_index=True)
 
     ds = {"NGUON_DU_LIEU": nguon, "TUYEN_DUONG": tuyen, "DIEM_DUNG": diem_dung, "HUONG_TUYEN": huong,
-          "DIEM_DUNG_THEO_HUONG": ddth, "KHUNG_GIO": kg, "LICH_DICH_VU": lich_dv, "NGOAI_LE_LICH": ngoai_le,
+          "DIEM_DUNG_THEO_HUONG": ddth, "KHUNG_GIO": kg, "LICH_DICH_VU": lich_dv,
           "CHUYEN_XE": chuyen, "GIO_DUNG_CHUYEN": gio, "DIEM_DUNG_CHI_TIET": diem_ct, "PHAM_VI_TUYEN": pv,
           "BAN_DO_MA": bdm}
     ds["_info"] = {

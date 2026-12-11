@@ -47,14 +47,15 @@ def test_geojson_unclipped_and_wgs84():
 @needs_real
 def test_estimates_are_labelled():
     con = connect(DB_REAL)
-    for t in ("LICH_HOAT_DONG", "THOI_GIAN_CHANG", "KET_NOI_DI_BO", "GIA_VE_CHI_TIET"):
+    for t in ("LICH_HOAT_DONG", "THOI_GIAN_CHANG", "KET_NOI_DI_BO", "BANG_GIA_VE"):
         st = {r[0] for r in con.execute(f"SELECT DISTINCT TRANG_THAI FROM {t}")}
         assert st <= {"DA_XAC_MINH", "TU_NGUON_CONG_KHAI", "UOC_LUONG"}, t
     # ước lượng giá vé lượt không bị gắn nhãn 'đã xác minh'
-    assert con.execute("SELECT COUNT(*) FROM GIA_VE_CHI_TIET WHERE PHAM_VI_TINH='MOI_LUOT_LEN_XE' AND TRANG_THAI='DA_XAC_MINH'").fetchone()[0] == 0
+    assert con.execute("SELECT COUNT(*) FROM BANG_GIA_VE WHERE PHAM_VI_TINH='MOI_LUOT_LEN_XE' AND TRANG_THAI='DA_XAC_MINH'").fetchone()[0] == 0
     # thời gian chặng 0 phút của nguồn được thay bằng ước lượng nhưng vẫn giữ giá trị gốc
-    r = con.execute("SELECT COUNT(*) FROM THOI_GIAN_CHANG WHERE THOI_GIAN_NGUON_PHUT <= 0 AND TRANG_THAI='UOC_LUONG'").fetchone()[0]
-    assert r > 0
+    audit = pd.read_csv(METADATA/"real/kiem_tra_chang.csv")
+    ids = set(audit[audit.THOI_GIAN_NGUON_PHUT<=0].MA_CHANG)
+    assert ids and ids <= {r[0] for r in con.execute("SELECT MA_CHANG FROM THOI_GIAN_CHANG WHERE TRANG_THAI='UOC_LUONG'")}
 
 
 @needs_real

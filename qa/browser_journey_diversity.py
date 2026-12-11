@@ -71,7 +71,7 @@ def main():
         assert len(csv_rows)==len(on['phuong_an']) and all(r['LocPareto']=='Bật' for r in csv_rows)
         page.locator('#tabDb').click()
         expect(page.locator('#erd')).to_be_visible()
-        page.wait_for_function('dbGraph?.nodes().length===14 && dbGraph.edges().length===26')
+        page.wait_for_function('dbGraph?.nodes().length===12 && dbGraph.edges().length===dbInfo.relationships')
         page.locator('#tabUser').click()
         assert page.evaluate('results[selected].id_hanh_trinh')==selected_on
         off_again,_=stream(lambda:page.locator('#paretoToggle').uncheck())

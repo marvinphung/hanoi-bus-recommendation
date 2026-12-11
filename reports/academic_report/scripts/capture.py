@@ -36,7 +36,7 @@ with sync_playwright() as pw,zoom_browser(pw) as (page,zoom):
   page.wait_for_timeout(550)
   if page.url.split('?')[0].endswith('/'):
    page.wait_for_function("!Object.values(passengerMap._layers).some(l => l instanceof L.TileLayer && l.isLoading())")
-  selectors={'uc03_chuyen_tuyen':'#journey','workflow_tong_the':'.flowCanvas','workflow_tim':'.flowInspector','workflow_topsis':'.flowInspector','workflow_pareto':'.flowInspector','csdl_du_lieu':'#dbTableBody','csdl_cau_truc':'#dbTableBody','pareto_tat':'.trip-sheet','pareto_bat':'.trip-sheet','uc02_chi_thoi_gian':'.trip-sidebar'}
+  selectors={'ban_do':'#map','so_vong':'#inspectBody .inspectGrid','uc03_chuyen_tuyen':'#journey','workflow_tong_the':'.flowCanvas','workflow_tim':'.flowInspector','workflow_topsis':'.flowInspector','workflow_pareto':'.flowInspector','csdl_du_lieu':'#dbTableBody','csdl_cau_truc':'#dbTableBody','pareto_tat':'.trip-sheet','pareto_bat':'.trip-sheet','uc02_chi_thoi_gian':'.trip-sidebar'}
   target=q(selectors[name]) if name in selectors else page
   assert abs(page.evaluate('devicePixelRatio')-1.5)<0.01
   if target!=page:
@@ -60,6 +60,7 @@ with sync_playwright() as pw,zoom_browser(pw) as (page,zoom):
  base=stream('balanced',lambda:page.reload())
  assert q('#disable,#disabled').count()==0
  shot('uc01_tim_lo_trinh')
+ shot('ban_do')
  shot('pareto_tat')
  q('#tabFlow').click()
  window=cdp.send('Browser.getWindowForTarget')['windowId']
@@ -72,6 +73,7 @@ with sync_playwright() as pw,zoom_browser(pw) as (page,zoom):
  width(2600)
  q('[data-node=tim]').click()
  shot('workflow_tim')
+ shot('so_vong')
  q('#tabUser').click()
  on=stream('pareto',lambda:q('#paretoToggle').check())
  shot('pareto_bat')
@@ -84,11 +86,9 @@ with sync_playwright() as pw,zoom_browser(pw) as (page,zoom):
  q('#journey').evaluate("el=>el.scrollIntoView({block:'start'})")
  shot('uc03_chuyen_tuyen')
  q('#tabDb').click()
- page.wait_for_function('dbGraph?.nodes().length===14 && dbGraph.edges().length===26')
+ page.wait_for_function('dbGraph?.nodes().length===12 && dbGraph.edges().length===16')
+ assert q('#erdMode').count()==0
  shot('csdl_erd',True)
- q('#erdMode').select_option('all')
- page.wait_for_function('dbGraph?.nodes().length===21 && dbGraph.edges().length===32')
- shot('csdl_erd_all',True)
  q('#dbTables [data-table="HUONG_TUYEN"]').click()
  expect(q('#dbTableBody')).to_contain_text('204 dòng khớp')
  shot('csdl_du_lieu',True)

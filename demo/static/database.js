@@ -16,8 +16,8 @@ function dbShow(section){
 }
 function tableList(){
     const q=dbElement('dbTableSearch').value.trim().toUpperCase();
-    dbElement('dbTables').innerHTML=visibleSchema().filter(t=>t.name.includes(q))
-        .map(t=>`<button type="button" data-table="${esc(t.name)}" class="${t.name===dbTableName?'active':''}">${esc(t.name)}<small>${t.core?'Nghiệp vụ':'Bổ trợ'} · ${fmt(dbInfo.counts[t.name])} dòng</small></button>`).join('');
+    dbElement('dbTables').innerHTML=dbSchema.filter(t=>t.name.includes(q))
+        .map(t=>`<button type="button" data-table="${esc(t.name)}" class="${t.name===dbTableName?'active':''}">${esc(t.name)}<small>${fmt(dbInfo.counts[t.name])} dòng</small></button>`).join('');
     dbElement('dbTables').querySelectorAll('button').forEach(b=>b.onclick=()=>selectTable(b.dataset.table));
     if(dbGraph)dbGraph.nodes().forEach(node=>node.toggleClass('dim',!!q&&!node.id().includes(q)));
 }
@@ -28,7 +28,7 @@ function openDatabase(){
     }
     dbMessage('Đang đọc cấu trúc SQLite…');
     dbLoad=Promise.all([dbFetch('overview'),dbFetch('schema')]).then(([info,schema])=>{
-        dbInfo=info;dbSchema=schema.tables.filter(t=>!t.system);
+        dbInfo=info;dbSchema=schema.tables;
         tableList();dbMessage();showErd();
     }).catch(error=>{dbLoad=null;dbMessage(error)});
 }
@@ -40,9 +40,6 @@ function downloadFile(filename,content,type='text/plain;charset=utf-8'){
     const url=URL.createObjectURL(new Blob([content],{type}));
     const link=document.createElement('a');link.href=url;link.download=filename;link.click();
     setTimeout(()=>URL.revokeObjectURL(url),1000);
-}
-function visibleSchema(){
-    return dbSchema.filter(t=>dbElement('erdMode').value==='all'||t.core);
 }
 function relationships(table){
     return dbSchema.flatMap(t=>t.foreign_keys.map(f=>({...f,source:t.name})))
@@ -62,30 +59,27 @@ function showErd(){
     if(!dbSchema)return;
     ++dbTurn;dbShow('Erd');
     dbGraph?.destroy();dbGraph=null;
-    const current=visibleSchema();const keys=new Set(current.map(t=>t.name));
+    const current=dbSchema;const keys=new Set(current.map(t=>t.name));
     tableList();
     const nodes=current.map(t=>{
         const foreign=new Set(t.foreign_keys.flatMap(f=>f.pairs.map(([c])=>c)));
         const details=t.columns.map(c=>[c.pk?'PK'+c.pk:'',foreign.has(c.name)?'FK':'',c.name,c.type].filter(Boolean).join(' '));
-        return {data:{id:t.name,text:[t.name,...(dbExpanded?details:[])].join('\n'),height:dbExpanded?46+details.length*14:51,core:t.core?'yes':'no'}};
+        return {data:{id:t.name,text:[t.name,...(dbExpanded?details:[])].join('\n'),height:dbExpanded?46+details.length*14:51}};
     });
     const edges=current.flatMap(t=>t.foreign_keys.filter(f=>keys.has(f.target)).map(f=>({data:{
         id:t.name+':'+f.id,source:t.name,target:f.target,text:cardinality(f)
     }})));
-    const hidden=dbSchema.reduce((n,t)=>n+t.foreign_keys.length,0)-edges.length;
-    dbText('erdScope',current.length+' bảng · '+edges.length+' quan hệ'+
-        (hidden?' · Ẩn '+hidden+' quan hệ có bảng ngoài phạm vi nghiệp vụ. Chọn “Toàn bộ cơ sở dữ liệu” để xem.':''));
+    dbText('erdScope',current.length+' bảng · '+edges.length+' quan hệ');
     dbGraph=cytoscape({
         container:dbElement('erd'),elements:[...nodes,...edges],minZoom:.14,maxZoom:2.5,
         style:[
             {selector:'node',style:{shape:'round-rectangle',width:248,height:'data(height)',label:'data(text)',
                 'text-wrap':'wrap','text-max-width':230,'text-halign':'center','text-valign':'center','font-family':'monospace','font-size':11,color:'#132b47','background-color':'#edf4fc','border-width':1.5,'border-color':'#a6b9cf'}},
-            {selector:'node[core="yes"]',style:{'background-color':'#dcecff','border-color':'#548dca'}},
             {selector:'edge',style:{width:2,'curve-style':'bezier','line-color':'#839db9','target-arrow-shape':'triangle','target-arrow-color':'#577fae',label:'data(text)','font-size':9,'text-background-color':'#fff','text-background-opacity':1,'text-background-padding':2}},
             {selector:'.dim',style:{opacity:.2}},
             {selector:'.focus',style:{'border-width':3,'border-color':'#155bc0'}}
         ],
-        layout:{name:'grid',rows:current.length>12?5:3,avoidOverlap:true,spacingFactor:1.4,fit:true,padding:22},
+        layout:{name:'grid',rows:Math.ceil(Math.sqrt(current.length*0.75)),avoidOverlap:true,spacingFactor:1.4,fit:true,padding:22},
     });
     dbGraph.on('tap','node',event=>{
         const node=event.target;
@@ -103,16 +97,15 @@ function showOverview(){
     if(!dbInfo)return;
     dbShow('Overview');
     const c=dbInfo.counts;
-    const metrics=[['Công nghệ',dbInfo.engine],['Dung lượng',(dbInfo.bytes/1048576).toFixed(1)+' MiB'],['Bảng ứng dụng',dbInfo.user_tables],['Bảng nghiệp vụ',dbSchema.filter(t=>t.core).length],['Bảng bổ trợ',dbSchema.filter(t=>!t.core).length],
-        ['Bảng nội bộ',dbInfo.system_tables],['Tuyến',fmt(c.TUYEN_DUONG)],['Hướng',fmt(c.HUONG_TUYEN)],['Điểm dừng',fmt(c.DIEM_DUNG)],
+    const metrics=[['Công nghệ',dbInfo.engine],['Dung lượng',(dbInfo.bytes/1048576).toFixed(1)+' MiB'],['Bảng ứng dụng',dbInfo.user_tables],['Quan hệ',dbInfo.relationships],
+        ['Tuyến',fmt(c.TUYEN_DUONG)],['Hướng',fmt(c.HUONG_TUYEN)],['Điểm dừng',fmt(c.DIEM_DUNG)],
         ['Chặng liên tiếp',fmt(dbInfo.ride_edges)],['Liên kết đi bộ',fmt(c.KET_NOI_DI_BO)],['Chuyến nguồn',fmt(c.CHUYEN_XE)]];
     dbElement('dbOverview').innerHTML=`<div class="db-grid">${metrics.map(([label,v])=>`<div class="db-stat"><strong>${esc(v)}</strong>${label}</div>`).join('')}</div>
-       <h2>Nguồn dữ liệu</h2><p>Giờ, giá vé và đường tuyến phục vụ thử nghiệm lịch sử. Nguồn, phương pháp ước lượng và tình trạng từng trường có trong các bảng nguồn gốc.</p>`
-       +dbGrid(dbInfo.sources)+dbGrid(dbInfo.metadata);
+       <h2>Phạm vi dữ liệu</h2><p>Lịch sử năm 2018 và các giá trị ước lượng. Lịch phục vụ tính theo thứ trong tuần và khoảng ngày hiệu lực, không xét ngoại lệ ngày lễ. Xem nguồn và giấy phép trong thư mục data/metadata của dự án.</p>`;
+
 }
 function selectTable(name,filters={}){
     if(!dbSchema?.some(t=>t.name===name))return;
-    if(!visibleSchema().some(t=>t.name===name))dbElement('erdMode').value='all';
     dbTableName=name;dbTab='data';
     dbState={page:1,size:25,sort:'',order:'asc',q:'',column:'',filters};
     tableList();renderTable();
@@ -222,7 +215,6 @@ async function showEntity(table,row){
 dbElement('dbTableSearch').oninput=()=>{if(dbSchema)tableList()};
 dbElement('dbOverviewButton').onclick=showOverview;
 dbElement('dbErdButton').onclick=showErd;
-dbElement('erdMode').onchange=showErd;
 dbElement('erdReset').onclick=showErd;
 dbElement('erdFit').onclick=()=>dbGraph?.fit(undefined,22);
 dbElement('erdExpand').onclick=()=>{dbExpanded=!dbExpanded;dbText('erdExpand',dbExpanded?'Thu gọn cột':'Mở rộng cột');showErd()};
@@ -230,7 +222,7 @@ dbElement('erdPng').onclick=()=>{
     const a=document.createElement('a');a.download='luoc-do.png';a.href=dbGraph.png({full:true,bg:'#fff',maxWidth:2800,maxHeight:2800});a.click();
 };
 dbElement('erdMmd').onclick=()=>{
-    const list=visibleSchema(),names=new Set(list.map(t=>t.name));
+    const list=dbSchema,names=new Set(list.map(t=>t.name));
     const body=['erDiagram'];
     for(const t of list){
         body.push('  '+t.name+' {');

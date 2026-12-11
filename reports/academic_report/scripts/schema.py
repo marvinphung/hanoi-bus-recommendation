@@ -13,9 +13,12 @@ con.row_factory=sqlite3.Row
 def rows(s): return list(map(dict,con.execute(s)))
 def val(s):return con.execute(s).fetchone()[0]
 ddl=rows("select name,sql from sqlite_master where type='table' and name not like 'sqlite_%' order by rowid")
-L=[a['name'] for a in ddl]
-assert len(L)==21 and L[6]=='THOI_GIAN_CHANG'
-info={'sha256':hashlib.sha256(db.read_bytes()).hexdigest(),'bytes':db.stat().st_size,'integrity':val('pragma integrity_check'),'foreign_key_check':rows('pragma foreign_key_check'),'segments':val('select count(*) from (select distinct MA_HUONG,THU_TU_DAU,THU_TU_CUOI from THOI_GIAN_CHANG)'),'scope':rows('select TRANG_THAI,count(*) as n,max(SO_LAN_DOI_IO_TOI_DA) as transitions from PHAM_VI_TUYEN group by 1'),'tables':ddl}
+L=['TUYEN_DUONG','HUONG_TUYEN','DIEM_DUNG','DIEM_DUNG_THEO_HUONG',
+   'LICH_HOAT_DONG','THOI_GIAN_CHANG','BANG_GIA_VE','KET_NOI_DI_BO',
+   'KHUNG_GIO','LICH_DICH_VU','CHUYEN_XE','GIO_DUNG_CHUYEN']
+assert sorted(L)==sorted(t['name'] for t in ddl)
+ddl.sort(key=lambda t:L.index(t['name']))
+info={'sha256':hashlib.sha256(db.read_bytes()).hexdigest(),'bytes':db.stat().st_size,'integrity':val('pragma integrity_check'),'foreign_key_check':rows('pragma foreign_key_check'),'segments':val('select count(*) from (select distinct MA_HUONG,THU_TU_DAU,THU_TU_CUOI from THOI_GIAN_CHANG)'),'tables':ddl}
 assert info['integrity']=='ok' and not info['foreign_key_check']
 edges=[]
 for i,t in enumerate(ddl):
@@ -36,14 +39,15 @@ for i,t in enumerate(ddl):
 info['relationships']=len(edges)
 Path('evidence/schema.json').write_text(json.dumps(info,ensure_ascii=False,indent=2))
 print({k:v for k,v in info.items() if k!='tables'})
-fn=['Nguồn và giả định thu thập','Tuyến trong từng không gian mã','Vị trí và tên trạm','Chiều chạy và mẫu dừng','Vị trí trạm trên từng hướng','Khoảng phục vụ theo ngày và khung giờ','Thời lượng giữa hai vị trí liên tiếp','Giá theo tuyến và loại vé','Liên kết đi bộ có hướng','Thuộc tính mô tả bộ dữ liệu','Phân khoảng thời gian trong ngày','Quy tắc phục vụ hằng tuần','Ngày bổ sung hoặc hủy dịch vụ','Chuyến khởi hành trên một hướng','Giờ đến và rời trạm theo chuyến','Đối chiếu tọa độ và tên gốc','Hiệu lực và căn cứ tính giá','Chính sách giá toàn mạng','Bằng chứng giữ hoặc loại tuyến','Đối chiếu mã mới với mã nguồn','Xuất xứ theo trường và trạng thái']
-def tex(s):return s.replace('_',r'\_')
+fn=['Tuyến và số hiệu','Chiều chạy của tuyến','Vị trí và tên trạm','Thứ tự trạm theo hướng',
+    'Khung phục vụ và giãn cách','Thời lượng giữa hai trạm kề nhau','Giá vé theo tuyến',
+    'Lối đi bộ giữa các trạm','Phân khoảng trong ngày','Ngày hiệu lực và thứ phục vụ',
+    'Lượt xe trên một hướng','Giờ đến và rời từng trạm']
 def num(n):return f'{n:,}'.replace(',','.')
 import math,subprocess
 for key,font in [('N','Regular'),('B','Bold')]:
  pdfmetrics.registerFont(TTFont(key,os.environ.get('NOTO','/usr/share/fonts/truetype/noto/')+'NotoSans-'+font+'.ttf'))
-core=set(range(9))|set(range(10,15))
-blue='#166492';green='#176D60'
+blue='#166492'
 def text(x,y,msg,bold=False,size=18,col='#142B3C',w=286):
  f='B' if bold else 'N';size=min(size,size*w/pdfmetrics.stringWidth(msg,f,size));C.setFillColor(HexColor(col));C.setFont(f,size);C.drawString(x,y,msg)
 def box(x,y,w,h,col):
@@ -56,11 +60,11 @@ def line(points,col='#203849',arrow=True):
   path=C.beginPath();path.moveTo(0,0);path.lineTo(-12,5);path.lineTo(-12,-5);path.close();C.drawPath(path,fill=1);C.restoreState()
 def card(i,wide):
  global C
- t=ddl[i];w=438 if wide else 214;ys=12.8;fs=10 if wide else 8.6
+ t=ddl[i];w=438 if wide else 214;ys=13.5;fs=10.7 if wide else 9.1
  h=ys*len(t['columns'])+53
- fnm='figures/schema/'+L[i]+'.pdf';C=canvas.Canvas(fnm,pagesize=(w,h));C.setTitle(L[i])
- tint='#D4E8F7' if i in core else '#D5EFE8'
- box(0,h-19,w,19,tint);text(5,h-13,L[i],True,10,blue if i in core else green,w-10)
+ fnm='figures/schema/'+L[i]+'.pdf';C=canvas.Canvas(fnm,pagesize=(w,h),invariant=1);C.setTitle(L[i])
+ tint='#D4E8F7'
+ box(0,h-19,w,19,tint);text(5,h-13,L[i],True,10,blue,w-10)
  box(0,h-34,w,15,'#EDF1F5')
  col=[0,70,303,w] if wide else [0,46,153,w]
  for j,txt in enumerate(['Kiểu','Thuộc tính','Khóa']):text(col[j]+4,h-30,txt,True,fs,w=col[j+1]-col[j]-7)
@@ -81,88 +85,87 @@ def card(i,wide):
 def row(*ids):
  return r'\par\smallskip\noindent '+r'\hfill '.join(r'\raisebox{-\height}{'+card(i,len(ids)==1)+'}' for i in ids)+'\n'
 Path('figures/schema').mkdir(exist_ok=True,parents=True)
-s=r'''\chapter{Thiết kế cơ sở dữ liệu}
-\section{Tuyến, trạm và hướng chạy}
-SQLite lưu 21 bảng trong tệp '''+f"{info['bytes']/2**20:.2f}".replace('.',',')+r''' MiB. Trong đó, 14 bảng nghiệp vụ và dữ liệu nền có tiêu đề xanh lam, 7 bảng bổ trợ có tiêu đề xanh lục. PK là khóa chính, FK là khóa ngoại, UQ là ràng buộc duy nhất. Các cột cùng mã khóa trong một khung tạo thành một tổ hợp. Chẳng hạn, số hiệu tuyến chỉ duy nhất trong từng không gian mã.
-'''+row(0,1)+row(2,3)+row(4,7)+r'''
-\nopagebreak[0]\noindent\begin{minipage}{\linewidth}Mạng có 102 tuyến, 204 hướng và 6.864 điểm dừng. Cặp (MA\_HUONG, THU\_TU) xác định một lần xuất hiện của trạm trên hướng. Mỗi cặp tuyến và loại vé có một mức giá không âm.\end{minipage}
-\section{Lịch và thời điểm qua trạm}
-Lịch tuần xác định ngày hoạt động trong khoảng hiệu lực. Bảng ngoại lệ có thể thêm hoặc hủy dịch vụ theo ngày, hiện không có bản ghi. Giờ qua trạm tính bằng giây từ đầu ngày dịch vụ.
-'''+row(10,12)+row(11,5)+row(13,14)+r'''
-\noindent\begin{minipage}{\linewidth}Khóa ngoại của GIO\_DUNG\_CHUYEN chỉ trỏ đến CHUYEN\_XE. Để kiểm tra thứ tự, cần lấy MA\_HUONG của chuyến rồi đối chiếu từng THU\_TU với mẫu dừng trên hướng đó. Quan hệ suy ra này không phải khóa ngoại trực tiếp.\end{minipage}
-\section{Chặng xe và liên kết đi bộ}
-Có 6.660 chặng theo vị trí trên hướng và 33.300 dòng thời gian trong năm khung giờ. Cả hai khóa ghép của THOI\_GIAN\_CHANG đều trỏ tới (MA\_HUONG, THU\_TU) của DIEM\_DUNG\_THEO\_HUONG. FK1 dùng vị trí cuối, FK2 dùng vị trí đầu. Ràng buộc $\mathrm{THU\_TU\_CUOI}=\mathrm{THU\_TU\_DAU}+1$ buộc hai vị trí kề nhau.
-'''+row(6)+row(8)+r'''
-Thời lượng chặng xe phải dương. Liên kết đi bộ có hướng giữa hai mã trạm khác nhau được phép có khoảng cách và thời gian bằng 0 khi hai trạm trùng tọa độ.
-\section{Bảy bảng bổ trợ}
-Dữ liệu bổ trợ lưu căn cứ tính giá, vị trí gốc và nguồn hình thành từng trường. Tách dữ liệu này khỏi lịch chuyến giúp truy xuất nguồn mà vẫn giữ nguyên cấu trúc khi tra giờ.
-'''+row(15)+row(16,17)+row(9,20)+r'''
-Mỗi trạm và mỗi mức giá theo tuyến có tối đa một bản ghi chi tiết vì khóa tham chiếu cũng là khóa chính. Giá toàn mạng là dữ liệu tham khảo.
-'''+row(18)+row(19,)+r'''
-Trong 112 tuyến được khảo sát, bảng phạm vi giữ lại bằng chứng của cả 10 tuyến bị loại. Một hướng của tuyến 60A đổi trạng thái trong và ngoài Vành đai 3 chín lần theo thứ tự điểm dừng. Bảng ánh xạ giữ cặp tên bảng và mã mới, đồng thời phân biệt mã gốc theo không gian mã.
+def count(i):return num(ddl[i]['count'])
+s=r'''\chapter{Cơ sở dữ liệu}
+\section{Tổng quan cơ sở dữ liệu}
+Tệp SQLite lịch sử gồm '''+num(len(L))+r''' bảng. Mạng có '''+count(0)+r''' tuyến, '''+count(1)+r''' hướng và '''+count(2)+r''' điểm dừng. Một tuyến có thể phục vụ nhiều trạm và một trạm có thể đón nhiều tuyến. Cặp (MA\_HUONG, THU\_TU) phân biệt các lần xe qua cùng một trạm trên một hướng.
 
-Kiểm tra toàn vẹn trên tệp SQLite trả về \texttt{ok}. \texttt{PRAGMA foreign\_key\_check} không trả về dòng vi phạm nào. Hai phép kiểm tra này xác nhận tính nhất quán của tệp và tham chiếu đã khai báo, nhưng không thay thế việc so sánh giờ dừng với mẫu dừng trên từng hướng.
+\section{Cấu trúc các bảng dữ liệu}
+Trong mỗi khung, PK là khóa chính, FK là khóa ngoại và UQ là ràng buộc duy nhất. Các trường có cùng mã khóa trong một bảng tạo thành một tổ hợp. Ví dụ, số hiệu tuyến chỉ duy nhất trong từng không gian mã.
+'''+row(0,1)+row(2,3)+r'''
+\clearpage
+\noindent\textbf{Lịch phục vụ.} Mỗi chuyến gắn với một hướng và một lịch tuần. Khi tra giờ tại trạm, hệ thống lấy mã chuyến và thứ tự dừng để xác định giờ đến, giờ đi theo giây kể từ đầu ngày dịch vụ. Lịch theo khung giờ cung cấp giãn cách để ước lượng các lượt bổ sung. Giá vé được tra theo tuyến và loại vé khi lên xe.
+'''+row(8,9)+row(4,10)+row(11,6)+r'''
+\clearpage
+\noindent\textbf{Chặng xe và đi bộ.} Mạng có '''+num(info['segments'])+r''' chặng xe theo thứ tự dừng. Với '''+count(8)+r''' khung giờ, bảng thời gian có '''+count(5)+r''' dòng. Liên kết đi bộ có hướng, cho phép khoảng cách bằng 0 giữa hai mã trạm khác nhau nếu trùng tọa độ.
+'''+row(5)+row(7)+r'''
+\par\noindent\textbf{Đối chiếu giờ dừng.} Bảng GIO\_DUNG\_CHUYEN chỉ tham chiếu trực tiếp đến CHUYEN\_XE. Nhóm kiểm tra từng thứ tự dừng qua hướng của chuyến. Phép đối chiếu này giúp phát hiện giờ dừng thiếu hoặc sai vị trí mà khóa ngoại tới chuyến không thể kiểm tra.
+\section{Sơ đồ thực thể liên kết}
+Hình~\ref{fig:erdtong} mô tả '''+num(len(edges))+r''' quan hệ khóa ngoại. Hai khóa ghép của THOI\_GIAN\_CHANG đều tham chiếu cặp (MA\_HUONG, THU\_TU) của DIEM\_DUNG\_THEO\_HUONG. Vị trí cuối bằng vị trí đầu cộng một. Hai khóa của KET\_NOI\_DI\_BO lại tham chiếu hai mã trạm, với vai trò điểm đầu và điểm cuối riêng.
+\begin{landscape}
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth,height=.90\textwidth,keepaspectratio]{figures/diagrams/erd_tong_the.pdf}
+\caption{Sơ đồ thực thể liên kết của mạng xe buýt Hà Nội}\label{fig:erdtong}
+\end{figure}
+\end{landscape}
 '''
-Path('c4.tex').write_text(s)
-def diagram(kind,grid):
- global C
- fname='figures/diagrams/erd_'+kind
- W=340*len(grid[0])+10; H=222*len(grid)+128
- P={i:(173+340*x,H-92-222*y) for y,row in enumerate(grid) for x,i in enumerate(row) if i is not None}
- assert set(P)==(core if kind=='nghiep_vu' else set(range(21)))
- C=canvas.Canvas(fname+'.pdf',pagesize=(W,H));C.setTitle('Hà Nội | '+kind)
- drawn=[]
- for i,j,k in edges:
-  if i not in P:continue
-  assert j in P
-  x,y=P[i];X,Y=P[j];g=ddl[i]['fk'][k]
-  drawn.append((L[i],tuple(g['src']),L[j],tuple(g['dst'])))
-  if j==0:continue # direct named reference at each FK instead of shared bus
-  if (i,j)==(6,3):
-   line([(x-90,y+78),(x-90,y+114),(x-168,y+114),(x-168,y+217)],arrow=False)
-   line([(x-168,y+227),(x-168,Y),(X-149,Y)])
-  elif (i,j)==(13,11):
-   line([(x+60,y-78),(x+60,y-102),(X-40,y-102),(X-40,Y+78)])
-  elif (i,j)==(5,3):
-   line([(x-93,y+78),(x-93,y+98),(X+50,y+98),(X+50,Y-78)])
-  elif X==x:
-   d=1 if Y>y else -1
-   off=(47 if 'CUOI' in g['src'][-1] else -47) if (i,j) in [(6,4),(8,2)] else 0
-   line([(x+off,y+d*78),(X+off,Y-d*78)])
-   if off:text(x+off+6,y+d*106-5,'Cuối' if off>0 else 'Đầu',True,15)
-  else:
-   assert y==Y,(i,j)
-   d=1 if X>x else -1
-   line([(x+d*149,y),(X-d*149,Y)])
- for i,(x,y) in P.items():
-  t=ddl[i];C.setStrokeColor(HexColor('#4F6575'));C.setLineWidth(1.8);C.setFillColor(HexColor('#FFFFFF'))
-  C.rect(x-149,y-78,298,156,fill=1)
-  C.setFillColor(HexColor('#D4E8F7' if i in core else '#D5EFE8'));C.rect(x-149,y+45,298,33,fill=1)
-  text(x-141,y+54,L[i]+('   [S]' if i==0 else ''),True,19,w=282)
-  content=[('PK   '+', '.join(t['pk']),'#142B3C')]
-  for k,g in t['fk'].items():
-   note='  [0..1]' if g['optional'] else '  [UQ]' if g['unique'] else ''
-   src=g['table']==L[0]
-   content.append(('FK'+str(k+1)+'   '+', '.join(g['src'])+note+(' -> [S]' if src else ''),blue if src else '#142B3C'))
-  step=min(25,118/len(content))
-  for l,(msg,col) in enumerate(content):text(x-141,y+45-(l+1)*step+3,msg,False,step*.86,col,282)
- text(24,135,'PK: khóa chính. FK: khóa ngoại. UQ: duy nhất. Mũi tên nối bảng con đến bảng cha. Mỗi FK ghép là một quan hệ.',size=21,w=W-55)
- text(24,98,'Mỗi con có 1 cha, mỗi cha có 0..N con. [0..1] cho phép thiếu cha. [UQ] giới hạn mỗi cha có tối đa 1 con.',size=21,w=W-55)
- text(24,61,'[S] là đầu nối đến NGUON_DU_LIEU.MA_NGUON. Mỗi dòng FK xanh lam biểu diễn một tham chiếu riêng.',size=21,col=blue,w=W-55)
- text(24,24,'Tiêu đề xanh lam: nghiệp vụ và dữ liệu nền. Xanh lục: bổ trợ. Đầu và Cuối chỉ hai vai trò của hai khóa riêng.',size=21,w=W-55)
- C.save()
- subprocess.run(['pdftocairo','-svg',fname+'.pdf',fname+'.svg'],check=True)
- expected=[]
- for i in P:
-  rel=collections.defaultdict(list)
-  for e in rows('pragma foreign_key_list('+L[i]+')'):rel[e['id']].append(e)
-  for fs in rel.values():
-   fs.sort(key=lambda e:e['seq'])
-   expected.append((L[i],tuple(e['from'] for e in fs),fs[0]['table'],tuple(e['to'] for e in fs)))
- assert sorted(drawn)==sorted(expected)
- return dict(node_count=len(P),nodes=[L[i] for i in P],relationship_count=len(drawn),relationships=drawn,fk_columns=sum(len(e[1]) for e in drawn),matches_metadata=True,source_connectors=sum(e[2]==L[0] for e in drawn))
-validation=dict(nghiep_vu=diagram('nghiep_vu',[[0,1,7,None],[None,3,13,14],[2,4,5,11],[8,6,10,12]]),
- tong_the=diagram('tong_the',[[18,1,7,16,17],[15,3,13,14,0],[2,4,5,11,12],[8,6,10,20,19],[9]]))
-Path('../final_revision').mkdir(exist_ok=True)
-Path('../final_revision/ERD_VALIDATION.json').write_text(json.dumps(validation,ensure_ascii=False,indent=2))
-print([(k,v['relationship_count']) for k,v in validation.items()])
+Path('c5.tex').write_text(s)
+# Place related keys on adjacent rows, reserving the aisles for multi-bend links.
+grid=[[7,0,6,11],[2,1,10,9],[3,5,8,4]]
+P={i:(155+375*col,862-332*r) for r,row_ in enumerate(grid) for col,i in enumerate(row_)}
+assert set(P)==set(range(len(L)))
+fname='figures/diagrams/erd_tong_the'
+C=canvas.Canvas(fname+'.pdf',pagesize=(1435,970),invariant=1)
+C.setTitle('Mạng xe buýt Hà Nội')
+drawn=[]
+for i,j,k in edges:
+ x,y=P[i];X,Y=P[j];g=ddl[i]['fk'][k]
+ assert not g['unique'] and not g['optional'], 'Adjust multiplicity labels to new constraints'
+ if (i,j)==(11,10):
+  path=[(x-70,y-92),(x-70,y-163),(X+62,y-163),(X+62,Y+92)]
+ elif (i,j)==(3,1):
+  path=[(x+82,y+92),(x+82,y+167),(X-65,y+167),(X-65,Y-92)]
+ elif (i,j)==(4,1):
+  path=[(x-53,y+92),(x-53,y+167),(X+65,y+167),(X+65,Y-92)]
+ elif x==X:
+  sign=1 if Y>y else -1
+  off=(70 if 'CUOI' in g['src'][-1] else -70) if (i,j)==(7,2) else 0
+  path=[(x+off,y+sign*92),(X+off,Y-sign*92)]
+  if off:text(x+off+9,(y+Y)/2-6,'Cuối' if off>0 else 'Đầu',True,17)
+ elif y==Y:
+  sign=1 if X>x else -1
+  off=(42 if 'CUOI' in g['src'][-1] else -42) if (i,j)==(5,3) else 0
+  path=[(x+sign*149,y+off),(X-sign*149,Y+off)]
+  if off:text((X+x)/2-18,y+off+8,'Cuối' if off>0 else 'Đầu',True,17)
+ else:raise ValueError((L[i],L[j]))
+ for (a,b),(c,d) in zip(path,path[1:]):
+  assert a==c or b==d
+  for tx,ty in P.values():
+   assert max(a,c)<=tx-149 or min(a,c)>=tx+149 or max(b,d)<=ty-92 or min(b,d)>=ty+92
+ line(path,blue)
+ drawn.append((L[i],tuple(g['src']),L[j],tuple(g['dst'])))
+for i,(x,y) in P.items():
+ t=ddl[i];C.setStrokeColor(HexColor('#4F6575'));C.setLineWidth(1.8);C.setFillColor(HexColor('#FFFFFF'))
+ C.rect(x-149,y-92,298,184,fill=1)
+ C.setFillColor(HexColor('#D4E8F7'));C.rect(x-149,y+53,298,39,fill=1)
+ text(x-141,y+65,L[i],True,20,w=282)
+ content=['PK   '+', '.join(t['pk'])]
+ for k,g in t['fk'].items():content.append('FK'+str(k+1)+'   '+', '.join(g['src']))
+ step=min(29,135/len(content))
+ for l,msg in enumerate(content):text(x-141,y+52-(l+1)*step+3,msg,False,20,w=282)
+text(10,60,'PK: khóa chính. FK: khóa ngoại. Mỗi mũi tên đi từ bảng con đến bảng cha. Mỗi khóa ghép chỉ tạo một quan hệ.',size=21,w=1410)
+text(10,19,'Bội số từng quan hệ: mỗi dòng con có đúng 1 dòng cha. Mỗi dòng cha có thể được 0 đến N dòng con tham chiếu.',size=21,w=1410,col=blue)
+C.save()
+subprocess.run(['pdftocairo','-svg',fname+'.pdf',fname+'.svg'],check=True)
+expected=[]
+for i in P:
+ rel=collections.defaultdict(list)
+ for e in rows('pragma foreign_key_list('+L[i]+')'):rel[e['id']].append(e)
+ for fs in rel.values():
+  fs.sort(key=lambda e:e['seq'])
+  expected.append((L[i],tuple(e['from'] for e in fs),fs[0]['table'],tuple(e['to'] for e in fs)))
+assert sorted(drawn)==sorted(expected)
+validation=dict(node_count=len(P),nodes=[L[i] for i in P],relationship_count=len(drawn),relationships=drawn,fk_columns=sum(len(e[1]) for e in drawn),matches_metadata=True,child_to_parent='1',parent_to_children='0..N',sha256=info['sha256'],no_edges_through_tables=True)
+Path('../final_v3').mkdir(exist_ok=True)
+Path('../final_v3/ERD_VALIDATION.json').write_text(json.dumps(validation,ensure_ascii=False,indent=2))
+print(validation['relationship_count'])

@@ -1,0 +1,39 @@
+{
+  "before": {
+    "NGUON_DU_LIEU": 3,
+    "TUYEN_DUONG": 45,
+    "DIEM_DUNG": 873,
+    "HUONG_TUYEN": 90,
+    "DIEM_DUNG_THEO_HUONG": 4546,
+    "LICH_HOAT_DONG": 450,
+    "THOI_GIAN_CHANG": 22280,
+    "BANG_GIA_VE": 270,
+    "KET_NOI_DI_BO": 4082,
+    "THONG_TIN_BO_DU_LIEU": 9,
+    "KHUNG_GIO": 5,
+    "LICH_DICH_VU": 1,
+    "NGOAI_LE_LICH": 0,
+    "CHUYEN_XE": 7146,
+    "GIO_DUNG_CHUYEN": 370626,
+    "DIEM_DUNG_CHI_TIET": 873,
+    "GIA_VE_CHI_TIET": 270,
+    "GIA_VE_TOAN_MANG": 5,
+    "PHAM_VI_TUYEN": 47,
+    "BAN_DO_MA": 918,
+    "NGUON_GOC_TRUONG": 69
+  },
+  "after": {
+    "KHUNG_GIO": 5,
+    "LICH_DICH_VU": 1,
+    "TUYEN_DUONG": 45,
+    "DIEM_DUNG": 873,
+    "HUONG_TUYEN": 90,
+    "DIEM_DUNG_THEO_HUONG": 4546,
+    "LICH_HOAT_DONG": 450,
+    "THOI_GIAN_CHANG": 22280,
+    "BANG_GIA_VE": 270,
+    "KET_NOI_DI_BO": 4082,
+    "CHUYEN_XE": 7146,
+    "GIO_DUNG_CHUYEN": 370626
+  }
+}

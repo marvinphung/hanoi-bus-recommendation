@@ -16,20 +16,19 @@ def test_path_respects_edges_and_bounds():
     assert path_between(graph,coords,coords[2],coords[0],[(2,0)],[(0,0)]) is None
 
 
-def test_schema_composite_and_optional_relationships():
+def test_schema_composite_and_walk_relationships():
     from demo.kham_pha_csdl import schema, rows
     from demo.dinh_tuyen import GOC
     path=GOC/'database/xe_buyt_ha_noi.sqlite3'
     tables=schema(path)
-    core={name for name,t in tables.items() if t['core']}
-    assert len(core)==14
-    assert {k for k,t in tables.items() if not t['core'] and not t['system']}==set(
-        'THONG_TIN_BO_DU_LIEU DIEM_DUNG_CHI_TIET GIA_VE_CHI_TIET GIA_VE_TOAN_MANG PHAM_VI_TUYEN BAN_DO_MA NGUON_GOC_TRUONG'.split())
-    assert all(f['target'] in core for name in core for f in tables[name]['foreign_keys'])
+    assert set(tables)==set('TUYEN_DUONG HUONG_TUYEN DIEM_DUNG DIEM_DUNG_THEO_HUONG LICH_HOAT_DONG THOI_GIAN_CHANG BANG_GIA_VE KET_NOI_DI_BO KHUNG_GIO LICH_DICH_VU CHUYEN_XE GIO_DUNG_CHUYEN'.split())
+    assert all(f['target'] in tables for t in tables.values() for f in t['foreign_keys'])
+    assert not any(c['name']=='MA_NGUON' for t in tables.values() for c in t['columns'])
     rules=tables['THOI_GIAN_CHANG']['foreign_keys']
     assert sum(len(f['pairs'])==2 and f['target']=='DIEM_DUNG_THEO_HUONG' for f in rules)==2
-    assert any(f['parent_min']==0 for f in tables['PHAM_VI_TUYEN']['foreign_keys'] if f['target']=='TUYEN_DUONG')
-    assert any(f['children_max']==1 for f in tables['DIEM_DUNG_CHI_TIET']['foreign_keys'] if f['target']=='DIEM_DUNG')
+    walks=tables['KET_NOI_DI_BO']['foreign_keys']
+    assert {tuple(f['pairs'][0]) for f in walks if f['target']=='DIEM_DUNG'}=={('MA_DIEM_DAU','MA_DIEM_DUNG'),('MA_DIEM_CUOI','MA_DIEM_DUNG')}
+    assert all(f['parent_min']==1 for f in walks)
     t=tables['TUYEN_DUONG']
     first=rows(path,t,{'size':['2'],'sort':['MA_TUYEN']})
     second=rows(path,t,{'size':['2'],'page':['2'],'sort':['MA_TUYEN']})

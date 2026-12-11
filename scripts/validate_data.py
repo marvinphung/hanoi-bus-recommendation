@@ -15,7 +15,7 @@ import pandas as pd
 from shapely.geometry import Polygon
 from shapely.validation import explain_validity
 
-from common import (CORE_TABLES, DB_REAL, DB_SYNTHETIC, GEOJSON, INTERIM, REPORTS, TRANG_THAI_HOP_LE, connect, get_logger,
+from common import (metadata_dir, read_json, CORE_TABLES, DB_REAL, DB_SYNTHETIC, GEOJSON, INTERIM, REPORTS, TRANG_THAI_HOP_LE, connect, get_logger,
                     haversine_m, load_yaml, now_iso, write_json)
 
 log = get_logger("validate")
@@ -50,7 +50,7 @@ def run(db: Path, mode: str) -> dict:
     C.add("S02", "cau_truc", "HARD", ic == "ok", "PRAGMA integrity_check", ic)
     C.add("S03", "cau_truc", "HARD", con.execute("PRAGMA foreign_keys").fetchone()[0] == 1, "Khóa ngoại được bật trên kết nối kiểm tra")
     counts = {t: con.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0] for t in CORE_TABLES}
-    C.add("S04", "cau_truc", "HARD", all(v > 0 for v in counts.values()), "Chín bảng lõi tồn tại và không rỗng", counts)
+    C.add("S04", "cau_truc", "HARD", all(v > 0 for v in counts.values()), "Mười hai bảng nghiệp vụ tồn tại và không rỗng", counts)
     d = q(con, "SELECT MA_HUONG, COUNT(*) n, MIN(THU_TU) mn, MAX(THU_TU) mx FROM DIEM_DUNG_THEO_HUONG GROUP BY 1")
     h = q(con, "SELECT MA_HUONG, SO_DIEM_DUNG FROM HUONG_TUYEN").merge(d, on="MA_HUONG", how="left")
     bad = h[(h.n != h.mx) | (h.mn != 1) | (h.n != h.SO_DIEM_DUNG) | (h.n < 2)]
@@ -78,16 +78,20 @@ def run(db: Path, mode: str) -> dict:
     names = [r[0] for r in con.execute("SELECT TEN_DIEM_DUNG FROM DIEM_DUNG UNION ALL SELECT TEN_TUYEN FROM TUYEN_DUONG")]
     viet = sum(any(ord(ch) > 127 for ch in n) for n in names)
     C.add("S11", "cau_truc", "HARD", viet > 0 and all("�" not in n for n in names), "Unicode tiếng Việt được giữ nguyên (không ký tự thay thế)", viet)
+    md = metadata_dir(db)
+    mapping = pd.read_csv(md/"ban_do_ma.csv", dtype={"MA_GOC":str})
     for t, key in (("DIEM_DUNG", "MA_DIEM_DUNG"), ("TUYEN_DUONG", "MA_TUYEN")):
-        miss = con.execute(f"SELECT COUNT(*) FROM {t} WHERE {key} NOT IN (SELECT MA_MOI FROM BAN_DO_MA WHERE BANG='{t}')").fetchone()[0]
+        miss = len({a[0] for a in con.execute(f"SELECT {key} FROM {t}")} - set(mapping[mapping.BANG==t].MA_MOI))
         C.add(f"S12_{t}", "cau_truc", "HARD", miss == 0, f"Mọi bản ghi {t} có ánh xạ mã gốc trong BAN_DO_MA", miss)
     # ------------------------------------------------ đối chiếu nguồn (chế độ thực)
     if mode == "real":
         from import_gtfs import load_or_run
         imp = load_or_run()
         pats = imp["base_patterns"]
-        dbp = q(con, """SELECT h.MA_HUONG_GOC, GROUP_CONCAT(c.MA_GOC, '|') s FROM (SELECT * FROM DIEM_DUNG_THEO_HUONG ORDER BY MA_HUONG, THU_TU) d
-                        JOIN HUONG_TUYEN h USING (MA_HUONG) JOIN DIEM_DUNG_CHI_TIET c USING (MA_DIEM_DUNG) GROUP BY d.MA_HUONG""")
+        dbp = q(con, """SELECT h.MA_HUONG_GOC, GROUP_CONCAT(d.MA_DIEM_DUNG, '|') s FROM (SELECT * FROM DIEM_DUNG_THEO_HUONG ORDER BY MA_HUONG, THU_TU) d
+                        JOIN HUONG_TUYEN h USING (MA_HUONG) GROUP BY d.MA_HUONG""")
+        names = mapping[mapping.BANG=="DIEM_DUNG"].set_index("MA_MOI").MA_GOC.to_dict()
+        dbp["s"] = dbp.s.map(lambda seq: "|".join(names[int(i)] for i in seq.split("|")))
         src = dict(zip(pats.route_id, pats.stop_ids.map("|".join)))
         mism = [r.MA_HUONG_GOC for r in dbp.itertuples() if src.get(r.MA_HUONG_GOC) != r.s]
         C.add("G06", "pham_vi", "HARD", not mism, "Chuỗi điểm dừng mỗi hướng khớp HOÀN TOÀN feed nguồn (số điểm, thứ tự, đầu/cuối, chiều)", len(mism))
@@ -102,7 +106,7 @@ def run(db: Path, mode: str) -> dict:
         st = imp["base"].tables["stop_times"]
         md_trips = imp["base_trips"]
         md_trips = md_trips[md_trips.route_id.str.rsplit("_", n=1).str[0].isin(kept)]
-        n_md = con.execute("SELECT COUNT(*) FROM CHUYEN_XE WHERE MA_NGUON=1").fetchone()[0]
+        n_md = con.execute("SELECT COUNT(*) FROM CHUYEN_XE WHERE MA_CHUYEN_GOC LIKE 'MD:%'").fetchone()[0]
         C.add("G06d", "pham_vi", "HARD", n_md == len(md_trips), "Mọi chuyến MD của tuyến được giữ có trong CHUYEN_XE", {"nguon": len(md_trips), "csdl": n_md})
     # ------------------------------------------------ địa lý / phạm vi
     dd = q(con, "SELECT * FROM DIEM_DUNG")
@@ -112,7 +116,8 @@ def run(db: Path, mode: str) -> dict:
     C.add("G01b", "dia_ly", "WARN", far.empty, "Điểm dừng ngoại thành xa (> 35 km từ Hồ Gươm) – chỉ gắn cờ, không xóa", len(far))
     dupc = dd.duplicated(["VI_DO", "KINH_DO"], keep=False).sum()
     C.add("G02", "dia_ly", "WARN", True, "Số điểm dừng trùng tọa độ chính xác (điểm khác tuyến cùng vị trí vật lý – giữ nguyên, không gộp)", int(dupc))
-    seg = q(con, "SELECT MA_HUONG, THU_TU_DAU, MAX(KC_HAVERSINE_M) d FROM THOI_GIAN_CHANG GROUP BY 1, 2")
+    audit = pd.read_csv(md/"kiem_tra_chang.csv")
+    seg = audit.groupby(["MA_HUONG","THU_TU_DAU"]).KC_HAVERSINE_M.max().rename("d").reset_index()
     C.add("G03", "dia_ly", "WARN", (seg.d <= 5000).all(), "Khoảng cách chặng liên tiếp ≤ 5 km", int((seg.d > 5000).sum()))
     C.add("G03b", "dia_ly", "WARN", (seg.d > 0).all(), "Không có chặng dài 0 m (hai điểm liên tiếp trùng tọa độ)", int((seg.d <= 0).sum()))
     with open(GEOJSON / "ranh_gioi_vanh_dai_3.geojson", encoding="utf-8") as f:
@@ -121,12 +126,12 @@ def run(db: Path, mode: str) -> dict:
     props = gj["features"][0]["properties"]
     C.add("G04", "pham_vi", "HARD", poly.is_valid and poly.exterior.is_closed and "nguon" in props and "loai" in props,
           "Đa giác VĐ3 hợp lệ, khép kín, có nguồn & nhãn xấp xỉ", explain_validity(poly))
-    pv = q(con, "SELECT * FROM PHAM_VI_TUYEN")
+    pv = pd.read_csv(md/"pham_vi_tuyen.csv")
     kept = pv[pv.TRANG_THAI == "GIU_LAI"]
     C.add("G05", "pham_vi", "HARD", bool((kept.BANG_CHUNG != "KHONG_GIAO").all()), "Mọi tuyến giữ lại có bằng chứng giao/điểm trong VĐ3", int((kept.BANG_CHUNG == "KHONG_GIAO").sum()))
     excl = pv[pv.TRANG_THAI == "LOAI_BO"]
     C.add("G05b", "pham_vi", "HARD", bool((excl.SO_DIEM_TRONG + excl.SO_DIEM_TREN_BIEN == 0).all()), "Không tuyến nào có điểm trong VĐ3 bị loại nhầm", len(excl))
-    loc = dict(con.execute("SELECT VI_TRI_PHAM_VI, COUNT(*) FROM DIEM_DUNG_CHI_TIET GROUP BY 1").fetchall())
+    loc = dict(con.execute("SELECT VI_TRI_PHAM_VI, COUNT(*) FROM DIEM_DUNG GROUP BY 1").fetchall())
     C.add("G07", "pham_vi", "INFO", True, "Thống kê phạm vi", {"diem_trong": loc.get("TRONG", 0), "diem_tren_bien": loc.get("TREN_BIEN", 0),
                                                               "diem_ngoai_duoc_giu": loc.get("NGOAI", 0), "tuyen_giu": len(kept), "tuyen_loai": len(excl),
                                                               "tuyen_cat_bien": int(kept.CAT_BIEN.sum())})
@@ -139,7 +144,7 @@ def run(db: Path, mode: str) -> dict:
     C.add("T01b", "thoi_gian", "HARD", bool(inwin.all()), "Giờ bắt đầu nằm trong khung giờ khai báo", int((~inwin).sum()))
     hms_ok = all(int(a.split(":")[0]) * 3600 + int(a.split(":")[1]) * 60 + int(a.split(":")[2]) == b for a, b in zip(l.GIO_BAT_DAU, l.GIAY_BAT_DAU))
     C.add("T01c", "thoi_gian", "HARD", hms_ok, "GIO_BAT_DAU (HH:MM:SS, cho phép >24h) khớp GIAY_BAT_DAU")
-    t = q(con, "SELECT THOI_GIAN_PHUT, CANH_BAO, TRANG_THAI FROM THOI_GIAN_CHANG")
+    t = q(con, "SELECT MA_CHANG, THOI_GIAN_PHUT, TRANG_THAI FROM THOI_GIAN_CHANG").merge(audit,on="MA_CHANG",how="left",validate="one_to_one")
     C.add("T02", "thoi_gian", "HARD", bool((t.THOI_GIAN_PHUT > 0).all()), "Thời gian chặng > 0")
     C.add("T02b", "thoi_gian", "WARN", t.CANH_BAO.isna().all(), "Không có chặng vận tốc bất thường (giữ giá trị nguồn, gắn cờ)", t.CANH_BAO.value_counts().to_dict())
     g = q(con, "SELECT MA_CHUYEN, THU_TU, GIAY_DEN, GIAY_DI FROM GIO_DUNG_CHUYEN ORDER BY MA_CHUYEN, THU_TU")
@@ -151,19 +156,22 @@ def run(db: Path, mode: str) -> dict:
     over24 = int((g.GIAY_DEN >= 86400).sum())
     C.add("T04", "thoi_gian", "INFO", True, "Số mốc giờ ≥ 24:00:00 (lưu dạng giây từ đầu ngày dịch vụ, không cắt)", over24)
     cal = q(con, "SELECT * FROM LICH_DICH_VU")
-    nle = con.execute("SELECT COUNT(*) FROM NGOAI_LE_LICH").fetchone()[0]
+    mismatched = con.execute("""SELECT COUNT(*) FROM GIO_DUNG_CHUYEN g JOIN CHUYEN_XE c USING(MA_CHUYEN)
+        LEFT JOIN DIEM_DUNG_THEO_HUONG d ON c.MA_HUONG=d.MA_HUONG AND g.THU_TU=d.THU_TU
+        WHERE d.MA_DIEM_DUNG IS NULL""").fetchone()[0]
+    C.add("T03c", "thoi_gian", "HARD", mismatched==0, "Thứ tự giờ dừng thuộc đúng hướng của chuyến", mismatched)
     C.add("T05", "thoi_gian", "WARN", bool((cal.LA_LICH_SU == 0).all()), "Lịch dịch vụ còn hiệu lực (cảnh báo nếu là lịch lịch sử)",
           cal[["MA_DICH_VU", "NGAY_BAT_DAU", "NGAY_KET_THUC", "LA_LICH_SU"]].to_dict("records"))
-    C.add("T05b", "thoi_gian", "INFO", True, "Ngoại lệ lịch (calendar_dates) – nguồn không cung cấp", nle)
+
     est_share = float((l.TRANG_THAI.isin(["UOC_LUONG", "MO_PHONG"])).mean())
     C.add("T06", "thoi_gian", "WARN", est_share < 0.5, "Tỷ lệ dòng lịch là ước lượng/mô phỏng < 50%", round(est_share, 3))
     # ------------------------------------------------ giá vé
-    gv = q(con, "SELECT b.*, c.DON_VI_TIEN, c.TRANG_THAI, c.PHAM_VI_TINH FROM BANG_GIA_VE b LEFT JOIN GIA_VE_CHI_TIET c USING (MA_GIA_VE)")
-    C.add("F01", "gia_ve", "HARD", bool((gv.SO_TIEN >= 0).all() and (gv.DON_VI_TIEN == "VND").all()), "Giá ≥ 0, đơn vị VND")
+    gv = q(con, "SELECT * FROM BANG_GIA_VE")
+    C.add("F01", "gia_ve", "HARD", bool((gv.SO_TIEN >= 0).all() and (pd.read_csv(md/"gia_ve_chi_tiet.csv").DON_VI_TIEN=="VND").all()), "Giá ≥ 0, đơn vị VND")
     C.add("F02", "gia_ve", "HARD", bool(gv.TRANG_THAI.notna().all()), "Mọi giá vé có trạng thái nguồn gốc (ước lượng được gắn nhãn)")
     C.add("F03", "gia_ve", "HARD", bool((gv[gv.LOAI_VE.str.startswith("VE_THANG")].PHAM_VI_TINH == "MOI_THANG").all()), "Vé tháng không bị tính theo lượt lên xe")
     # ------------------------------------------------ đi bộ
-    w = q(con, "SELECT * FROM KET_NOI_DI_BO")
+    w = q(con, "SELECT * FROM KET_NOI_DI_BO").merge(pd.read_csv(md/"kiem_tra_di_bo.csv"),on="MA_KET_NOI",how="left",validate="one_to_one")
     dmax = cfg["di_bo"]["khoang_cach_toi_da_met"]
     v = cfg["di_bo"]["van_toc_di_bo_m_s"]
     C.add("W01", "di_bo", "HARD", bool((w.MA_DIEM_DAU != w.MA_DIEM_CUOI).all() and not w.duplicated(["MA_DIEM_DAU", "MA_DIEM_CUOI"]).any()),
@@ -175,10 +183,10 @@ def run(db: Path, mode: str) -> dict:
     C.add("W05", "di_bo", "INFO", True, "Phân bố phương pháp tính khoảng cách đi bộ", w.PHUONG_PHAP.value_counts().to_dict())
     # ------------------------------------------------ nguồn gốc
     bad = 0
-    for tbl in ("LICH_HOAT_DONG", "THOI_GIAN_CHANG", "KET_NOI_DI_BO", "GIA_VE_CHI_TIET"):
+    for tbl in ("LICH_HOAT_DONG", "THOI_GIAN_CHANG", "KET_NOI_DI_BO", "BANG_GIA_VE"):
         bad += con.execute(f"SELECT COUNT(*) FROM {tbl} WHERE TRANG_THAI NOT IN ({','.join(repr(x) for x in TRANG_THAI_HOP_LE)})").fetchone()[0]
     C.add("P01", "nguon_goc", "HARD", bad == 0, "Mọi bản ghi vận hành có trạng thái nguồn gốc hợp lệ", bad)
-    info = dict(con.execute("SELECT KHOA, GIA_TRI FROM THONG_TIN_BO_DU_LIEU").fetchall())
+    info = read_json(md/"thong_tin_bo_du_lieu.json")
     C.add("P02", "nguon_goc", "HARD", "CHE_DO_DU_LIEU" in info and "LA_CSDL_DEMO_MAC_DINH" in info, "CSDL ghi rõ chế độ dữ liệu và có phải demo mặc định", info.get("CHE_DO_DU_LIEU"))
     con.close()
     out = {"db": str(db.name), "mode": mode, "thoi_diem": now_iso(), "tong_hop": C.summary(), "ket_qua": C.results, "so_dong": counts}

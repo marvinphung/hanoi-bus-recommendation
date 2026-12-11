@@ -6,6 +6,7 @@ import gzip
 import http.client
 import json
 import math
+import os
 import random
 import re
 import signal
@@ -124,13 +125,10 @@ class Audit:
         self.segment = {(h,k,b):t for h,k,b,t in db.execute('select MA_HUONG,THU_TU_DAU,KHUNG_GIO,THOI_GIAN_PHUT from THOI_GIAN_CHANG')}
         self.windows = list(db.execute('select MA_HUONG,NGAY_HOAT_DONG,GIAY_BAT_DAU,GIAY_KET_THUC,GIAN_CACH_PHUT,TRANG_THAI from LICH_HOAT_DONG'))
         self.service = {i:tuple(rest) for i,*rest in db.execute('select MA_DICH_VU,THU_2,THU_3,THU_4,THU_5,THU_6,THU_7,CHU_NHAT,NGAY_BAT_DAU,NGAY_KET_THUC from LICH_DICH_VU')}
-        self.exceptions = dict(db.execute("select MA_DICH_VU,LOAI_NGOAI_LE from NGOAI_LE_LICH where NGAY='2018-06-12'"))
         self.trip_service = {str(i):s for i,s in db.execute('select MA_CHUYEN,MA_DICH_VU from CHUYEN_XE')}
         self.db.close()
 
     def active(self,i):
-        if i in self.exceptions:
-            return self.exceptions[i]==1
         s=self.service[i]
         return s[1] and s[-2]<='2018-06-12'<=s[-1]
 
@@ -241,7 +239,7 @@ def database():
             integrity=list(db.execute('pragma integrity_check'))
             fk=list(db.execute('pragma foreign_key_check'))
             result[path.name]={'integrity':integrity,'fk_violations':fk,'tables':{}}
-            for name,sql in db.execute("select name,sql from sqlite_master where type='table' order by name"):
+            for name,sql in db.execute("select name,sql from sqlite_master where type='table' and name not glob 'sqlite_*' order by name"):
                 cnt=db.execute(f'select count(*) from "{name}"').fetchone()[0]
                 counts.append(dict(database=path.name,table=name,rows=cnt))
                 result[path.name]['tables'][name]=dict(rows=cnt,sql=sql,columns=list(db.execute(f'pragma table_info("{name}")')),fk=list(db.execute(f'pragma foreign_key_list("{name}")')),indexes=list(db.execute(f'pragma index_list("{name}")')))
@@ -530,6 +528,9 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--group',choices=['quick','full','benchmark','browser'],default='quick')
     args=parser.parse_args()
+    if args.group=='browser':
+        # Bài kiểm tra ngoại tuyến chặn toàn bộ yêu cầu ra ngoài localhost.
+        os.environ['HANOIBUS_TILE_URL']='' 
     for name in ('logs','screenshots','scenarios','workflow','topsis'):
         (OUT/'evidence'/name).mkdir(parents=True,exist_ok=True)
     with server() as (port,startup,pid):

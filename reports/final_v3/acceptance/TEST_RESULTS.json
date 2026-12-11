@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-12-11T18:52:31.368434+07:00",
+  "argv": [
+    "-c",
+    "--group",
+    "full"
+  ],
+  "readiness": "pending manual review",
+  "counts": {
+    "PASS": 435,
+    "FAIL": 0,
+    "SKIP": 0,
+    "BLOCKED": 0,
+    "NOT_RUN": 0
+  },
+  "alternatives": 1291,
+  "scenario_count": 250,
+  "demo": [
+    "KB01-lai",
+    "CS02-walking"
+  ]
+}

@@ -21,7 +21,7 @@ import pandas as pd
 import yaml
 
 import collect_data
-from common import (CONFIG, DATABASE, DB_REAL, DB_SYNTHETIC, METADATA, PROCESSED, RAW, REPORTS, ROOT, SYNTHETIC, connect,
+from common import (metadata_dir, CONFIG, DATABASE, DB_REAL, DB_SYNTHETIC, METADATA, PROCESSED, RAW, REPORTS, ROOT, SYNTHETIC, connect,
                     get_logger, load_yaml, now_iso, read_json, rel, sha256_file, write_json)
 
 log = get_logger("build_all")
@@ -38,7 +38,7 @@ def step(name, fn, *a, **k):
 # ------------------------------------------------------------------ ERD
 def write_erd(db=DB_REAL):
     con = connect(db)
-    tables = [r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table' ORDER BY rowid")]
+    tables = [r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%' ORDER BY rowid")]
     lines = ["%% Sơ đồ ERD sinh tự động từ CSDL thực tế (scripts/build_all.py::write_erd).",
              "%% Khóa ngoại phức hợp được ghi rõ nhóm cột trong nhãn quan hệ và trong chú thích %% bên dưới.",
              "erDiagram"]
@@ -132,10 +132,8 @@ def write_metadata(real_ok: bool, synth_ok: bool, default: str):
     ]
     write_json(METADATA / "sources.json", {"cap_nhat": now_iso(), "so_nguon_da_thu": len(srcs), "nguon": srcs})
     if real_ok:
-        con = connect(DB_REAL)
-        pd.read_sql_query("SELECT * FROM NGUON_GOC_TRUONG ORDER BY 1,2,3", con).to_csv(METADATA / "provenance.csv", index=False, encoding="utf-8")
-        pd.read_sql_query("SELECT * FROM BAN_DO_MA ORDER BY 1,2", con).to_csv(METADATA / "id_mapping.csv", index=False, encoding="utf-8")
-        con.close()
+        for original, alias in (("nguon_goc_truong", "provenance"), ("ban_do_ma", "id_mapping")):
+            (METADATA / (alias + ".csv")).write_bytes((metadata_dir(DB_REAL) / (original + ".csv")).read_bytes())
     write_json(METADATA / "assumptions.json", {
         "estimation": load_yaml("estimation.yaml"), "scope": load_yaml("scope.yaml"),
         "cong_thuc": {
@@ -153,8 +151,8 @@ def write_metadata(real_ok: bool, synth_ok: bool, default: str):
         if not ok or not db.exists():
             continue
         con = connect(db)
-        info = dict(con.execute("SELECT KHOA, GIA_TRI FROM THONG_TIN_BO_DU_LIEU").fetchall())
-        tabs = [r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name")]
+        info = read_json(metadata_dir(db)/"thong_tin_bo_du_lieu.json")
+        tabs = [r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%' ORDER BY name")]
         counts = {t: con.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0] for t in tabs}
         con.close()
         manifest["bo_du_lieu"][key] = {"csdl": rel(db), "kich_thuoc_byte": db.stat().st_size, "sha256": sha256_file(db), "thu_muc_csv": rel(csv_dir),

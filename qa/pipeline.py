@@ -13,7 +13,7 @@ from qa.run_acceptance import OUT, ROOT, dump
 def tables(path):
     with sqlite3.connect(path.as_uri()+'?mode=ro',uri=True) as db:
         return {name:(len(rows),hashlib.sha256(repr(sorted(rows,key=repr)).encode()).hexdigest())
-                for (name,) in db.execute("select name from sqlite_master where type='table'")
+                for (name,) in db.execute("select name from sqlite_master where type='table' and name not glob 'sqlite_*'")
                 for rows in [list(db.execute(f'SELECT * FROM "{name}"'))]}
 
 

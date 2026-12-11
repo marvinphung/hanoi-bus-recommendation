@@ -1,0 +1,156 @@
+{
+  "mode": "synthetic",
+  "db": "xe_buyt_ha_noi_mo_phong.sqlite3",
+  "thoi_diem": "2026-12-11T12:35:23+00:00",
+  "thong_ke": {
+    "so_nut": 873,
+    "so_canh": 4565,
+    "so_canh_chay_xe": 483,
+    "so_canh_di_bo": 4082,
+    "tplt_yeu": {
+      "so_thanh_phan": 1,
+      "lon_nhat": 873,
+      "kich_thuoc_top5": [
+        873
+      ]
+    },
+    "tplt_manh": {
+      "so_thanh_phan": 1,
+      "lon_nhat": 873,
+      "ty_le_lon_nhat": 1.0,
+      "kich_thuoc_top5": [
+        873
+      ]
+    },
+    "diem_co_lap": 0,
+    "diem_dung_chung_nhieu_huong": 734,
+    "diem_co_lien_ket_di_bo": 836,
+    "ty_le_diem_co_di_bo": 0.9576,
+    "lien_thong_cap_huong": {
+      "so_thanh_phan": 1,
+      "lon_nhat": 90,
+      "tong_huong": 90
+    },
+    "huong_bi_tach": 0
+  },
+  "kich_ban": [
+    {
+      "ma_kich_ban": "KB01",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 15,
+        "den": 15
+      },
+      "so_huong_truc_tiep_tinh": 2
+    },
+    {
+      "ma_kich_ban": "KB02",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 15,
+        "den": 18
+      },
+      "so_huong_truc_tiep_tinh": 8
+    },
+    {
+      "ma_kich_ban": "KB03",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 15,
+        "den": 10
+      },
+      "so_huong_truc_tiep_tinh": 8
+    },
+    {
+      "ma_kich_ban": "KB04",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 15,
+        "den": 7
+      },
+      "so_huong_truc_tiep_tinh": 0
+    },
+    {
+      "ma_kich_ban": "KB05",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 17,
+        "den": 16
+      },
+      "so_huong_truc_tiep_tinh": 2
+    },
+    {
+      "ma_kich_ban": "KB06",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 10,
+        "den": 2
+      },
+      "so_huong_truc_tiep_tinh": 1
+    },
+    {
+      "ma_kich_ban": "KB07",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 7,
+        "den": 11
+      },
+      "so_huong_truc_tiep_tinh": 0
+    },
+    {
+      "ma_kich_ban": "KB08",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 11,
+        "den": 4
+      },
+      "so_huong_truc_tiep_tinh": 2
+    },
+    {
+      "ma_kich_ban": "KB09",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 16,
+        "den": 17
+      },
+      "so_huong_truc_tiep_tinh": 2
+    },
+    {
+      "ma_kich_ban": "KB10",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 13,
+        "den": 15
+      },
+      "so_huong_truc_tiep_tinh": 3
+    },
+    {
+      "ma_kich_ban": "KB11",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 15,
+        "den": 15
+      },
+      "so_huong_truc_tiep_tinh": 2
+    },
+    {
+      "ma_kich_ban": "KB12",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 5,
+        "den": 10
+      },
+      "so_huong_truc_tiep_tinh": 1
+    },
+    {
+      "ma_kich_ban": "KB14",
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "so_diem_dung_gan": {
+        "di": 11,
+        "den": 12
+      },
+      "so_huong_truc_tiep_tinh": 2
+    }
+  ],
+  "luu_y": "Kiểm toán đồ thị tĩnh cho QA dữ liệu; không phải bộ tìm đường; không xét giờ chạy."
+}

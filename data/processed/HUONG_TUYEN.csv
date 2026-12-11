@@ -1,205 +1,205 @@
-MA_HUONG,MA_TUYEN,CHIEU_DI,MA_HUONG_GOC,MO_TA,LA_VONG,SO_DIEM_DUNG,CHU_KY_MAU,MA_NGUON
-1,1,CHIEU_1,01_1,CHIEU_1: Phố Ngô Gia Khảm → 01_1_S36,0,36,4e14e0b665695221,1
-2,1,CHIEU_2,01_2,CHIEU_2: 01_2_S1 → Phố Ngô Gia Khảm,0,35,c71ebaaec790755c,1
-3,2,CHIEU_1,02_1,CHIEU_1: Đường Trần Khánh Dư → 02_1_S38,0,38,79b15f65ed1c47a9,1
-4,2,CHIEU_2,02_2,CHIEU_2: 02_2_S1 → Đường Trần Khánh Dư,0,33,fd8a6b1c05310248,1
-5,3,CHIEU_1,03A_1,CHIEU_1: Đường Giải Phóng → Phố Ngô Gia Khảm,0,20,a33095ec184aaa36,1
-6,3,CHIEU_2,03A_2,CHIEU_2: Phố Ngô Gia Khảm → Đường Giải Phóng,0,22,78b1a26b0e4701a5,1
-7,4,CHIEU_1,03B_1,CHIEU_1: Đường Ngọc Hồi → Đường Phúc Lợi,0,19,c58af7964c982b6d,1
-8,4,CHIEU_2,03B_2,CHIEU_2: Đường Phúc Lợi → Đường Ngọc Hồi,0,21,7cf07b1001d3a2e6,1
-9,5,CHIEU_1,04_1,CHIEU_1: Đường Yên Phụ → Đường Ngọc Hồi,0,28,844631acf592bf9a,1
-10,5,CHIEU_2,04_2,CHIEU_2: Đường Ngọc Hồi → Đường Yên Phụ,0,26,bae3e460569e153c,1
-11,6,CHIEU_1,05_1,CHIEU_1: Phố Nguyễn Duy Trinh → Đường Trại Gà,0,33,1b160deabc82fb2d,1
-12,6,CHIEU_2,05_2,CHIEU_2: Đường Trại Gà → Phố Nguyễn Duy Trinh,0,32,ccfe362392ed9db4,1
-13,7,CHIEU_1,06A_1,CHIEU_1: Đường Giải Phóng → Quốc lộ 1,0,45,320abf07fbac8c40,1
-14,7,CHIEU_2,06A_2,CHIEU_2: Quốc lộ 1 → Đường Giải Phóng,0,43,5a32b5fd916e2563,1
-15,8,CHIEU_1,06B_1,CHIEU_1: Đường Giải Phóng → Đường Tỉnh 427,0,29,9b1d3bac1fd5686e,1
-16,8,CHIEU_2,06B_2,CHIEU_2: Đường Tỉnh 427 → Đường Giải Phóng,0,27,2e2ddcc6df457718,1
-17,9,CHIEU_1,06C_1,CHIEU_1: Đường Giải Phóng → Đê Hữu Hồng,0,37,07f7bad4117f2d60,1
-18,9,CHIEU_2,06C_2,CHIEU_2: Đê Hữu Hồng → Đường Giải Phóng,0,35,5606be02495e2998,1
-19,10,CHIEU_1,06D_1,CHIEU_1: Đường Giải Phóng → 06D_1_S43,0,43,8d9707a32b6f9c54,1
-20,10,CHIEU_2,06D_2,CHIEU_2: 06D_2_S1 → Đường Giải Phóng,0,41,2c56ee46738cec78,1
-21,11,CHIEU_1,06E_1,CHIEU_1: Đường Giải Phóng → 06E_1_S42,0,42,cc34b55e86e664d7,1
-22,11,CHIEU_2,06E_2,CHIEU_2: 06E_2_S1 → Đường Giải Phóng,0,40,364bc86880c2925b,1
-23,12,CHIEU_1,07_1,CHIEU_1: Phố Huỳnh Thúc Kháng → 07_1_S29,0,29,7128261308af437c,1
-24,12,CHIEU_2,07_2,CHIEU_2: 07_2_S1 → Phố Huỳnh Thúc Kháng,0,26,97ae55460376af20,1
-25,13,CHIEU_1,08A_1,CHIEU_1: Đường Yên Phụ → Đường Đông Mỹ,0,37,235dbd2710de21b8,1
-26,13,CHIEU_2,08A_2,CHIEU_2: Đường Đông Mỹ → Đường Yên Phụ,0,35,ade3e6cd76036398,1
-27,14,CHIEU_1,08B_1,CHIEU_1: Đường Yên Phụ → Đê Hữu Hồng,0,34,9be1d33b5f475fee,1
-28,14,CHIEU_2,08B_2,CHIEU_2: Đê Hữu Hồng → Đường Yên Phụ,0,32,a69fbc848a9e3edf,1
-29,15,CHIEU_1,09_1,CHIEU_1: Phố Đinh Tiên Hoàng → Phố Đinh Tiên Hoàng,1,36,fb9b6219829e8f57,1
-30,15,CHIEU_2,09_2,CHIEU_2: Phố Đinh Tiên Hoàng → Phố Đinh Tiên Hoàng,1,39,452104136952145a,1
-31,16,CHIEU_1,10A_1,CHIEU_1: Đường Trần Nhật Duật → Đường Minh Khai,0,25,eca2b2b38e2fcbdc,1
-32,16,CHIEU_2,10A_2,CHIEU_2: Đường Minh Khai → Đường Trần Nhật Duật,0,23,8d38a04428fabb0c,1
-33,17,CHIEU_1,10B_1,CHIEU_1: Đường Yên Phụ → Đường Trung Mầu,0,27,e9d1d962d2d80463,1
-34,17,CHIEU_2,10B_2,CHIEU_2: Đường Trung Mầu → Đường Yên Phụ,0,26,9bca2c1af783129e,1
-35,18,CHIEU_1,11_1,CHIEU_1: Phố Trần Bình Trọng → 11_1_S27,0,27,9b40d9ebe542fad5,1
-36,18,CHIEU_2,11_2,CHIEU_2: 11_2_S1 → Phố Trần Bình Trọng,0,26,d54d7667c102a0dc,1
-37,19,CHIEU_1,12_1,CHIEU_1: Đường Nguyễn Văn Huyên → Đường Đại Hưng,0,42,7aa180e7cbc49e85,1
-38,19,CHIEU_2,12_2,CHIEU_2: Đường Đại Hưng → Đường Nguyễn Văn Huyên,0,40,bff06ba411046bba,1
-39,20,CHIEU_1,13_1,CHIEU_1: Phố Trịnh Công Sơn → Tây Thăng Long,0,21,092c1bdeed268904,1
-40,20,CHIEU_2,13_2,CHIEU_2: Tây Thăng Long → Phố Trịnh Công Sơn,0,23,fe91dc31a8b3fc7f,1
-41,21,CHIEU_1,14_1,CHIEU_1: Phố Đinh Tiên Hoàng → Đường Tân Xuân,0,23,1aa09b128443f199,1
-42,21,CHIEU_2,14_2,CHIEU_2: Đường Tân Xuân → Phố Đinh Tiên Hoàng,0,24,9dc365319d424167,1
-43,22,CHIEU_1,15_1,CHIEU_1: Phố Ngô Gia Khảm → Quốc lộ 3,0,46,a478553653a83e02,1
-44,22,CHIEU_2,15_2,CHIEU_2: Quốc lộ 3 → Phố Ngô Gia Khảm,0,46,22d131d11cd4c767,1
-45,23,CHIEU_1,16_1,CHIEU_1: Đường Phạm Hùng → Đường Ngọc Hồi,0,26,285d631449419008,1
-46,23,CHIEU_2,16_2,CHIEU_2: Đường Ngọc Hồi → Đường Phạm Hùng,0,25,7e49ed33979937c6,1
-47,24,CHIEU_1,17_1,CHIEU_1: Đường Yên Phụ → 17_1_S43,0,43,e6caf983a116d06d,1
-48,24,CHIEU_2,17_2,CHIEU_2: 17_2_S1 → Đường Yên Phụ,0,41,d6eb423b53caf773,1
-49,25,CHIEU_1,18_1,CHIEU_1: Phố Trần Đại Nghĩa → Phố Trần Đại Nghĩa,1,35,af082d440ac9641b,1
-50,25,CHIEU_2,18_2,CHIEU_2: Phố Trần Đại Nghĩa → Phố Trần Đại Nghĩa,1,40,288efa82b0fe87a1,1
-51,26,CHIEU_1,19_1,CHIEU_1: Đường Trần Khánh Dư → Đường Hoàng Tùng,0,39,c9b0491519263357,1
-52,26,CHIEU_2,19_2,CHIEU_2: Đường Hoàng Tùng → Đường Trần Khánh Dư,0,42,02db7bd390752dbe,1
-53,27,CHIEU_1,20A_1,CHIEU_1: Phố Huỳnh Thúc Kháng → Đường Vạn Xuân,0,28,fc1d605c8b496d83,1
-54,27,CHIEU_2,20A_2,CHIEU_2: Đường Vạn Xuân → Phố Huỳnh Thúc Kháng,0,27,64ec3a66d7179b8a,1
-55,28,CHIEU_1,20B_1,CHIEU_1: Phố Huỳnh Thúc Kháng → Phố Chùa Thông,0,49,f41af0654c55f013,1
-56,28,CHIEU_2,20B_2,CHIEU_2: Phố Chùa Thông → Phố Huỳnh Thúc Kháng,0,47,f98450e9b2aef71f,1
-57,29,CHIEU_1,21A_1,CHIEU_1: Đường Giải Phóng → Đường Quang Trung,0,31,946a59c431963100,1
-58,29,CHIEU_2,21A_2,CHIEU_2: Đường Quang Trung → Đường Giải Phóng,0,32,abffb69f8c576409,1
-59,30,CHIEU_1,21B_1,CHIEU_1: 21B_1_S1 → Đường Phạm Hùng,0,29,7b74f0dfcc001054,1
-60,30,CHIEU_2,21B_2,CHIEU_2: Đường Phạm Hùng → 21B_2_S31,0,31,ac024e3d3b5b37db,1
-61,31,CHIEU_1,22A_1,CHIEU_1: Phố Ngô Gia Khảm → Đường Phạm Hùng,0,20,b500a5d1b9f902f1,1
-62,31,CHIEU_2,22A_2,CHIEU_2: Đường Phạm Hùng → Phố Ngô Gia Khảm,0,22,61f0c15a588f3473,1
-63,32,CHIEU_1,22B_1,CHIEU_1: 22B_1_S1 → Đường Phạm Hùng,0,28,a10b45f997691434,1
-64,32,CHIEU_2,22B_2,CHIEU_2: Đường Phạm Hùng → 22B_2_S26,0,26,574680f8b387780a,1
-65,33,CHIEU_1,22C_1,CHIEU_1: Đường Giải Phóng → Phố Nguyễn Trác,0,29,121a2de2b515281d,1
-66,33,CHIEU_2,22C_2,CHIEU_2: Phố Nguyễn Trác → Đường Giải Phóng,0,28,7ff5ddc760d3d82d,1
-67,34,CHIEU_1,23_1,CHIEU_1: Phố Nguyễn Công Trứ → Phố Ngô Thì Nhậm,1,36,4afbfe59d80c7c52,1
-68,34,CHIEU_2,23_2,CHIEU_2: Phố Ngô Thì Nhậm → Phố Nguyễn Công Trứ,1,37,2b97c3036e5903bd,1
-69,35,CHIEU_1,24_1,CHIEU_1: Đường Yên Phụ → Phố Huỳnh Thúc Kháng,0,27,dd8a356fad2ba639,1
-70,35,CHIEU_2,24_2,CHIEU_2: Phố Huỳnh Thúc Kháng → Đường Yên Phụ,0,28,dadb2facaeedca0f,1
-71,36,CHIEU_1,25_1,CHIEU_1: Đường Bờ kênh → Đường Giải Phóng,0,37,2258a0c5e7d7e27a,1
-72,36,CHIEU_2,25_2,CHIEU_2: Đường Giải Phóng → Đường Bờ kênh,0,34,fad72521c7d6da41,1
-73,37,CHIEU_1,26_1,CHIEU_1: Đường Tam Trinh → Đường Lê Đức Thọ,0,34,cbf392b34dee4f60,1
-74,37,CHIEU_2,26_2,CHIEU_2: Đường Lê Đức Thọ → Đường Tam Trinh,0,34,6823434a5d865669,1
-75,38,CHIEU_1,27_1,CHIEU_1: 27_1_S1 → Phố Đỗ Nhuận,0,40,97330d2a722b484e,1
-76,38,CHIEU_2,27_2,CHIEU_2: Phố Đỗ Nhuận → 27_2_S38,0,38,70cd782d26412387,1
-77,39,CHIEU_1,28_1,CHIEU_1: Đường Giải Phóng → Đường Đức Thắng,0,30,7f2851f120f43f88,1
-78,39,CHIEU_2,28_2,CHIEU_2: Đường Đức Thắng → Đường Giải Phóng,0,30,4c4ea9bae1dc9e7b,1
-79,40,CHIEU_1,29_1,CHIEU_1: Đường Giải Phóng → Đường Hạ Hội,0,42,0737fa2b0ecd9d1e,1
-80,40,CHIEU_2,29_2,CHIEU_2: Đường Hạ Hội → Đường Giải Phóng,0,43,d953290e0c901318,1
-81,41,CHIEU_1,30_1,CHIEU_1: Đường Tam Trinh → Đường Phạm Hùng,0,31,1e966474f9adf82b,1
-82,41,CHIEU_2,30_2,CHIEU_2: Đường Phạm Hùng → Đường Tam Trinh,0,32,7540102584225072,1
-83,42,CHIEU_1,31_1,CHIEU_1: Phố Trần Đại Nghĩa → Đường Đức Thắng,0,36,fbab59e8201f092b,1
-84,42,CHIEU_2,31_2,CHIEU_2: Đường Đức Thắng → Phố Trần Đại Nghĩa,0,36,3c337b40516440a2,1
-85,43,CHIEU_1,32_1,CHIEU_1: Đường Giải Phóng → Đường Cầu Diễn,0,32,de2ec3326c7adbae,1
-86,43,CHIEU_2,32_2,CHIEU_2: Đường Cầu Diễn → Đường Giải Phóng,0,30,603d4d2f488ffc44,1
-87,44,CHIEU_1,33_1,CHIEU_1: 33_1_S1 → Đường Xuân La,0,38,90efdb999fa62878,1
-88,44,CHIEU_2,33_2,CHIEU_2: Đường Xuân La → 33_2_S38,0,38,0d4e5968f0ae9e8f,1
-89,45,CHIEU_1,34_1,CHIEU_1: Đường Phạm Hùng → Phố Ngô Gia Khảm,0,26,c9dc056b6b01e690,1
-90,45,CHIEU_2,34_2,CHIEU_2: Phố Ngô Gia Khảm → Đường Phạm Hùng,0,27,ea94cb06efb88c70,1
-91,46,CHIEU_1,35A_1,CHIEU_1: Đường Trần Khánh Dư → Phố Đỗ Nhuận,0,34,1efdf89ca58811d2,1
-92,46,CHIEU_2,35A_2,CHIEU_2: Phố Đỗ Nhuận → Đường Trần Khánh Dư,0,31,bd429360f8c77297,1
-93,47,CHIEU_1,35B_1,CHIEU_1: Phố Đỗ Nhuận → Quốc lộ 23,0,29,8a7e69add3f21b83,1
-94,47,CHIEU_2,35B_2,CHIEU_2: Quốc lộ 23 → Phố Đỗ Nhuận,0,28,37410a66a7029a09,1
-95,48,CHIEU_1,36_1,CHIEU_1: Đường Yên Phụ → Phố Nguyễn Duy Trinh,0,25,67081ad1a6285ae5,1
-96,48,CHIEU_2,36_2,CHIEU_2: Phố Nguyễn Duy Trinh → Đường Yên Phụ,0,23,2a9a79cfcea7a922,1
-97,49,CHIEU_1,37_1,CHIEU_1: Đường Giải Phóng → Đường Chúc Sơn,0,40,a5cdf71092ba0518,1
-98,49,CHIEU_2,37_2,CHIEU_2: Đường Chúc Sơn → Đường Giải Phóng,0,37,03f5cece36ef6c83,1
-99,50,CHIEU_1,38_1,CHIEU_1: Phố Đỗ Nhuận → Đường Tam Trinh,0,35,4d318086b3468eae,1
-100,50,CHIEU_2,38_2,CHIEU_2: Đường Tam Trinh → Phố Đỗ Nhuận,0,34,10188955cdabe721,1
-101,51,CHIEU_1,39_1,CHIEU_1: Đường Nguyễn Văn Huyên → Phố Đống Kỳ,0,38,85976de145dcfebc,1
-102,51,CHIEU_2,39_2,CHIEU_2: Phố Đống Kỳ → Đường Nguyễn Văn Huyên,0,37,1b75f9e78a1f16ed,1
-103,52,CHIEU_1,40_1,CHIEU_1: Phố Trần Bình Trọng → Quốc lộ 5,0,32,2c68fe928f5e3526,1
-104,52,CHIEU_2,40_2,CHIEU_2: Quốc lộ 5 → Phố Trần Bình Trọng,0,32,7fbc374b6e946584,1
-105,53,CHIEU_1,41_1,CHIEU_1: Đường Âu Cơ → Đường Giải Phóng,0,20,46272c89a40f331e,1
-106,53,CHIEU_2,41_2,CHIEU_2: Đường Giải Phóng → Đường Âu Cơ,0,25,494ca08119d344b2,1
-107,54,CHIEU_1,42_1,CHIEU_1: Đường Giải Phóng → Phố Đức Giang,0,27,a422f9e83137291d,1
-108,54,CHIEU_2,42_2,CHIEU_2: Phố Đức Giang → Đường Giải Phóng,0,26,224e98e60eab8387,1
-109,55,CHIEU_1,43_1,CHIEU_1: Phố Trần Bình Trọng → Đường Cao Lỗ,0,36,7ec8085fddaa01de,1
-110,55,CHIEU_2,43_2,CHIEU_2: Đường Cao Lỗ → Phố Trần Bình Trọng,0,34,547a34002a0b14e8,1
-111,56,CHIEU_1,44_1,CHIEU_1: Đường Trần Khánh Dư → Đường Phạm Hùng,0,25,a31719afd04aaeb8,1
-112,56,CHIEU_2,44_2,CHIEU_2: Đường Phạm Hùng → Đường Trần Khánh Dư,0,28,7461f8704707a675,1
-113,57,CHIEU_1,45_1,CHIEU_1: Đường Số 1 Times City - 458 Minh Khai → Phố Đỗ Nhuận,0,33,0c2af127d1acff15,1
-114,57,CHIEU_2,45_2,CHIEU_2: Phố Đỗ Nhuận → Đường Số 1 Times City - 458 Minh Khai,0,30,b7375cfc145b93cc,1
-115,58,CHIEU_1,46_1,CHIEU_1: Đường Phạm Hùng → Đường Cao Lỗ,0,27,621a9b60b5c33487,1
-116,58,CHIEU_2,46_2,CHIEU_2: Đường Cao Lỗ → Đường Phạm Hùng,0,26,979bf22cc8e316a4,1
-117,59,CHIEU_1,47A_1,CHIEU_1: Đường Yên Phụ → Đường Chợ Gốm,0,18,a851e558739437bb,1
-118,59,CHIEU_2,47A_2,CHIEU_2: Đường Chợ Gốm → Đường Yên Phụ,0,18,73e876386f61e788,1
-119,60,CHIEU_1,47B_1,CHIEU_1: Phố Trần Đại Nghĩa → Đường Kim Lan,0,17,7196e9c56941e19b,1
-120,60,CHIEU_2,47B_2,CHIEU_2: Đường Kim Lan → Phố Trần Đại Nghĩa,0,15,8092c14e79630f15,1
-121,61,CHIEU_1,48_1,CHIEU_1: Đường Nguyễn Văn Linh → Đường Ngọc Hồi,0,28,fc711911c5141dfb,1
-122,61,CHIEU_2,48_2,CHIEU_2: Đường Ngọc Hồi → Đường Nguyễn Văn Linh,0,28,e9b178f74af98ff9,1
-123,62,CHIEU_1,49_1,CHIEU_1: Đường Trần Khánh Dư → Phố Nguyễn Cơ Thạch,0,26,f83771119729d87b,1
-124,62,CHIEU_2,49_2,CHIEU_2: Phố Nguyễn Cơ Thạch → Đường Trần Khánh Dư,0,22,7ff5dcf1740d7204,1
-125,63,CHIEU_1,50_1,CHIEU_1: Đường Yên Phụ → Đường Lê Đức Thọ,0,27,b6ea4a40d6cea93e,1
-126,63,CHIEU_2,50_2,CHIEU_2: Đường Lê Đức Thọ → Đường Yên Phụ,0,34,122cf26f530b338c,1
-127,64,CHIEU_1,51_1,CHIEU_1: Đường Trần Khánh Dư → Phố Khúc Thừa Dụ,0,25,9be998514e505799,1
-128,64,CHIEU_2,51_2,CHIEU_2: Phố Khúc Thừa Dụ → Đường Trần Khánh Dư,0,28,ef49a03f4a69ea34,1
-129,65,CHIEU_1,52A_1,CHIEU_1: Phố Trần Bình Trọng → Đường Dương Đức Hiền,0,33,12e0eb2140cf3d2c,1
-130,65,CHIEU_2,52A_2,CHIEU_2: Đường Dương Đức Hiền → Phố Trần Bình Trọng,0,34,077efd39ebc9e594,1
-131,66,CHIEU_1,52B_1,CHIEU_1: Phố Trần Bình Trọng → Đường Ỷ Lan,0,32,68db6bcdc9cdd8b0,1
-132,66,CHIEU_2,52B_2,CHIEU_2: Đường Ỷ Lan → Phố Trần Bình Trọng,0,32,e3a770378ae430a6,1
-133,67,CHIEU_1,53A_1,CHIEU_1: Đường Hoàng Quốc Việt → Đường Cao Lỗ,0,29,d256ca3ad79cff3b,1
-134,67,CHIEU_2,53A_2,CHIEU_2: Đường Cao Lỗ → Đường Hoàng Quốc Việt,0,28,fb32fe84ae5101e8,1
-135,68,CHIEU_1,53B_1,CHIEU_1: Đường Phạm Hùng → 53B_1_S22,0,22,2fa9201559c18a66,1
-136,68,CHIEU_2,53B_2,CHIEU_2: 53B_2_S1 → Đường Phạm Hùng,0,21,9c61cc632fca044d,1
-137,69,CHIEU_1,54_1,CHIEU_1: Đường Yên Phụ → 54_1_S44,0,44,7528821b60e4ec60,1
-138,69,CHIEU_2,54_2,CHIEU_2: 54_2_S1 → Đường Yên Phụ,0,42,1a8cf99b61ae2628,1
-139,70,CHIEU_1,55_1,CHIEU_1: Đường Số 1 Times City - 458 Minh Khai → Phố Huỳnh Thúc Kháng,0,35,317653572efa94fa,1
-140,70,CHIEU_2,55_2,CHIEU_2: Phố Huỳnh Thúc Kháng → Đường Số 1 Times City - 458 Minh Khai,0,34,7f3be2f08489b7ca,1
-141,71,CHIEU_1,55B_1,CHIEU_1: 55B_1_S1 → Phố Huỳnh Thúc Kháng,0,34,196a99d3305b0c3a,1
-142,71,CHIEU_2,55B_2,CHIEU_2: Phố Huỳnh Thúc Kháng → 55B_2_S33,0,33,b1e3fa14952442b3,1
-143,72,CHIEU_1,56A_1,CHIEU_1: Phố Đỗ Nhuận → Đường tỉnh 296,0,29,7c4277814f83c924,1
-144,72,CHIEU_2,56A_2,CHIEU_2: Đường tỉnh 296 → Phố Đỗ Nhuận,0,29,f27bd878b3f93233,1
-145,73,CHIEU_1,57_1,CHIEU_1: Phố Đỗ Nhuận → 57_1_S59,0,59,22c2122cb313940b,1
-146,73,CHIEU_2,57_2,CHIEU_2: 57_2_S1 → Phố Đỗ Nhuận,0,60,b258ac8c9d531259,1
-147,74,CHIEU_1,58_1,CHIEU_1: Đường Yên Phụ → Đường tỉnh 312,0,48,72c061749f17b637,1
-148,74,CHIEU_2,58_2,CHIEU_2: Đường tỉnh 312 → Đường Yên Phụ,0,48,6a192b38c2558a47,1
-149,75,CHIEU_1,59_1,CHIEU_1: 59_1_S1 → Đường Cao Lỗ,0,39,c8189bf03066e5e8,1
-150,75,CHIEU_2,59_2,CHIEU_2: Đường Cao Lỗ → 59_2_S39,0,39,7f7494894fb4742c,1
-151,76,CHIEU_1,60A_1,CHIEU_1: 60A_1_S1 → Phố Trịnh Công Sơn,0,42,d21dc74758fc0a0d,1
-152,76,CHIEU_2,60A_2,CHIEU_2: Phố Trịnh Công Sơn → 60A_2_S42,0,42,90ab9e944c394da8,1
-153,77,CHIEU_1,60B_1,CHIEU_1: Đường Ngọc Hồi → Đường Bờ kênh,0,35,f5374229e2c53d4c,1
-154,77,CHIEU_2,60B_2,CHIEU_2: Đường Bờ kênh → Đường Ngọc Hồi,0,35,8ee533765d561f00,1
-155,78,CHIEU_1,61_1,CHIEU_1: Ngõ 4 Đường Vân Hà → Phố Khúc Thừa Dụ,0,41,510d85d3e3359284,1
-156,78,CHIEU_2,61_2,CHIEU_2: Phố Khúc Thừa Dụ → Ngõ 4 Đường Vân Hà,0,41,5b8a29464c48550a,1
-157,79,CHIEU_1,64_1,CHIEU_1: Đường Võ Văn Kiệt → Quốc lộ 3,0,33,085306685c0d3ef2,1
-158,79,CHIEU_2,64_2,CHIEU_2: Quốc lộ 3 → Đường Võ Văn Kiệt,0,33,3b064799962b0839,1
-159,80,CHIEU_1,65_1,CHIEU_1: Đường Thụy Lôi → Đường Yên Phụ,0,33,6a0f146db6a64837,1
-160,80,CHIEU_2,65_2,CHIEU_2: Đường Yên Phụ → Đường Thụy Lôi,0,33,5dbcd595f622dc1b,1
-161,81,CHIEU_1,74_1,CHIEU_1: Đường Phạm Hùng → Đường Hữu Nghị,0,53,bddb331b0e970ced,1
-162,81,CHIEU_2,74_2,CHIEU_2: Đường Hữu Nghị → Đường Phạm Hùng,0,52,33009a97f356ecab,1
-163,82,CHIEU_1,84_1,CHIEU_1: 84_1_S1 → Phố Nguyễn Duy Trinh,0,37,059f4cb1734ee2ce,1
-164,82,CHIEU_2,84_2,CHIEU_2: Phố Nguyễn Duy Trinh → 84_2_S33,0,33,b2b90ec8330eac08,1
-165,83,CHIEU_1,85_1,CHIEU_1: Đường Nguyễn Văn Huyên → Phố Cầu Đơ,0,26,d66fa860cb7264e8,1
-166,83,CHIEU_2,85_2,CHIEU_2: Phố Cầu Đơ → Đường Nguyễn Văn Huyên,0,28,0158bf998152a9d0,1
-167,84,CHIEU_1,86_1,CHIEU_1: Đường Lê Duẩn → Đường Võ Nguyên Giáp,0,12,29545ac2a508f0bd,1
-168,84,CHIEU_2,86_2,CHIEU_2: Đường Võ Nguyên Giáp → Đường Lê Duẩn,0,12,37571b9256a0b467,1
-169,85,CHIEU_1,87_1,CHIEU_1: Đường Phạm Hùng → Đường Xuân Mai,0,46,f4db4f11499bf4f0,1
-170,85,CHIEU_2,87_2,CHIEU_2: Đường Xuân Mai → Đường Phạm Hùng,0,47,55747f14af94fa70,1
-171,86,CHIEU_1,88_1,CHIEU_1: Đường Phạm Hùng → Quốc lộ 21 - Đường Hồ Chí Minh,0,51,7db94d1ee29e2217,1
-172,86,CHIEU_2,88_2,CHIEU_2: Quốc lộ 21 - Đường Hồ Chí Minh → Đường Phạm Hùng,0,52,c412ea2b87ab38ce,1
-173,87,CHIEU_1,90_1,CHIEU_1: Phố Kim Mã → 90_1_S21,0,21,fa62e8d915c25022,1
-174,87,CHIEU_2,90_2,CHIEU_2: 90_2_S1 → Phố Kim Mã,0,21,75c903a5d9ee0922,1
-175,88,CHIEU_1,93_1,CHIEU_1: Phố Đỗ Nhuận → 93_1_S42,0,42,87e2cd3071b7a4f0,1
-176,88,CHIEU_2,93_2,CHIEU_2: 93_2_S1 → Phố Đỗ Nhuận,0,41,2f3d7136b0145aba,1
-177,89,CHIEU_1,94_1,CHIEU_1: Đường Giải Phóng → Quốc lộ 21B,0,45,a5abea86a8cb325f,1
-178,89,CHIEU_2,94_2,CHIEU_2: Quốc lộ 21B → Đường Giải Phóng,0,43,68c12fd39e467b16,1
-179,90,CHIEU_1,95_1,CHIEU_1: Phố Đỗ Nhuận → Đường Nguyễn Văn Linh,0,28,4f6af4dba6d32eb7,1
-180,90,CHIEU_2,95_2,CHIEU_2: Đường Nguyễn Văn Linh → Phố Đỗ Nhuận,0,28,c687b9d4035fc77a,1
-181,91,CHIEU_1,96_1,CHIEU_1: Đường Nguyễn Văn Huyên → Đường Uy Nỗ,0,32,077be9c85bd0731b,1
-182,91,CHIEU_2,96_2,CHIEU_2: Đường Uy Nỗ → Đường Nguyễn Văn Huyên,0,32,90fd2ebcbe0ae92e,1
-183,92,CHIEU_1,97_1,CHIEU_1: Đường Vạn Xuân → Đường Nguyễn Văn Huyên,0,31,8bb00c96b57398f0,1
-184,92,CHIEU_2,97_2,CHIEU_2: Đường Nguyễn Văn Huyên → Đường Vạn Xuân,0,32,b17dcb0d9f5fb3ad,1
-185,93,CHIEU_1,98_1,CHIEU_1: Đường Yên Phụ → 98_1_S29,0,29,70e7843d128168b0,1
-186,93,CHIEU_2,98_2,CHIEU_2: 98_2_S1 → Đường Yên Phụ,0,29,4cf90fedca98c013,1
-187,94,CHIEU_1,99_1,CHIEU_1: Phố Kim Mã → Phố Đống Kỳ,0,30,761bc3a185a30922,1
-188,94,CHIEU_2,99_2,CHIEU_2: Phố Đống Kỳ → Phố Kim Mã,0,32,90b322f77c206a08,1
-189,95,CHIEU_1,100_1,CHIEU_1: Đường Yên Phụ → 100_1_S26,0,26,f53eb44e06025cab,1
-190,95,CHIEU_2,100_2,CHIEU_2: 100_2_S1 → Đường Yên Phụ,0,26,00a757bbf207d85e,1
-191,96,CHIEU_1,101_1,CHIEU_1: Đường Giải Phóng → Đường Đôi Trung Tâm Thương Mại,0,66,79f36e052cf33822,1
-192,96,CHIEU_2,101_2,CHIEU_2: Đường Đôi Trung Tâm Thương Mại → Đường Giải Phóng,0,62,4307a2ba3480424f,1
-193,97,CHIEU_1,103_1,CHIEU_1: Đường Phạm Hùng → 103_1_S78,0,78,b064a0174a38a93b,1
-194,97,CHIEU_2,103_2,CHIEU_2: 103_2_S1 → Đường Phạm Hùng,0,79,19c9763a318e80cc,1
-195,98,CHIEU_1,104_1,CHIEU_1: Đường Lê Đức Thọ → Phố Bằng Liệt,0,28,0749140b1a97a6ce,1
-196,98,CHIEU_2,104_2,CHIEU_2: Phố Bằng Liệt → Đường Lê Đức Thọ,0,32,342d711b6eafd242,1
-197,99,CHIEU_1,105_1,CHIEU_1: Phố Yên Lộ → Phố Huỳnh Thúc Kháng,0,43,bff2515a1aa55419,1
-198,99,CHIEU_2,105_2,CHIEU_2: Phố Huỳnh Thúc Kháng → Phố Yên Lộ,0,43,63cd7bec2b3806c3,1
-199,100,CHIEU_1,106_1,CHIEU_1: Phố Vũ Trọng Khánh → 106_1_S38,0,38,559b9c4dcd9b40c1,1
-200,100,CHIEU_2,106_2,CHIEU_2: 106_2_S1 → Phố Vũ Trọng Khánh,0,38,7e61fed69b1e4aff,1
-201,101,CHIEU_1,107_1,CHIEU_1: Phố Kim Mã → 107_1_S48,0,48,d840c06f74deb5c1,1
-202,101,CHIEU_2,107_2,CHIEU_2: 107_2_S1 → Phố Kim Mã,0,50,01b9eb31359987d9,1
-203,102,CHIEU_1,BRT01_1,CHIEU_1: Đường Quang Trung → Phố Kim Mã,0,23,7d7708b6732dc264,1
-204,102,CHIEU_2,BRT01_2,CHIEU_2: Phố Kim Mã → Đường Quang Trung,0,23,fb9b080560c0d5c9,1
+MA_HUONG,MA_TUYEN,CHIEU_DI,MA_HUONG_GOC,MO_TA,LA_VONG,SO_DIEM_DUNG,CHU_KY_MAU
+1,1,CHIEU_1,01_1,CHIEU_1: Phố Ngô Gia Khảm → 01_1_S36,0,36,4e14e0b665695221
+2,1,CHIEU_2,01_2,CHIEU_2: 01_2_S1 → Phố Ngô Gia Khảm,0,35,c71ebaaec790755c
+3,2,CHIEU_1,02_1,CHIEU_1: Đường Trần Khánh Dư → 02_1_S38,0,38,79b15f65ed1c47a9
+4,2,CHIEU_2,02_2,CHIEU_2: 02_2_S1 → Đường Trần Khánh Dư,0,33,fd8a6b1c05310248
+5,3,CHIEU_1,03A_1,CHIEU_1: Đường Giải Phóng → Phố Ngô Gia Khảm,0,20,a33095ec184aaa36
+6,3,CHIEU_2,03A_2,CHIEU_2: Phố Ngô Gia Khảm → Đường Giải Phóng,0,22,78b1a26b0e4701a5
+7,4,CHIEU_1,03B_1,CHIEU_1: Đường Ngọc Hồi → Đường Phúc Lợi,0,19,c58af7964c982b6d
+8,4,CHIEU_2,03B_2,CHIEU_2: Đường Phúc Lợi → Đường Ngọc Hồi,0,21,7cf07b1001d3a2e6
+9,5,CHIEU_1,04_1,CHIEU_1: Đường Yên Phụ → Đường Ngọc Hồi,0,28,844631acf592bf9a
+10,5,CHIEU_2,04_2,CHIEU_2: Đường Ngọc Hồi → Đường Yên Phụ,0,26,bae3e460569e153c
+11,6,CHIEU_1,05_1,CHIEU_1: Phố Nguyễn Duy Trinh → Đường Trại Gà,0,33,1b160deabc82fb2d
+12,6,CHIEU_2,05_2,CHIEU_2: Đường Trại Gà → Phố Nguyễn Duy Trinh,0,32,ccfe362392ed9db4
+13,7,CHIEU_1,06A_1,CHIEU_1: Đường Giải Phóng → Quốc lộ 1,0,45,320abf07fbac8c40
+14,7,CHIEU_2,06A_2,CHIEU_2: Quốc lộ 1 → Đường Giải Phóng,0,43,5a32b5fd916e2563
+15,8,CHIEU_1,06B_1,CHIEU_1: Đường Giải Phóng → Đường Tỉnh 427,0,29,9b1d3bac1fd5686e
+16,8,CHIEU_2,06B_2,CHIEU_2: Đường Tỉnh 427 → Đường Giải Phóng,0,27,2e2ddcc6df457718
+17,9,CHIEU_1,06C_1,CHIEU_1: Đường Giải Phóng → Đê Hữu Hồng,0,37,07f7bad4117f2d60
+18,9,CHIEU_2,06C_2,CHIEU_2: Đê Hữu Hồng → Đường Giải Phóng,0,35,5606be02495e2998
+19,10,CHIEU_1,06D_1,CHIEU_1: Đường Giải Phóng → 06D_1_S43,0,43,8d9707a32b6f9c54
+20,10,CHIEU_2,06D_2,CHIEU_2: 06D_2_S1 → Đường Giải Phóng,0,41,2c56ee46738cec78
+21,11,CHIEU_1,06E_1,CHIEU_1: Đường Giải Phóng → 06E_1_S42,0,42,cc34b55e86e664d7
+22,11,CHIEU_2,06E_2,CHIEU_2: 06E_2_S1 → Đường Giải Phóng,0,40,364bc86880c2925b
+23,12,CHIEU_1,07_1,CHIEU_1: Phố Huỳnh Thúc Kháng → 07_1_S29,0,29,7128261308af437c
+24,12,CHIEU_2,07_2,CHIEU_2: 07_2_S1 → Phố Huỳnh Thúc Kháng,0,26,97ae55460376af20
+25,13,CHIEU_1,08A_1,CHIEU_1: Đường Yên Phụ → Đường Đông Mỹ,0,37,235dbd2710de21b8
+26,13,CHIEU_2,08A_2,CHIEU_2: Đường Đông Mỹ → Đường Yên Phụ,0,35,ade3e6cd76036398
+27,14,CHIEU_1,08B_1,CHIEU_1: Đường Yên Phụ → Đê Hữu Hồng,0,34,9be1d33b5f475fee
+28,14,CHIEU_2,08B_2,CHIEU_2: Đê Hữu Hồng → Đường Yên Phụ,0,32,a69fbc848a9e3edf
+29,15,CHIEU_1,09_1,CHIEU_1: Phố Đinh Tiên Hoàng → Phố Đinh Tiên Hoàng,1,36,fb9b6219829e8f57
+30,15,CHIEU_2,09_2,CHIEU_2: Phố Đinh Tiên Hoàng → Phố Đinh Tiên Hoàng,1,39,452104136952145a
+31,16,CHIEU_1,10A_1,CHIEU_1: Đường Trần Nhật Duật → Đường Minh Khai,0,25,eca2b2b38e2fcbdc
+32,16,CHIEU_2,10A_2,CHIEU_2: Đường Minh Khai → Đường Trần Nhật Duật,0,23,8d38a04428fabb0c
+33,17,CHIEU_1,10B_1,CHIEU_1: Đường Yên Phụ → Đường Trung Mầu,0,27,e9d1d962d2d80463
+34,17,CHIEU_2,10B_2,CHIEU_2: Đường Trung Mầu → Đường Yên Phụ,0,26,9bca2c1af783129e
+35,18,CHIEU_1,11_1,CHIEU_1: Phố Trần Bình Trọng → 11_1_S27,0,27,9b40d9ebe542fad5
+36,18,CHIEU_2,11_2,CHIEU_2: 11_2_S1 → Phố Trần Bình Trọng,0,26,d54d7667c102a0dc
+37,19,CHIEU_1,12_1,CHIEU_1: Đường Nguyễn Văn Huyên → Đường Đại Hưng,0,42,7aa180e7cbc49e85
+38,19,CHIEU_2,12_2,CHIEU_2: Đường Đại Hưng → Đường Nguyễn Văn Huyên,0,40,bff06ba411046bba
+39,20,CHIEU_1,13_1,CHIEU_1: Phố Trịnh Công Sơn → Tây Thăng Long,0,21,092c1bdeed268904
+40,20,CHIEU_2,13_2,CHIEU_2: Tây Thăng Long → Phố Trịnh Công Sơn,0,23,fe91dc31a8b3fc7f
+41,21,CHIEU_1,14_1,CHIEU_1: Phố Đinh Tiên Hoàng → Đường Tân Xuân,0,23,1aa09b128443f199
+42,21,CHIEU_2,14_2,CHIEU_2: Đường Tân Xuân → Phố Đinh Tiên Hoàng,0,24,9dc365319d424167
+43,22,CHIEU_1,15_1,CHIEU_1: Phố Ngô Gia Khảm → Quốc lộ 3,0,46,a478553653a83e02
+44,22,CHIEU_2,15_2,CHIEU_2: Quốc lộ 3 → Phố Ngô Gia Khảm,0,46,22d131d11cd4c767
+45,23,CHIEU_1,16_1,CHIEU_1: Đường Phạm Hùng → Đường Ngọc Hồi,0,26,285d631449419008
+46,23,CHIEU_2,16_2,CHIEU_2: Đường Ngọc Hồi → Đường Phạm Hùng,0,25,7e49ed33979937c6
+47,24,CHIEU_1,17_1,CHIEU_1: Đường Yên Phụ → 17_1_S43,0,43,e6caf983a116d06d
+48,24,CHIEU_2,17_2,CHIEU_2: 17_2_S1 → Đường Yên Phụ,0,41,d6eb423b53caf773
+49,25,CHIEU_1,18_1,CHIEU_1: Phố Trần Đại Nghĩa → Phố Trần Đại Nghĩa,1,35,af082d440ac9641b
+50,25,CHIEU_2,18_2,CHIEU_2: Phố Trần Đại Nghĩa → Phố Trần Đại Nghĩa,1,40,288efa82b0fe87a1
+51,26,CHIEU_1,19_1,CHIEU_1: Đường Trần Khánh Dư → Đường Hoàng Tùng,0,39,c9b0491519263357
+52,26,CHIEU_2,19_2,CHIEU_2: Đường Hoàng Tùng → Đường Trần Khánh Dư,0,42,02db7bd390752dbe
+53,27,CHIEU_1,20A_1,CHIEU_1: Phố Huỳnh Thúc Kháng → Đường Vạn Xuân,0,28,fc1d605c8b496d83
+54,27,CHIEU_2,20A_2,CHIEU_2: Đường Vạn Xuân → Phố Huỳnh Thúc Kháng,0,27,64ec3a66d7179b8a
+55,28,CHIEU_1,20B_1,CHIEU_1: Phố Huỳnh Thúc Kháng → Phố Chùa Thông,0,49,f41af0654c55f013
+56,28,CHIEU_2,20B_2,CHIEU_2: Phố Chùa Thông → Phố Huỳnh Thúc Kháng,0,47,f98450e9b2aef71f
+57,29,CHIEU_1,21A_1,CHIEU_1: Đường Giải Phóng → Đường Quang Trung,0,31,946a59c431963100
+58,29,CHIEU_2,21A_2,CHIEU_2: Đường Quang Trung → Đường Giải Phóng,0,32,abffb69f8c576409
+59,30,CHIEU_1,21B_1,CHIEU_1: 21B_1_S1 → Đường Phạm Hùng,0,29,7b74f0dfcc001054
+60,30,CHIEU_2,21B_2,CHIEU_2: Đường Phạm Hùng → 21B_2_S31,0,31,ac024e3d3b5b37db
+61,31,CHIEU_1,22A_1,CHIEU_1: Phố Ngô Gia Khảm → Đường Phạm Hùng,0,20,b500a5d1b9f902f1
+62,31,CHIEU_2,22A_2,CHIEU_2: Đường Phạm Hùng → Phố Ngô Gia Khảm,0,22,61f0c15a588f3473
+63,32,CHIEU_1,22B_1,CHIEU_1: 22B_1_S1 → Đường Phạm Hùng,0,28,a10b45f997691434
+64,32,CHIEU_2,22B_2,CHIEU_2: Đường Phạm Hùng → 22B_2_S26,0,26,574680f8b387780a
+65,33,CHIEU_1,22C_1,CHIEU_1: Đường Giải Phóng → Phố Nguyễn Trác,0,29,121a2de2b515281d
+66,33,CHIEU_2,22C_2,CHIEU_2: Phố Nguyễn Trác → Đường Giải Phóng,0,28,7ff5ddc760d3d82d
+67,34,CHIEU_1,23_1,CHIEU_1: Phố Nguyễn Công Trứ → Phố Ngô Thì Nhậm,1,36,4afbfe59d80c7c52
+68,34,CHIEU_2,23_2,CHIEU_2: Phố Ngô Thì Nhậm → Phố Nguyễn Công Trứ,1,37,2b97c3036e5903bd
+69,35,CHIEU_1,24_1,CHIEU_1: Đường Yên Phụ → Phố Huỳnh Thúc Kháng,0,27,dd8a356fad2ba639
+70,35,CHIEU_2,24_2,CHIEU_2: Phố Huỳnh Thúc Kháng → Đường Yên Phụ,0,28,dadb2facaeedca0f
+71,36,CHIEU_1,25_1,CHIEU_1: Đường Bờ kênh → Đường Giải Phóng,0,37,2258a0c5e7d7e27a
+72,36,CHIEU_2,25_2,CHIEU_2: Đường Giải Phóng → Đường Bờ kênh,0,34,fad72521c7d6da41
+73,37,CHIEU_1,26_1,CHIEU_1: Đường Tam Trinh → Đường Lê Đức Thọ,0,34,cbf392b34dee4f60
+74,37,CHIEU_2,26_2,CHIEU_2: Đường Lê Đức Thọ → Đường Tam Trinh,0,34,6823434a5d865669
+75,38,CHIEU_1,27_1,CHIEU_1: 27_1_S1 → Phố Đỗ Nhuận,0,40,97330d2a722b484e
+76,38,CHIEU_2,27_2,CHIEU_2: Phố Đỗ Nhuận → 27_2_S38,0,38,70cd782d26412387
+77,39,CHIEU_1,28_1,CHIEU_1: Đường Giải Phóng → Đường Đức Thắng,0,30,7f2851f120f43f88
+78,39,CHIEU_2,28_2,CHIEU_2: Đường Đức Thắng → Đường Giải Phóng,0,30,4c4ea9bae1dc9e7b
+79,40,CHIEU_1,29_1,CHIEU_1: Đường Giải Phóng → Đường Hạ Hội,0,42,0737fa2b0ecd9d1e
+80,40,CHIEU_2,29_2,CHIEU_2: Đường Hạ Hội → Đường Giải Phóng,0,43,d953290e0c901318
+81,41,CHIEU_1,30_1,CHIEU_1: Đường Tam Trinh → Đường Phạm Hùng,0,31,1e966474f9adf82b
+82,41,CHIEU_2,30_2,CHIEU_2: Đường Phạm Hùng → Đường Tam Trinh,0,32,7540102584225072
+83,42,CHIEU_1,31_1,CHIEU_1: Phố Trần Đại Nghĩa → Đường Đức Thắng,0,36,fbab59e8201f092b
+84,42,CHIEU_2,31_2,CHIEU_2: Đường Đức Thắng → Phố Trần Đại Nghĩa,0,36,3c337b40516440a2
+85,43,CHIEU_1,32_1,CHIEU_1: Đường Giải Phóng → Đường Cầu Diễn,0,32,de2ec3326c7adbae
+86,43,CHIEU_2,32_2,CHIEU_2: Đường Cầu Diễn → Đường Giải Phóng,0,30,603d4d2f488ffc44
+87,44,CHIEU_1,33_1,CHIEU_1: 33_1_S1 → Đường Xuân La,0,38,90efdb999fa62878
+88,44,CHIEU_2,33_2,CHIEU_2: Đường Xuân La → 33_2_S38,0,38,0d4e5968f0ae9e8f
+89,45,CHIEU_1,34_1,CHIEU_1: Đường Phạm Hùng → Phố Ngô Gia Khảm,0,26,c9dc056b6b01e690
+90,45,CHIEU_2,34_2,CHIEU_2: Phố Ngô Gia Khảm → Đường Phạm Hùng,0,27,ea94cb06efb88c70
+91,46,CHIEU_1,35A_1,CHIEU_1: Đường Trần Khánh Dư → Phố Đỗ Nhuận,0,34,1efdf89ca58811d2
+92,46,CHIEU_2,35A_2,CHIEU_2: Phố Đỗ Nhuận → Đường Trần Khánh Dư,0,31,bd429360f8c77297
+93,47,CHIEU_1,35B_1,CHIEU_1: Phố Đỗ Nhuận → Quốc lộ 23,0,29,8a7e69add3f21b83
+94,47,CHIEU_2,35B_2,CHIEU_2: Quốc lộ 23 → Phố Đỗ Nhuận,0,28,37410a66a7029a09
+95,48,CHIEU_1,36_1,CHIEU_1: Đường Yên Phụ → Phố Nguyễn Duy Trinh,0,25,67081ad1a6285ae5
+96,48,CHIEU_2,36_2,CHIEU_2: Phố Nguyễn Duy Trinh → Đường Yên Phụ,0,23,2a9a79cfcea7a922
+97,49,CHIEU_1,37_1,CHIEU_1: Đường Giải Phóng → Đường Chúc Sơn,0,40,a5cdf71092ba0518
+98,49,CHIEU_2,37_2,CHIEU_2: Đường Chúc Sơn → Đường Giải Phóng,0,37,03f5cece36ef6c83
+99,50,CHIEU_1,38_1,CHIEU_1: Phố Đỗ Nhuận → Đường Tam Trinh,0,35,4d318086b3468eae
+100,50,CHIEU_2,38_2,CHIEU_2: Đường Tam Trinh → Phố Đỗ Nhuận,0,34,10188955cdabe721
+101,51,CHIEU_1,39_1,CHIEU_1: Đường Nguyễn Văn Huyên → Phố Đống Kỳ,0,38,85976de145dcfebc
+102,51,CHIEU_2,39_2,CHIEU_2: Phố Đống Kỳ → Đường Nguyễn Văn Huyên,0,37,1b75f9e78a1f16ed
+103,52,CHIEU_1,40_1,CHIEU_1: Phố Trần Bình Trọng → Quốc lộ 5,0,32,2c68fe928f5e3526
+104,52,CHIEU_2,40_2,CHIEU_2: Quốc lộ 5 → Phố Trần Bình Trọng,0,32,7fbc374b6e946584
+105,53,CHIEU_1,41_1,CHIEU_1: Đường Âu Cơ → Đường Giải Phóng,0,20,46272c89a40f331e
+106,53,CHIEU_2,41_2,CHIEU_2: Đường Giải Phóng → Đường Âu Cơ,0,25,494ca08119d344b2
+107,54,CHIEU_1,42_1,CHIEU_1: Đường Giải Phóng → Phố Đức Giang,0,27,a422f9e83137291d
+108,54,CHIEU_2,42_2,CHIEU_2: Phố Đức Giang → Đường Giải Phóng,0,26,224e98e60eab8387
+109,55,CHIEU_1,43_1,CHIEU_1: Phố Trần Bình Trọng → Đường Cao Lỗ,0,36,7ec8085fddaa01de
+110,55,CHIEU_2,43_2,CHIEU_2: Đường Cao Lỗ → Phố Trần Bình Trọng,0,34,547a34002a0b14e8
+111,56,CHIEU_1,44_1,CHIEU_1: Đường Trần Khánh Dư → Đường Phạm Hùng,0,25,a31719afd04aaeb8
+112,56,CHIEU_2,44_2,CHIEU_2: Đường Phạm Hùng → Đường Trần Khánh Dư,0,28,7461f8704707a675
+113,57,CHIEU_1,45_1,CHIEU_1: Đường Số 1 Times City - 458 Minh Khai → Phố Đỗ Nhuận,0,33,0c2af127d1acff15
+114,57,CHIEU_2,45_2,CHIEU_2: Phố Đỗ Nhuận → Đường Số 1 Times City - 458 Minh Khai,0,30,b7375cfc145b93cc
+115,58,CHIEU_1,46_1,CHIEU_1: Đường Phạm Hùng → Đường Cao Lỗ,0,27,621a9b60b5c33487
+116,58,CHIEU_2,46_2,CHIEU_2: Đường Cao Lỗ → Đường Phạm Hùng,0,26,979bf22cc8e316a4
+117,59,CHIEU_1,47A_1,CHIEU_1: Đường Yên Phụ → Đường Chợ Gốm,0,18,a851e558739437bb
+118,59,CHIEU_2,47A_2,CHIEU_2: Đường Chợ Gốm → Đường Yên Phụ,0,18,73e876386f61e788
+119,60,CHIEU_1,47B_1,CHIEU_1: Phố Trần Đại Nghĩa → Đường Kim Lan,0,17,7196e9c56941e19b
+120,60,CHIEU_2,47B_2,CHIEU_2: Đường Kim Lan → Phố Trần Đại Nghĩa,0,15,8092c14e79630f15
+121,61,CHIEU_1,48_1,CHIEU_1: Đường Nguyễn Văn Linh → Đường Ngọc Hồi,0,28,fc711911c5141dfb
+122,61,CHIEU_2,48_2,CHIEU_2: Đường Ngọc Hồi → Đường Nguyễn Văn Linh,0,28,e9b178f74af98ff9
+123,62,CHIEU_1,49_1,CHIEU_1: Đường Trần Khánh Dư → Phố Nguyễn Cơ Thạch,0,26,f83771119729d87b
+124,62,CHIEU_2,49_2,CHIEU_2: Phố Nguyễn Cơ Thạch → Đường Trần Khánh Dư,0,22,7ff5dcf1740d7204
+125,63,CHIEU_1,50_1,CHIEU_1: Đường Yên Phụ → Đường Lê Đức Thọ,0,27,b6ea4a40d6cea93e
+126,63,CHIEU_2,50_2,CHIEU_2: Đường Lê Đức Thọ → Đường Yên Phụ,0,34,122cf26f530b338c
+127,64,CHIEU_1,51_1,CHIEU_1: Đường Trần Khánh Dư → Phố Khúc Thừa Dụ,0,25,9be998514e505799
+128,64,CHIEU_2,51_2,CHIEU_2: Phố Khúc Thừa Dụ → Đường Trần Khánh Dư,0,28,ef49a03f4a69ea34
+129,65,CHIEU_1,52A_1,CHIEU_1: Phố Trần Bình Trọng → Đường Dương Đức Hiền,0,33,12e0eb2140cf3d2c
+130,65,CHIEU_2,52A_2,CHIEU_2: Đường Dương Đức Hiền → Phố Trần Bình Trọng,0,34,077efd39ebc9e594
+131,66,CHIEU_1,52B_1,CHIEU_1: Phố Trần Bình Trọng → Đường Ỷ Lan,0,32,68db6bcdc9cdd8b0
+132,66,CHIEU_2,52B_2,CHIEU_2: Đường Ỷ Lan → Phố Trần Bình Trọng,0,32,e3a770378ae430a6
+133,67,CHIEU_1,53A_1,CHIEU_1: Đường Hoàng Quốc Việt → Đường Cao Lỗ,0,29,d256ca3ad79cff3b
+134,67,CHIEU_2,53A_2,CHIEU_2: Đường Cao Lỗ → Đường Hoàng Quốc Việt,0,28,fb32fe84ae5101e8
+135,68,CHIEU_1,53B_1,CHIEU_1: Đường Phạm Hùng → 53B_1_S22,0,22,2fa9201559c18a66
+136,68,CHIEU_2,53B_2,CHIEU_2: 53B_2_S1 → Đường Phạm Hùng,0,21,9c61cc632fca044d
+137,69,CHIEU_1,54_1,CHIEU_1: Đường Yên Phụ → 54_1_S44,0,44,7528821b60e4ec60
+138,69,CHIEU_2,54_2,CHIEU_2: 54_2_S1 → Đường Yên Phụ,0,42,1a8cf99b61ae2628
+139,70,CHIEU_1,55_1,CHIEU_1: Đường Số 1 Times City - 458 Minh Khai → Phố Huỳnh Thúc Kháng,0,35,317653572efa94fa
+140,70,CHIEU_2,55_2,CHIEU_2: Phố Huỳnh Thúc Kháng → Đường Số 1 Times City - 458 Minh Khai,0,34,7f3be2f08489b7ca
+141,71,CHIEU_1,55B_1,CHIEU_1: 55B_1_S1 → Phố Huỳnh Thúc Kháng,0,34,196a99d3305b0c3a
+142,71,CHIEU_2,55B_2,CHIEU_2: Phố Huỳnh Thúc Kháng → 55B_2_S33,0,33,b1e3fa14952442b3
+143,72,CHIEU_1,56A_1,CHIEU_1: Phố Đỗ Nhuận → Đường tỉnh 296,0,29,7c4277814f83c924
+144,72,CHIEU_2,56A_2,CHIEU_2: Đường tỉnh 296 → Phố Đỗ Nhuận,0,29,f27bd878b3f93233
+145,73,CHIEU_1,57_1,CHIEU_1: Phố Đỗ Nhuận → 57_1_S59,0,59,22c2122cb313940b
+146,73,CHIEU_2,57_2,CHIEU_2: 57_2_S1 → Phố Đỗ Nhuận,0,60,b258ac8c9d531259
+147,74,CHIEU_1,58_1,CHIEU_1: Đường Yên Phụ → Đường tỉnh 312,0,48,72c061749f17b637
+148,74,CHIEU_2,58_2,CHIEU_2: Đường tỉnh 312 → Đường Yên Phụ,0,48,6a192b38c2558a47
+149,75,CHIEU_1,59_1,CHIEU_1: 59_1_S1 → Đường Cao Lỗ,0,39,c8189bf03066e5e8
+150,75,CHIEU_2,59_2,CHIEU_2: Đường Cao Lỗ → 59_2_S39,0,39,7f7494894fb4742c
+151,76,CHIEU_1,60A_1,CHIEU_1: 60A_1_S1 → Phố Trịnh Công Sơn,0,42,d21dc74758fc0a0d
+152,76,CHIEU_2,60A_2,CHIEU_2: Phố Trịnh Công Sơn → 60A_2_S42,0,42,90ab9e944c394da8
+153,77,CHIEU_1,60B_1,CHIEU_1: Đường Ngọc Hồi → Đường Bờ kênh,0,35,f5374229e2c53d4c
+154,77,CHIEU_2,60B_2,CHIEU_2: Đường Bờ kênh → Đường Ngọc Hồi,0,35,8ee533765d561f00
+155,78,CHIEU_1,61_1,CHIEU_1: Ngõ 4 Đường Vân Hà → Phố Khúc Thừa Dụ,0,41,510d85d3e3359284
+156,78,CHIEU_2,61_2,CHIEU_2: Phố Khúc Thừa Dụ → Ngõ 4 Đường Vân Hà,0,41,5b8a29464c48550a
+157,79,CHIEU_1,64_1,CHIEU_1: Đường Võ Văn Kiệt → Quốc lộ 3,0,33,085306685c0d3ef2
+158,79,CHIEU_2,64_2,CHIEU_2: Quốc lộ 3 → Đường Võ Văn Kiệt,0,33,3b064799962b0839
+159,80,CHIEU_1,65_1,CHIEU_1: Đường Thụy Lôi → Đường Yên Phụ,0,33,6a0f146db6a64837
+160,80,CHIEU_2,65_2,CHIEU_2: Đường Yên Phụ → Đường Thụy Lôi,0,33,5dbcd595f622dc1b
+161,81,CHIEU_1,74_1,CHIEU_1: Đường Phạm Hùng → Đường Hữu Nghị,0,53,bddb331b0e970ced
+162,81,CHIEU_2,74_2,CHIEU_2: Đường Hữu Nghị → Đường Phạm Hùng,0,52,33009a97f356ecab
+163,82,CHIEU_1,84_1,CHIEU_1: 84_1_S1 → Phố Nguyễn Duy Trinh,0,37,059f4cb1734ee2ce
+164,82,CHIEU_2,84_2,CHIEU_2: Phố Nguyễn Duy Trinh → 84_2_S33,0,33,b2b90ec8330eac08
+165,83,CHIEU_1,85_1,CHIEU_1: Đường Nguyễn Văn Huyên → Phố Cầu Đơ,0,26,d66fa860cb7264e8
+166,83,CHIEU_2,85_2,CHIEU_2: Phố Cầu Đơ → Đường Nguyễn Văn Huyên,0,28,0158bf998152a9d0
+167,84,CHIEU_1,86_1,CHIEU_1: Đường Lê Duẩn → Đường Võ Nguyên Giáp,0,12,29545ac2a508f0bd
+168,84,CHIEU_2,86_2,CHIEU_2: Đường Võ Nguyên Giáp → Đường Lê Duẩn,0,12,37571b9256a0b467
+169,85,CHIEU_1,87_1,CHIEU_1: Đường Phạm Hùng → Đường Xuân Mai,0,46,f4db4f11499bf4f0
+170,85,CHIEU_2,87_2,CHIEU_2: Đường Xuân Mai → Đường Phạm Hùng,0,47,55747f14af94fa70
+171,86,CHIEU_1,88_1,CHIEU_1: Đường Phạm Hùng → Quốc lộ 21 - Đường Hồ Chí Minh,0,51,7db94d1ee29e2217
+172,86,CHIEU_2,88_2,CHIEU_2: Quốc lộ 21 - Đường Hồ Chí Minh → Đường Phạm Hùng,0,52,c412ea2b87ab38ce
+173,87,CHIEU_1,90_1,CHIEU_1: Phố Kim Mã → 90_1_S21,0,21,fa62e8d915c25022
+174,87,CHIEU_2,90_2,CHIEU_2: 90_2_S1 → Phố Kim Mã,0,21,75c903a5d9ee0922
+175,88,CHIEU_1,93_1,CHIEU_1: Phố Đỗ Nhuận → 93_1_S42,0,42,87e2cd3071b7a4f0
+176,88,CHIEU_2,93_2,CHIEU_2: 93_2_S1 → Phố Đỗ Nhuận,0,41,2f3d7136b0145aba
+177,89,CHIEU_1,94_1,CHIEU_1: Đường Giải Phóng → Quốc lộ 21B,0,45,a5abea86a8cb325f
+178,89,CHIEU_2,94_2,CHIEU_2: Quốc lộ 21B → Đường Giải Phóng,0,43,68c12fd39e467b16
+179,90,CHIEU_1,95_1,CHIEU_1: Phố Đỗ Nhuận → Đường Nguyễn Văn Linh,0,28,4f6af4dba6d32eb7
+180,90,CHIEU_2,95_2,CHIEU_2: Đường Nguyễn Văn Linh → Phố Đỗ Nhuận,0,28,c687b9d4035fc77a
+181,91,CHIEU_1,96_1,CHIEU_1: Đường Nguyễn Văn Huyên → Đường Uy Nỗ,0,32,077be9c85bd0731b
+182,91,CHIEU_2,96_2,CHIEU_2: Đường Uy Nỗ → Đường Nguyễn Văn Huyên,0,32,90fd2ebcbe0ae92e
+183,92,CHIEU_1,97_1,CHIEU_1: Đường Vạn Xuân → Đường Nguyễn Văn Huyên,0,31,8bb00c96b57398f0
+184,92,CHIEU_2,97_2,CHIEU_2: Đường Nguyễn Văn Huyên → Đường Vạn Xuân,0,32,b17dcb0d9f5fb3ad
+185,93,CHIEU_1,98_1,CHIEU_1: Đường Yên Phụ → 98_1_S29,0,29,70e7843d128168b0
+186,93,CHIEU_2,98_2,CHIEU_2: 98_2_S1 → Đường Yên Phụ,0,29,4cf90fedca98c013
+187,94,CHIEU_1,99_1,CHIEU_1: Phố Kim Mã → Phố Đống Kỳ,0,30,761bc3a185a30922
+188,94,CHIEU_2,99_2,CHIEU_2: Phố Đống Kỳ → Phố Kim Mã,0,32,90b322f77c206a08
+189,95,CHIEU_1,100_1,CHIEU_1: Đường Yên Phụ → 100_1_S26,0,26,f53eb44e06025cab
+190,95,CHIEU_2,100_2,CHIEU_2: 100_2_S1 → Đường Yên Phụ,0,26,00a757bbf207d85e
+191,96,CHIEU_1,101_1,CHIEU_1: Đường Giải Phóng → Đường Đôi Trung Tâm Thương Mại,0,66,79f36e052cf33822
+192,96,CHIEU_2,101_2,CHIEU_2: Đường Đôi Trung Tâm Thương Mại → Đường Giải Phóng,0,62,4307a2ba3480424f
+193,97,CHIEU_1,103_1,CHIEU_1: Đường Phạm Hùng → 103_1_S78,0,78,b064a0174a38a93b
+194,97,CHIEU_2,103_2,CHIEU_2: 103_2_S1 → Đường Phạm Hùng,0,79,19c9763a318e80cc
+195,98,CHIEU_1,104_1,CHIEU_1: Đường Lê Đức Thọ → Phố Bằng Liệt,0,28,0749140b1a97a6ce
+196,98,CHIEU_2,104_2,CHIEU_2: Phố Bằng Liệt → Đường Lê Đức Thọ,0,32,342d711b6eafd242
+197,99,CHIEU_1,105_1,CHIEU_1: Phố Yên Lộ → Phố Huỳnh Thúc Kháng,0,43,bff2515a1aa55419
+198,99,CHIEU_2,105_2,CHIEU_2: Phố Huỳnh Thúc Kháng → Phố Yên Lộ,0,43,63cd7bec2b3806c3
+199,100,CHIEU_1,106_1,CHIEU_1: Phố Vũ Trọng Khánh → 106_1_S38,0,38,559b9c4dcd9b40c1
+200,100,CHIEU_2,106_2,CHIEU_2: 106_2_S1 → Phố Vũ Trọng Khánh,0,38,7e61fed69b1e4aff
+201,101,CHIEU_1,107_1,CHIEU_1: Phố Kim Mã → 107_1_S48,0,48,d840c06f74deb5c1
+202,101,CHIEU_2,107_2,CHIEU_2: 107_2_S1 → Phố Kim Mã,0,50,01b9eb31359987d9
+203,102,CHIEU_1,BRT01_1,CHIEU_1: Đường Quang Trung → Phố Kim Mã,0,23,7d7708b6732dc264
+204,102,CHIEU_2,BRT01_2,CHIEU_2: Phố Kim Mã → Đường Quang Trung,0,23,fb9b080560c0d5c9

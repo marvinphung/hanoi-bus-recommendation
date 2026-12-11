@@ -24,7 +24,8 @@ def nap():
     scenarios=[{k:s[k] for k in ('ma_kich_ban','loai','diem_di','diem_den','gio_khoi_hanh_du_kien')} for s in raw]
     scenarios.append(json.loads((GOC/'data/demo/hust_uet.json').read_text(encoding='utf-8')))
     boundary=json.loads((GOC/'data/geojson/ranh_gioi_vanh_dai_3.geojson').read_text(encoding='utf-8'))
-    INIT={'thong_ke':G.thong_ke,'che_do':G.che_do,'ngay_demo':NGAY_DEMO.isoformat(),'kich_ban':scenarios, 'diem_dung':[[i,v[0],v[2],v[1]] for i,v in G.diem.items()], 'huong_tuyen':[[h,G.huong[h][0],[[G.diem[s][2],G.diem[s][1]] for s in seq]] for h,seq in G.diem_huong.items()], 'ranh_gioi':boundary}
+    dataset=json.loads((GOC/'data/metadata/real/thong_tin_bo_du_lieu.json').read_text(encoding='utf-8'))
+    INIT={'thong_ke':G.thong_ke,'che_do':dataset,'ngay_demo':NGAY_DEMO.isoformat(),'kich_ban':scenarios, 'diem_dung':[[i,v[0],v[2],v[1]] for i,v in G.diem.items()], 'huong_tuyen':[[h,G.huong[h][0],[[G.diem[s][2],G.diem[s][1]] for s in seq]] for h,seq in G.diem_huong.items()], 'ranh_gioi':boundary}
     print('Đã nạp đồ thị:',G.thong_ke,flush=True)
 
 

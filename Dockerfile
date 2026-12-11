@@ -6,6 +6,7 @@ RUN groupadd --gid 10001 hanoibus && useradd --uid 10001 --gid 10001 --no-create
 COPY demo/ demo/
 COPY database/*.sqlite3 database/
 COPY data/demo/test_scenarios.json data/demo/hust_uet.json data/demo/
+COPY data/metadata/real/thong_tin_bo_du_lieu.json data/metadata/real/
 COPY data/geojson/ranh_gioi_vanh_dai_3.geojson data/geojson/
 USER 10001:10001
 EXPOSE 8000

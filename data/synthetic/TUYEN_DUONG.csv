@@ -1,46 +1,46 @@
-MA_TUYEN,SO_HIEU_TUYEN,TEN_TUYEN,DON_VI_VAN_HANH,KHONG_GIAN_MA,MA_NGUON
-1,MP001,Tuyến mô phỏng MP001: Bến xe Gia Lâm ↔ Bến xe Yên Nghĩa,MÔ PHỎNG,MO_PHONG,1
-2,MP002,Tuyến mô phỏng MP002: Hồ Gươm ↔ Bến xe Mỹ Đình,MÔ PHỎNG,MO_PHONG,1
-3,MP003,Tuyến mô phỏng MP003: Bến xe Giáp Bát ↔ Bến xe Gia Lâm,MÔ PHỎNG,MO_PHONG,1
-4,MP004,Tuyến mô phỏng MP004: Bến xe Giáp Bát ↔ Hà Đông,MÔ PHỎNG,MO_PHONG,1
-5,MP005,Tuyến mô phỏng MP005: Bến xe Mỹ Đình ↔ Times City,MÔ PHỎNG,MO_PHONG,1
-6,MP006,Tuyến mô phỏng MP006: Bến xe Nam Thăng Long ↔ Bến xe Giáp Bát,MÔ PHỎNG,MO_PHONG,1
-7,MP007,Tuyến mô phỏng MP007: Bến xe Nước Ngầm ↔ Tây Hồ,MÔ PHỎNG,MO_PHONG,1
-8,MP008,Tuyến mô phỏng MP008: Đại học Quốc gia Hà Nội ↔ Điểm trung chuyển Long Biên,MÔ PHỎNG,MO_PHONG,1
-9,MP009,Tuyến mô phỏng MP009: Bến xe Yên Nghĩa ↔ Times City,MÔ PHỎNG,MO_PHONG,1
-10,MP010,Tuyến mô phỏng MP010: Điểm trung chuyển Long Biên ↔ Sài Đồng,MÔ PHỎNG,MO_PHONG,1
-11,MP011,Tuyến mô phỏng MP011: Đông Anh ↔ Bến xe Giáp Bát,MÔ PHỎNG,MO_PHONG,1
-12,MP012,Tuyến mô phỏng MP012: Bến xe Mỹ Đình ↔ Điểm trung chuyển Long Biên,MÔ PHỎNG,MO_PHONG,1
-13,MP013,Tuyến mô phỏng MP013: Hà Đông ↔ Văn Điển,MÔ PHỎNG,MO_PHONG,1
-14,MP014,Tuyến mô phỏng MP014: Times City ↔ Đại học Quốc gia Hà Nội,MÔ PHỎNG,MO_PHONG,1
-15,MP015,Tuyến mô phỏng MP015: Bến xe Gia Lâm ↔ Bến xe Giáp Bát,MÔ PHỎNG,MO_PHONG,1
-16,MP016,Tuyến mô phỏng MP016: Cầu Diễn ↔ Hồ Gươm,MÔ PHỎNG,MO_PHONG,1
-17,MP017,Tuyến mô phỏng MP017: Bến xe Nước Ngầm ↔ Kim Mã,MÔ PHỎNG,MO_PHONG,1
-18,MP018,Tuyến mô phỏng MP018: Đông Anh ↔ Hồ Gươm,MÔ PHỎNG,MO_PHONG,1
-19,MP019,Tuyến mô phỏng MP019: Bến xe Yên Nghĩa ↔ Bến xe Nam Thăng Long,MÔ PHỎNG,MO_PHONG,1
-20,MP020,Tuyến mô phỏng MP020: Thanh Trì ↔ Hồ Gươm,MÔ PHỎNG,MO_PHONG,1
-21,MP021,Tuyến mô phỏng MP021: Bến xe Mỹ Đình ↔ Aeon Long Biên,MÔ PHỎNG,MO_PHONG,1
-22,MP022,Tuyến mô phỏng MP022: Tây Hồ ↔ Linh Đàm,MÔ PHỎNG,MO_PHONG,1
-23,MP023,Tuyến mô phỏng MP023: Đại học Quốc gia Hà Nội ↔ Hà Đông,MÔ PHỎNG,MO_PHONG,1
-24,MP024,Tuyến mô phỏng MP024: Bến xe Giáp Bát ↔ Bến xe Gia Lâm,MÔ PHỎNG,MO_PHONG,1
-25,MP025,Tuyến mô phỏng MP025: Cầu Diễn ↔ Điểm trung chuyển Long Biên,MÔ PHỎNG,MO_PHONG,1
-26,MP026,Tuyến mô phỏng MP026: Hồ Gươm ↔ Bến xe Nước Ngầm,MÔ PHỎNG,MO_PHONG,1
-27,MP027,Tuyến mô phỏng MP027: Điểm trung chuyển Long Biên ↔ Cầu Diễn,MÔ PHỎNG,MO_PHONG,1
-28,MP028,Tuyến mô phỏng MP028: Đại học Bách khoa Hà Nội ↔ Sài Đồng,MÔ PHỎNG,MO_PHONG,1
-29,MP029,Tuyến mô phỏng MP029: Bến xe Nam Thăng Long ↔ Sài Đồng,MÔ PHỎNG,MO_PHONG,1
-30,MP030,Tuyến mô phỏng MP030: Hà Đông ↔ Đông Anh,MÔ PHỎNG,MO_PHONG,1
-31,MP031,Tuyến mô phỏng MP031: Bến xe Yên Nghĩa ↔ Times City,MÔ PHỎNG,MO_PHONG,1
-32,MP032,Tuyến mô phỏng MP032: Văn Điển ↔ Aeon Long Biên,MÔ PHỎNG,MO_PHONG,1
-33,MP033,Tuyến mô phỏng MP033: Bến xe Mỹ Đình ↔ Bến xe Nước Ngầm,MÔ PHỎNG,MO_PHONG,1
-34,MP034,Tuyến mô phỏng MP034: Công viên Cầu Giấy ↔ Pháp Vân,MÔ PHỎNG,MO_PHONG,1
-35,MP035,Tuyến mô phỏng MP035: Đại học Quốc gia Hà Nội ↔ Đại học Bách khoa Hà Nội,MÔ PHỎNG,MO_PHONG,1
-36,MP036,Tuyến mô phỏng MP036: Bến xe Gia Lâm ↔ Hà Đông,MÔ PHỎNG,MO_PHONG,1
-37,MP037,Tuyến mô phỏng MP037: Đông Anh ↔ Hà Đông,MÔ PHỎNG,MO_PHONG,1
-38,MP038,Tuyến mô phỏng MP038: Tây Hồ ↔ Bến xe Yên Nghĩa,MÔ PHỎNG,MO_PHONG,1
-39,MP039,Tuyến mô phỏng MP039: Sài Đồng ↔ Công viên Cầu Giấy,MÔ PHỎNG,MO_PHONG,1
-40,MP040,Tuyến mô phỏng MP040: Thanh Trì ↔ Đại học Quốc gia Hà Nội,MÔ PHỎNG,MO_PHONG,1
-41,MP041,Tuyến mô phỏng MP041: Cầu Diễn ↔ Bến xe Yên Nghĩa,MÔ PHỎNG,MO_PHONG,1
-42,MP042,Tuyến mô phỏng MP042: Hồ Gươm ↔ Ngã Tư Sở (vòng),MÔ PHỎNG,MO_PHONG,1
-43,MP043,Tuyến mô phỏng MP043: Bến xe Giáp Bát ↔ Hà Đông (vòng),MÔ PHỎNG,MO_PHONG,1
-44,MP044,Tuyến mô phỏng MP044: Bến xe Mỹ Đình ↔ Công viên Cầu Giấy (vòng),MÔ PHỎNG,MO_PHONG,1
-45,MP045,Tuyến mô phỏng MP045: Điểm trung chuyển Long Biên ↔ Times City (vòng),MÔ PHỎNG,MO_PHONG,1
+MA_TUYEN,SO_HIEU_TUYEN,TEN_TUYEN,DON_VI_VAN_HANH,KHONG_GIAN_MA
+1,MP001,Tuyến mô phỏng MP001: Bến xe Gia Lâm ↔ Bến xe Yên Nghĩa,MÔ PHỎNG,MO_PHONG
+2,MP002,Tuyến mô phỏng MP002: Hồ Gươm ↔ Bến xe Mỹ Đình,MÔ PHỎNG,MO_PHONG
+3,MP003,Tuyến mô phỏng MP003: Bến xe Giáp Bát ↔ Bến xe Gia Lâm,MÔ PHỎNG,MO_PHONG
+4,MP004,Tuyến mô phỏng MP004: Bến xe Giáp Bát ↔ Hà Đông,MÔ PHỎNG,MO_PHONG
+5,MP005,Tuyến mô phỏng MP005: Bến xe Mỹ Đình ↔ Times City,MÔ PHỎNG,MO_PHONG
+6,MP006,Tuyến mô phỏng MP006: Bến xe Nam Thăng Long ↔ Bến xe Giáp Bát,MÔ PHỎNG,MO_PHONG
+7,MP007,Tuyến mô phỏng MP007: Bến xe Nước Ngầm ↔ Tây Hồ,MÔ PHỎNG,MO_PHONG
+8,MP008,Tuyến mô phỏng MP008: Đại học Quốc gia Hà Nội ↔ Điểm trung chuyển Long Biên,MÔ PHỎNG,MO_PHONG
+9,MP009,Tuyến mô phỏng MP009: Bến xe Yên Nghĩa ↔ Times City,MÔ PHỎNG,MO_PHONG
+10,MP010,Tuyến mô phỏng MP010: Điểm trung chuyển Long Biên ↔ Sài Đồng,MÔ PHỎNG,MO_PHONG
+11,MP011,Tuyến mô phỏng MP011: Đông Anh ↔ Bến xe Giáp Bát,MÔ PHỎNG,MO_PHONG
+12,MP012,Tuyến mô phỏng MP012: Bến xe Mỹ Đình ↔ Điểm trung chuyển Long Biên,MÔ PHỎNG,MO_PHONG
+13,MP013,Tuyến mô phỏng MP013: Hà Đông ↔ Văn Điển,MÔ PHỎNG,MO_PHONG
+14,MP014,Tuyến mô phỏng MP014: Times City ↔ Đại học Quốc gia Hà Nội,MÔ PHỎNG,MO_PHONG
+15,MP015,Tuyến mô phỏng MP015: Bến xe Gia Lâm ↔ Bến xe Giáp Bát,MÔ PHỎNG,MO_PHONG
+16,MP016,Tuyến mô phỏng MP016: Cầu Diễn ↔ Hồ Gươm,MÔ PHỎNG,MO_PHONG
+17,MP017,Tuyến mô phỏng MP017: Bến xe Nước Ngầm ↔ Kim Mã,MÔ PHỎNG,MO_PHONG
+18,MP018,Tuyến mô phỏng MP018: Đông Anh ↔ Hồ Gươm,MÔ PHỎNG,MO_PHONG
+19,MP019,Tuyến mô phỏng MP019: Bến xe Yên Nghĩa ↔ Bến xe Nam Thăng Long,MÔ PHỎNG,MO_PHONG
+20,MP020,Tuyến mô phỏng MP020: Thanh Trì ↔ Hồ Gươm,MÔ PHỎNG,MO_PHONG
+21,MP021,Tuyến mô phỏng MP021: Bến xe Mỹ Đình ↔ Aeon Long Biên,MÔ PHỎNG,MO_PHONG
+22,MP022,Tuyến mô phỏng MP022: Tây Hồ ↔ Linh Đàm,MÔ PHỎNG,MO_PHONG
+23,MP023,Tuyến mô phỏng MP023: Đại học Quốc gia Hà Nội ↔ Hà Đông,MÔ PHỎNG,MO_PHONG
+24,MP024,Tuyến mô phỏng MP024: Bến xe Giáp Bát ↔ Bến xe Gia Lâm,MÔ PHỎNG,MO_PHONG
+25,MP025,Tuyến mô phỏng MP025: Cầu Diễn ↔ Điểm trung chuyển Long Biên,MÔ PHỎNG,MO_PHONG
+26,MP026,Tuyến mô phỏng MP026: Hồ Gươm ↔ Bến xe Nước Ngầm,MÔ PHỎNG,MO_PHONG
+27,MP027,Tuyến mô phỏng MP027: Điểm trung chuyển Long Biên ↔ Cầu Diễn,MÔ PHỎNG,MO_PHONG
+28,MP028,Tuyến mô phỏng MP028: Đại học Bách khoa Hà Nội ↔ Sài Đồng,MÔ PHỎNG,MO_PHONG
+29,MP029,Tuyến mô phỏng MP029: Bến xe Nam Thăng Long ↔ Sài Đồng,MÔ PHỎNG,MO_PHONG
+30,MP030,Tuyến mô phỏng MP030: Hà Đông ↔ Đông Anh,MÔ PHỎNG,MO_PHONG
+31,MP031,Tuyến mô phỏng MP031: Bến xe Yên Nghĩa ↔ Times City,MÔ PHỎNG,MO_PHONG
+32,MP032,Tuyến mô phỏng MP032: Văn Điển ↔ Aeon Long Biên,MÔ PHỎNG,MO_PHONG
+33,MP033,Tuyến mô phỏng MP033: Bến xe Mỹ Đình ↔ Bến xe Nước Ngầm,MÔ PHỎNG,MO_PHONG
+34,MP034,Tuyến mô phỏng MP034: Công viên Cầu Giấy ↔ Pháp Vân,MÔ PHỎNG,MO_PHONG
+35,MP035,Tuyến mô phỏng MP035: Đại học Quốc gia Hà Nội ↔ Đại học Bách khoa Hà Nội,MÔ PHỎNG,MO_PHONG
+36,MP036,Tuyến mô phỏng MP036: Bến xe Gia Lâm ↔ Hà Đông,MÔ PHỎNG,MO_PHONG
+37,MP037,Tuyến mô phỏng MP037: Đông Anh ↔ Hà Đông,MÔ PHỎNG,MO_PHONG
+38,MP038,Tuyến mô phỏng MP038: Tây Hồ ↔ Bến xe Yên Nghĩa,MÔ PHỎNG,MO_PHONG
+39,MP039,Tuyến mô phỏng MP039: Sài Đồng ↔ Công viên Cầu Giấy,MÔ PHỎNG,MO_PHONG
+40,MP040,Tuyến mô phỏng MP040: Thanh Trì ↔ Đại học Quốc gia Hà Nội,MÔ PHỎNG,MO_PHONG
+41,MP041,Tuyến mô phỏng MP041: Cầu Diễn ↔ Bến xe Yên Nghĩa,MÔ PHỎNG,MO_PHONG
+42,MP042,Tuyến mô phỏng MP042: Hồ Gươm ↔ Ngã Tư Sở (vòng),MÔ PHỎNG,MO_PHONG
+43,MP043,Tuyến mô phỏng MP043: Bến xe Giáp Bát ↔ Hà Đông (vòng),MÔ PHỎNG,MO_PHONG
+44,MP044,Tuyến mô phỏng MP044: Bến xe Mỹ Đình ↔ Công viên Cầu Giấy (vòng),MÔ PHỎNG,MO_PHONG
+45,MP045,Tuyến mô phỏng MP045: Điểm trung chuyển Long Biên ↔ Times City (vòng),MÔ PHỎNG,MO_PHONG

@@ -1,91 +1,91 @@
-MA_HUONG,MA_TUYEN,CHIEU_DI,MA_HUONG_GOC,MO_TA,LA_VONG,SO_DIEM_DUNG,CHU_KY_MAU,MA_NGUON
-1,1,CHIEU_1,MP001_1,CHIEU_1: Bến xe Gia Lâm → Điểm trung chuyển Long Biên → Hồ Gươm → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Hà Đông → Bến xe Yên Nghĩa,0,69,df67e146a8cddcd6,1
-2,1,CHIEU_2,MP001_2,CHIEU_2: Bến xe Yên Nghĩa → Hà Đông → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Hồ Gươm → Điểm trung chuyển Long Biên → Bến xe Gia Lâm,0,69,0c0f499942805380,1
-3,2,CHIEU_1,MP002_1,CHIEU_1: Hồ Gươm → Kim Mã → Công viên Cầu Giấy → Bến xe Mỹ Đình,0,31,ca625c3786035e61,1
-4,2,CHIEU_2,MP002_2,CHIEU_2: Bến xe Mỹ Đình → Công viên Cầu Giấy → Kim Mã → Hồ Gươm,0,31,5a8ffe840938b455,1
-5,3,CHIEU_1,MP003_1,CHIEU_1: Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Hồ Gươm → Điểm trung chuyển Long Biên → Bến xe Gia Lâm,0,38,f285ca8c4ec127e2,1
-6,3,CHIEU_2,MP003_2,CHIEU_2: Bến xe Gia Lâm → Điểm trung chuyển Long Biên → Hồ Gươm → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát,0,38,dc4bdba5cd34881d,1
-7,4,CHIEU_1,MP004_1,CHIEU_1: Bến xe Giáp Bát → Linh Đàm → Hà Đông,0,29,dfa71c160a2f8e52,1
-8,4,CHIEU_2,MP004_2,CHIEU_2: Hà Đông → Linh Đàm → Bến xe Giáp Bát,0,29,c98f6735d09ed8b7,1
-9,5,CHIEU_1,MP005_1,CHIEU_1: Bến xe Mỹ Đình → Công viên Cầu Giấy → Kim Mã → Hồ Gươm → Times City,0,46,bc064f0234c6f9e2,1
-10,5,CHIEU_2,MP005_2,CHIEU_2: Times City → Hồ Gươm → Kim Mã → Công viên Cầu Giấy → Bến xe Mỹ Đình,0,46,e3cb2e81de6726b5,1
-11,6,CHIEU_1,MP006_1,CHIEU_1: Bến xe Nam Thăng Long → Công viên Cầu Giấy → Ngã Tư Sở → Bến xe Giáp Bát,0,50,63d3943dbcd37be2,1
-12,6,CHIEU_2,MP006_2,CHIEU_2: Bến xe Giáp Bát → Ngã Tư Sở → Công viên Cầu Giấy → Bến xe Nam Thăng Long,0,50,313d7b55aaed3c33,1
-13,7,CHIEU_1,MP007_1,CHIEU_1: Bến xe Nước Ngầm → Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Kim Mã → Tây Hồ,0,53,76bdebb1fd1672e0,1
-14,7,CHIEU_2,MP007_2,CHIEU_2: Tây Hồ → Kim Mã → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát → Bến xe Nước Ngầm,0,53,f5543c28ab35d429,1
-15,8,CHIEU_1,MP008_1,CHIEU_1: Đại học Quốc gia Hà Nội → Công viên Cầu Giấy → Kim Mã → Hồ Gươm → Điểm trung chuyển Long Biên,0,37,9c26a0c10acd77c7,1
-16,8,CHIEU_2,MP008_2,CHIEU_2: Điểm trung chuyển Long Biên → Hồ Gươm → Kim Mã → Công viên Cầu Giấy → Đại học Quốc gia Hà Nội,0,37,2dfbb292a7d1c56b,1
-17,9,CHIEU_1,MP009_1,CHIEU_1: Bến xe Yên Nghĩa → Hà Đông → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Times City,0,51,8fb88125edab7812,1
-18,9,CHIEU_2,MP009_2,CHIEU_2: Times City → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Hà Đông → Bến xe Yên Nghĩa,0,51,0cc32999b293b51a,1
-19,10,CHIEU_1,MP010_1,CHIEU_1: Điểm trung chuyển Long Biên → Aeon Long Biên → Sài Đồng,0,26,68cafe68a9aff191,1
-20,10,CHIEU_2,MP010_2,CHIEU_2: Sài Đồng → Aeon Long Biên → Điểm trung chuyển Long Biên,0,26,4b892585ab55661c,1
-21,11,CHIEU_1,MP011_1,CHIEU_1: Đông Anh → Tây Hồ → Kim Mã → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát,0,83,75e09f5c01f100ef,1
-22,11,CHIEU_2,MP011_2,CHIEU_2: Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Kim Mã → Tây Hồ → Đông Anh,0,83,29b5f841d8a8446c,1
-23,12,CHIEU_1,MP012_1,CHIEU_1: Bến xe Mỹ Đình → Đại học Quốc gia Hà Nội → Bến xe Nam Thăng Long → Tây Hồ → Điểm trung chuyển Long Biên,0,54,d50bbf921dd4ee54,1
-24,12,CHIEU_2,MP012_2,CHIEU_2: Điểm trung chuyển Long Biên → Tây Hồ → Bến xe Nam Thăng Long → Đại học Quốc gia Hà Nội → Bến xe Mỹ Đình,0,54,521e1751707f0dab,1
-25,13,CHIEU_1,MP013_1,CHIEU_1: Hà Đông → Linh Đàm → Pháp Vân → Văn Điển,0,34,135cc660b132f810,1
-26,13,CHIEU_2,MP013_2,CHIEU_2: Văn Điển → Pháp Vân → Linh Đàm → Hà Đông,0,34,e135b9409141323b,1
-27,14,CHIEU_1,MP014_1,CHIEU_1: Times City → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Công viên Cầu Giấy → Đại học Quốc gia Hà Nội,0,46,8f5aa13dcc947db0,1
-28,14,CHIEU_2,MP014_2,CHIEU_2: Đại học Quốc gia Hà Nội → Công viên Cầu Giấy → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Times City,0,46,cc7fbfbb6d248a5f,1
-29,15,CHIEU_1,MP015_1,CHIEU_1: Bến xe Gia Lâm → Sài Đồng → Aeon Long Biên → Times City → Bến xe Giáp Bát,0,51,748e84387bfefa10,1
-30,15,CHIEU_2,MP015_2,CHIEU_2: Bến xe Giáp Bát → Times City → Aeon Long Biên → Sài Đồng → Bến xe Gia Lâm,0,51,25c744907d016104,1
-31,16,CHIEU_1,MP016_1,CHIEU_1: Cầu Diễn → Bến xe Mỹ Đình → Công viên Cầu Giấy → Kim Mã → Hồ Gươm,0,39,8c1df72bbf757ac0,1
-32,16,CHIEU_2,MP016_2,CHIEU_2: Hồ Gươm → Kim Mã → Công viên Cầu Giấy → Bến xe Mỹ Đình → Cầu Diễn,0,39,519fbb2c9c5f800b,1
-33,17,CHIEU_1,MP017_1,CHIEU_1: Bến xe Nước Ngầm → Pháp Vân → Linh Đàm → Ngã Tư Sở → Kim Mã,0,39,fcd4588dc40709bf,1
-34,17,CHIEU_2,MP017_2,CHIEU_2: Kim Mã → Ngã Tư Sở → Linh Đàm → Pháp Vân → Bến xe Nước Ngầm,0,39,9a1dcebfecfe6ccb,1
-35,18,CHIEU_1,MP018_1,CHIEU_1: Đông Anh → Bến xe Gia Lâm → Điểm trung chuyển Long Biên → Hồ Gươm,0,57,7df84926fd8e8f24,1
-36,18,CHIEU_2,MP018_2,CHIEU_2: Hồ Gươm → Điểm trung chuyển Long Biên → Bến xe Gia Lâm → Đông Anh,0,57,2cb527ae08f55b07,1
-37,19,CHIEU_1,MP019_1,CHIEU_1: Bến xe Yên Nghĩa → Hà Đông → Bến xe Mỹ Đình → Bến xe Nam Thăng Long,0,54,bb947108e5a6a9e6,1
-38,19,CHIEU_2,MP019_2,CHIEU_2: Bến xe Nam Thăng Long → Bến xe Mỹ Đình → Hà Đông → Bến xe Yên Nghĩa,0,54,e26186429ec16c3a,1
-39,20,CHIEU_1,MP020_1,CHIEU_1: Thanh Trì → Văn Điển → Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Hồ Gươm,0,35,8d581bb66e9a3ec9,1
-40,20,CHIEU_2,MP020_2,CHIEU_2: Hồ Gươm → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát → Văn Điển → Thanh Trì,0,35,f76fcde15835f9a7,1
-41,21,CHIEU_1,MP021_1,CHIEU_1: Bến xe Mỹ Đình → Công viên Cầu Giấy → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Times City → Aeon Long Biên,0,61,b2a8f7a4730943f6,1
-42,21,CHIEU_2,MP021_2,CHIEU_2: Aeon Long Biên → Times City → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Công viên Cầu Giấy → Bến xe Mỹ Đình,0,61,b2d9bc71dcf2225c,1
-43,22,CHIEU_1,MP022_1,CHIEU_1: Tây Hồ → Kim Mã → Ngã Tư Sở → Linh Đàm,0,52,6106fb0b329881e9,1
-44,22,CHIEU_2,MP022_2,CHIEU_2: Linh Đàm → Ngã Tư Sở → Kim Mã → Tây Hồ,0,52,9a4121669857da31,1
-45,23,CHIEU_1,MP023_1,CHIEU_1: Đại học Quốc gia Hà Nội → Bến xe Mỹ Đình → Hà Đông,0,29,8472a1a852cd3392,1
-46,23,CHIEU_2,MP023_2,CHIEU_2: Hà Đông → Bến xe Mỹ Đình → Đại học Quốc gia Hà Nội,0,29,dbcd232ef1603b54,1
-47,24,CHIEU_1,MP024_1,CHIEU_1: Bến xe Giáp Bát → Times City → Aeon Long Biên → Bến xe Gia Lâm,0,43,2b8d80447873b5dd,1
-48,24,CHIEU_2,MP024_2,CHIEU_2: Bến xe Gia Lâm → Aeon Long Biên → Times City → Bến xe Giáp Bát,0,43,44f2409d0161fe38,1
-49,25,CHIEU_1,MP025_1,CHIEU_1: Cầu Diễn → Đại học Quốc gia Hà Nội → Công viên Cầu Giấy → Tây Hồ → Điểm trung chuyển Long Biên,0,61,efb8dcff5d345065,1
-50,25,CHIEU_2,MP025_2,CHIEU_2: Điểm trung chuyển Long Biên → Tây Hồ → Công viên Cầu Giấy → Đại học Quốc gia Hà Nội → Cầu Diễn,0,61,5c5a40368c8c00da,1
-51,26,CHIEU_1,MP026_1,CHIEU_1: Hồ Gươm → Times City → Pháp Vân → Bến xe Nước Ngầm,0,39,e0578d199b34acb0,1
-52,26,CHIEU_2,MP026_2,CHIEU_2: Bến xe Nước Ngầm → Pháp Vân → Times City → Hồ Gươm,0,39,90607ef02a6d3c84,1
-53,27,CHIEU_1,MP027_1,CHIEU_1: Điểm trung chuyển Long Biên → Kim Mã → Công viên Cầu Giấy → Bến xe Mỹ Đình → Cầu Diễn,0,41,fbaae747ddfbff98,1
-54,27,CHIEU_2,MP027_2,CHIEU_2: Cầu Diễn → Bến xe Mỹ Đình → Công viên Cầu Giấy → Kim Mã → Điểm trung chuyển Long Biên,0,41,80686190aedb48f2,1
-55,28,CHIEU_1,MP028_1,CHIEU_1: Đại học Bách khoa Hà Nội → Hồ Gươm → Điểm trung chuyển Long Biên → Aeon Long Biên → Sài Đồng,0,42,3954b6e1a7f15463,1
-56,28,CHIEU_2,MP028_2,CHIEU_2: Sài Đồng → Aeon Long Biên → Điểm trung chuyển Long Biên → Hồ Gươm → Đại học Bách khoa Hà Nội,0,42,f771bcf014e7c018,1
-57,29,CHIEU_1,MP029_1,CHIEU_1: Bến xe Nam Thăng Long → Tây Hồ → Điểm trung chuyển Long Biên → Bến xe Gia Lâm → Sài Đồng,0,64,006def97eba2ab37,1
-58,29,CHIEU_2,MP029_2,CHIEU_2: Sài Đồng → Bến xe Gia Lâm → Điểm trung chuyển Long Biên → Tây Hồ → Bến xe Nam Thăng Long,0,64,403a2fd161f7e0a0,1
-59,30,CHIEU_1,MP030_1,CHIEU_1: Hà Đông → Ngã Tư Sở → Kim Mã → Tây Hồ → Đông Anh,0,89,373a73273f41469e,1
-60,30,CHIEU_2,MP030_2,CHIEU_2: Đông Anh → Tây Hồ → Kim Mã → Ngã Tư Sở → Hà Đông,0,89,44759f08b7f55726,1
-61,31,CHIEU_1,MP031_1,CHIEU_1: Bến xe Yên Nghĩa → Hà Đông → Linh Đàm → Bến xe Giáp Bát → Times City,0,55,8ee7bf3506e841ea,1
-62,31,CHIEU_2,MP031_2,CHIEU_2: Times City → Bến xe Giáp Bát → Linh Đàm → Hà Đông → Bến xe Yên Nghĩa,0,55,bd929a5ab198eb56,1
-63,32,CHIEU_1,MP032_1,CHIEU_1: Văn Điển → Bến xe Nước Ngầm → Pháp Vân → Times City → Aeon Long Biên,0,45,cd5fc1da0c81be53,1
-64,32,CHIEU_2,MP032_2,CHIEU_2: Aeon Long Biên → Times City → Pháp Vân → Bến xe Nước Ngầm → Văn Điển,0,45,7d3424ab33238826,1
-65,33,CHIEU_1,MP033_1,CHIEU_1: Bến xe Mỹ Đình → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát → Bến xe Nước Ngầm,0,43,0205e23603ce600b,1
-66,33,CHIEU_2,MP033_2,CHIEU_2: Bến xe Nước Ngầm → Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Bến xe Mỹ Đình,0,43,0215e3995d0f808c,1
-67,34,CHIEU_1,MP034_1,CHIEU_1: Công viên Cầu Giấy → Ngã Tư Sở → Linh Đàm → Pháp Vân,0,41,9ebeb1def2079d26,1
-68,34,CHIEU_2,MP034_2,CHIEU_2: Pháp Vân → Linh Đàm → Ngã Tư Sở → Công viên Cầu Giấy,0,41,8a53a997641f7b8d,1
-69,35,CHIEU_1,MP035_1,CHIEU_1: Đại học Quốc gia Hà Nội → Kim Mã → Hồ Gươm → Đại học Bách khoa Hà Nội,0,35,a4b5628c22b58f6e,1
-70,35,CHIEU_2,MP035_2,CHIEU_2: Đại học Bách khoa Hà Nội → Hồ Gươm → Kim Mã → Đại học Quốc gia Hà Nội,0,35,e006f4679c2d9016,1
-71,36,CHIEU_1,MP036_1,CHIEU_1: Bến xe Gia Lâm → Aeon Long Biên → Times City → Linh Đàm → Hà Đông,0,71,201323b433935ba3,1
-72,36,CHIEU_2,MP036_2,CHIEU_2: Hà Đông → Linh Đàm → Times City → Aeon Long Biên → Bến xe Gia Lâm,0,71,82c96d3e4d8e9f15,1
-73,37,CHIEU_1,MP037_1,CHIEU_1: Đông Anh → Bến xe Nam Thăng Long → Bến xe Mỹ Đình → Hà Đông,0,81,947453f3d8266bb0,1
-74,37,CHIEU_2,MP037_2,CHIEU_2: Hà Đông → Bến xe Mỹ Đình → Bến xe Nam Thăng Long → Đông Anh,0,81,97a7212f11188d26,1
-75,38,CHIEU_1,MP038_1,CHIEU_1: Tây Hồ → Công viên Cầu Giấy → Hà Đông → Bến xe Yên Nghĩa,0,73,0ab021feb8cb8c6f,1
-76,38,CHIEU_2,MP038_2,CHIEU_2: Bến xe Yên Nghĩa → Hà Đông → Công viên Cầu Giấy → Tây Hồ,0,73,ac94ad82b67bcde6,1
-77,39,CHIEU_1,MP039_1,CHIEU_1: Sài Đồng → Aeon Long Biên → Điểm trung chuyển Long Biên → Hồ Gươm → Kim Mã → Công viên Cầu Giấy,0,55,2e8cfaa1cb8c563d,1
-78,39,CHIEU_2,MP039_2,CHIEU_2: Công viên Cầu Giấy → Kim Mã → Hồ Gươm → Điểm trung chuyển Long Biên → Aeon Long Biên → Sài Đồng,0,55,6f36775432b0ca53,1
-79,40,CHIEU_1,MP040_1,CHIEU_1: Thanh Trì → Pháp Vân → Đại học Bách khoa Hà Nội → Kim Mã → Đại học Quốc gia Hà Nội,0,54,8ed5f59465a2649b,1
-80,40,CHIEU_2,MP040_2,CHIEU_2: Đại học Quốc gia Hà Nội → Kim Mã → Đại học Bách khoa Hà Nội → Pháp Vân → Thanh Trì,0,54,d12c303284afbddd,1
-81,41,CHIEU_1,MP041_1,CHIEU_1: Cầu Diễn → Công viên Cầu Giấy → Hà Đông → Ngã Tư Sở → Bến xe Yên Nghĩa,0,88,f2cd0b4ba34641e0,1
-82,41,CHIEU_2,MP041_2,CHIEU_2: Bến xe Yên Nghĩa → Ngã Tư Sở → Hà Đông → Công viên Cầu Giấy → Cầu Diễn,0,88,569e5628b3bc7292,1
-83,42,CHIEU_1,MP042_1,CHIEU_1: Hồ Gươm → Kim Mã → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Hồ Gươm,1,45,1e1576d5ee2136c3,1
-84,42,CHIEU_2,MP042_2,CHIEU_2: Hồ Gươm → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Kim Mã → Hồ Gươm,1,45,ad964996d749b3ae,1
-85,43,CHIEU_1,MP043_1,CHIEU_1: Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Hà Đông → Linh Đàm → Bến xe Giáp Bát,1,65,acb586173f2df770,1
-86,43,CHIEU_2,MP043_2,CHIEU_2: Bến xe Giáp Bát → Linh Đàm → Hà Đông → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát,1,65,c6df1b271a5e6348,1
-87,44,CHIEU_1,MP044_1,CHIEU_1: Bến xe Mỹ Đình → Đại học Quốc gia Hà Nội → Công viên Cầu Giấy → Bến xe Mỹ Đình,1,19,9f872feacc56733f,1
-88,44,CHIEU_2,MP044_2,CHIEU_2: Bến xe Mỹ Đình → Công viên Cầu Giấy → Đại học Quốc gia Hà Nội → Bến xe Mỹ Đình,1,19,113c981809b05976,1
-89,45,CHIEU_1,MP045_1,CHIEU_1: Điểm trung chuyển Long Biên → Hồ Gươm → Đại học Bách khoa Hà Nội → Times City → Aeon Long Biên → Điểm trung chuyển Long Biên,1,60,cf9afa5da8188c95,1
-90,45,CHIEU_2,MP045_2,CHIEU_2: Điểm trung chuyển Long Biên → Aeon Long Biên → Times City → Đại học Bách khoa Hà Nội → Hồ Gươm → Điểm trung chuyển Long Biên,1,60,e57a9e9a8cfb8a4e,1
+MA_HUONG,MA_TUYEN,CHIEU_DI,MA_HUONG_GOC,MO_TA,LA_VONG,SO_DIEM_DUNG,CHU_KY_MAU
+1,1,CHIEU_1,MP001_1,CHIEU_1: Bến xe Gia Lâm → Điểm trung chuyển Long Biên → Hồ Gươm → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Hà Đông → Bến xe Yên Nghĩa,0,69,df67e146a8cddcd6
+2,1,CHIEU_2,MP001_2,CHIEU_2: Bến xe Yên Nghĩa → Hà Đông → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Hồ Gươm → Điểm trung chuyển Long Biên → Bến xe Gia Lâm,0,69,0c0f499942805380
+3,2,CHIEU_1,MP002_1,CHIEU_1: Hồ Gươm → Kim Mã → Công viên Cầu Giấy → Bến xe Mỹ Đình,0,31,ca625c3786035e61
+4,2,CHIEU_2,MP002_2,CHIEU_2: Bến xe Mỹ Đình → Công viên Cầu Giấy → Kim Mã → Hồ Gươm,0,31,5a8ffe840938b455
+5,3,CHIEU_1,MP003_1,CHIEU_1: Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Hồ Gươm → Điểm trung chuyển Long Biên → Bến xe Gia Lâm,0,38,f285ca8c4ec127e2
+6,3,CHIEU_2,MP003_2,CHIEU_2: Bến xe Gia Lâm → Điểm trung chuyển Long Biên → Hồ Gươm → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát,0,38,dc4bdba5cd34881d
+7,4,CHIEU_1,MP004_1,CHIEU_1: Bến xe Giáp Bát → Linh Đàm → Hà Đông,0,29,dfa71c160a2f8e52
+8,4,CHIEU_2,MP004_2,CHIEU_2: Hà Đông → Linh Đàm → Bến xe Giáp Bát,0,29,c98f6735d09ed8b7
+9,5,CHIEU_1,MP005_1,CHIEU_1: Bến xe Mỹ Đình → Công viên Cầu Giấy → Kim Mã → Hồ Gươm → Times City,0,46,bc064f0234c6f9e2
+10,5,CHIEU_2,MP005_2,CHIEU_2: Times City → Hồ Gươm → Kim Mã → Công viên Cầu Giấy → Bến xe Mỹ Đình,0,46,e3cb2e81de6726b5
+11,6,CHIEU_1,MP006_1,CHIEU_1: Bến xe Nam Thăng Long → Công viên Cầu Giấy → Ngã Tư Sở → Bến xe Giáp Bát,0,50,63d3943dbcd37be2
+12,6,CHIEU_2,MP006_2,CHIEU_2: Bến xe Giáp Bát → Ngã Tư Sở → Công viên Cầu Giấy → Bến xe Nam Thăng Long,0,50,313d7b55aaed3c33
+13,7,CHIEU_1,MP007_1,CHIEU_1: Bến xe Nước Ngầm → Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Kim Mã → Tây Hồ,0,53,76bdebb1fd1672e0
+14,7,CHIEU_2,MP007_2,CHIEU_2: Tây Hồ → Kim Mã → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát → Bến xe Nước Ngầm,0,53,f5543c28ab35d429
+15,8,CHIEU_1,MP008_1,CHIEU_1: Đại học Quốc gia Hà Nội → Công viên Cầu Giấy → Kim Mã → Hồ Gươm → Điểm trung chuyển Long Biên,0,37,9c26a0c10acd77c7
+16,8,CHIEU_2,MP008_2,CHIEU_2: Điểm trung chuyển Long Biên → Hồ Gươm → Kim Mã → Công viên Cầu Giấy → Đại học Quốc gia Hà Nội,0,37,2dfbb292a7d1c56b
+17,9,CHIEU_1,MP009_1,CHIEU_1: Bến xe Yên Nghĩa → Hà Đông → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Times City,0,51,8fb88125edab7812
+18,9,CHIEU_2,MP009_2,CHIEU_2: Times City → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Hà Đông → Bến xe Yên Nghĩa,0,51,0cc32999b293b51a
+19,10,CHIEU_1,MP010_1,CHIEU_1: Điểm trung chuyển Long Biên → Aeon Long Biên → Sài Đồng,0,26,68cafe68a9aff191
+20,10,CHIEU_2,MP010_2,CHIEU_2: Sài Đồng → Aeon Long Biên → Điểm trung chuyển Long Biên,0,26,4b892585ab55661c
+21,11,CHIEU_1,MP011_1,CHIEU_1: Đông Anh → Tây Hồ → Kim Mã → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát,0,83,75e09f5c01f100ef
+22,11,CHIEU_2,MP011_2,CHIEU_2: Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Kim Mã → Tây Hồ → Đông Anh,0,83,29b5f841d8a8446c
+23,12,CHIEU_1,MP012_1,CHIEU_1: Bến xe Mỹ Đình → Đại học Quốc gia Hà Nội → Bến xe Nam Thăng Long → Tây Hồ → Điểm trung chuyển Long Biên,0,54,d50bbf921dd4ee54
+24,12,CHIEU_2,MP012_2,CHIEU_2: Điểm trung chuyển Long Biên → Tây Hồ → Bến xe Nam Thăng Long → Đại học Quốc gia Hà Nội → Bến xe Mỹ Đình,0,54,521e1751707f0dab
+25,13,CHIEU_1,MP013_1,CHIEU_1: Hà Đông → Linh Đàm → Pháp Vân → Văn Điển,0,34,135cc660b132f810
+26,13,CHIEU_2,MP013_2,CHIEU_2: Văn Điển → Pháp Vân → Linh Đàm → Hà Đông,0,34,e135b9409141323b
+27,14,CHIEU_1,MP014_1,CHIEU_1: Times City → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Công viên Cầu Giấy → Đại học Quốc gia Hà Nội,0,46,8f5aa13dcc947db0
+28,14,CHIEU_2,MP014_2,CHIEU_2: Đại học Quốc gia Hà Nội → Công viên Cầu Giấy → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Times City,0,46,cc7fbfbb6d248a5f
+29,15,CHIEU_1,MP015_1,CHIEU_1: Bến xe Gia Lâm → Sài Đồng → Aeon Long Biên → Times City → Bến xe Giáp Bát,0,51,748e84387bfefa10
+30,15,CHIEU_2,MP015_2,CHIEU_2: Bến xe Giáp Bát → Times City → Aeon Long Biên → Sài Đồng → Bến xe Gia Lâm,0,51,25c744907d016104
+31,16,CHIEU_1,MP016_1,CHIEU_1: Cầu Diễn → Bến xe Mỹ Đình → Công viên Cầu Giấy → Kim Mã → Hồ Gươm,0,39,8c1df72bbf757ac0
+32,16,CHIEU_2,MP016_2,CHIEU_2: Hồ Gươm → Kim Mã → Công viên Cầu Giấy → Bến xe Mỹ Đình → Cầu Diễn,0,39,519fbb2c9c5f800b
+33,17,CHIEU_1,MP017_1,CHIEU_1: Bến xe Nước Ngầm → Pháp Vân → Linh Đàm → Ngã Tư Sở → Kim Mã,0,39,fcd4588dc40709bf
+34,17,CHIEU_2,MP017_2,CHIEU_2: Kim Mã → Ngã Tư Sở → Linh Đàm → Pháp Vân → Bến xe Nước Ngầm,0,39,9a1dcebfecfe6ccb
+35,18,CHIEU_1,MP018_1,CHIEU_1: Đông Anh → Bến xe Gia Lâm → Điểm trung chuyển Long Biên → Hồ Gươm,0,57,7df84926fd8e8f24
+36,18,CHIEU_2,MP018_2,CHIEU_2: Hồ Gươm → Điểm trung chuyển Long Biên → Bến xe Gia Lâm → Đông Anh,0,57,2cb527ae08f55b07
+37,19,CHIEU_1,MP019_1,CHIEU_1: Bến xe Yên Nghĩa → Hà Đông → Bến xe Mỹ Đình → Bến xe Nam Thăng Long,0,54,bb947108e5a6a9e6
+38,19,CHIEU_2,MP019_2,CHIEU_2: Bến xe Nam Thăng Long → Bến xe Mỹ Đình → Hà Đông → Bến xe Yên Nghĩa,0,54,e26186429ec16c3a
+39,20,CHIEU_1,MP020_1,CHIEU_1: Thanh Trì → Văn Điển → Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Hồ Gươm,0,35,8d581bb66e9a3ec9
+40,20,CHIEU_2,MP020_2,CHIEU_2: Hồ Gươm → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát → Văn Điển → Thanh Trì,0,35,f76fcde15835f9a7
+41,21,CHIEU_1,MP021_1,CHIEU_1: Bến xe Mỹ Đình → Công viên Cầu Giấy → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Times City → Aeon Long Biên,0,61,b2a8f7a4730943f6
+42,21,CHIEU_2,MP021_2,CHIEU_2: Aeon Long Biên → Times City → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Công viên Cầu Giấy → Bến xe Mỹ Đình,0,61,b2d9bc71dcf2225c
+43,22,CHIEU_1,MP022_1,CHIEU_1: Tây Hồ → Kim Mã → Ngã Tư Sở → Linh Đàm,0,52,6106fb0b329881e9
+44,22,CHIEU_2,MP022_2,CHIEU_2: Linh Đàm → Ngã Tư Sở → Kim Mã → Tây Hồ,0,52,9a4121669857da31
+45,23,CHIEU_1,MP023_1,CHIEU_1: Đại học Quốc gia Hà Nội → Bến xe Mỹ Đình → Hà Đông,0,29,8472a1a852cd3392
+46,23,CHIEU_2,MP023_2,CHIEU_2: Hà Đông → Bến xe Mỹ Đình → Đại học Quốc gia Hà Nội,0,29,dbcd232ef1603b54
+47,24,CHIEU_1,MP024_1,CHIEU_1: Bến xe Giáp Bát → Times City → Aeon Long Biên → Bến xe Gia Lâm,0,43,2b8d80447873b5dd
+48,24,CHIEU_2,MP024_2,CHIEU_2: Bến xe Gia Lâm → Aeon Long Biên → Times City → Bến xe Giáp Bát,0,43,44f2409d0161fe38
+49,25,CHIEU_1,MP025_1,CHIEU_1: Cầu Diễn → Đại học Quốc gia Hà Nội → Công viên Cầu Giấy → Tây Hồ → Điểm trung chuyển Long Biên,0,61,efb8dcff5d345065
+50,25,CHIEU_2,MP025_2,CHIEU_2: Điểm trung chuyển Long Biên → Tây Hồ → Công viên Cầu Giấy → Đại học Quốc gia Hà Nội → Cầu Diễn,0,61,5c5a40368c8c00da
+51,26,CHIEU_1,MP026_1,CHIEU_1: Hồ Gươm → Times City → Pháp Vân → Bến xe Nước Ngầm,0,39,e0578d199b34acb0
+52,26,CHIEU_2,MP026_2,CHIEU_2: Bến xe Nước Ngầm → Pháp Vân → Times City → Hồ Gươm,0,39,90607ef02a6d3c84
+53,27,CHIEU_1,MP027_1,CHIEU_1: Điểm trung chuyển Long Biên → Kim Mã → Công viên Cầu Giấy → Bến xe Mỹ Đình → Cầu Diễn,0,41,fbaae747ddfbff98
+54,27,CHIEU_2,MP027_2,CHIEU_2: Cầu Diễn → Bến xe Mỹ Đình → Công viên Cầu Giấy → Kim Mã → Điểm trung chuyển Long Biên,0,41,80686190aedb48f2
+55,28,CHIEU_1,MP028_1,CHIEU_1: Đại học Bách khoa Hà Nội → Hồ Gươm → Điểm trung chuyển Long Biên → Aeon Long Biên → Sài Đồng,0,42,3954b6e1a7f15463
+56,28,CHIEU_2,MP028_2,CHIEU_2: Sài Đồng → Aeon Long Biên → Điểm trung chuyển Long Biên → Hồ Gươm → Đại học Bách khoa Hà Nội,0,42,f771bcf014e7c018
+57,29,CHIEU_1,MP029_1,CHIEU_1: Bến xe Nam Thăng Long → Tây Hồ → Điểm trung chuyển Long Biên → Bến xe Gia Lâm → Sài Đồng,0,64,006def97eba2ab37
+58,29,CHIEU_2,MP029_2,CHIEU_2: Sài Đồng → Bến xe Gia Lâm → Điểm trung chuyển Long Biên → Tây Hồ → Bến xe Nam Thăng Long,0,64,403a2fd161f7e0a0
+59,30,CHIEU_1,MP030_1,CHIEU_1: Hà Đông → Ngã Tư Sở → Kim Mã → Tây Hồ → Đông Anh,0,89,373a73273f41469e
+60,30,CHIEU_2,MP030_2,CHIEU_2: Đông Anh → Tây Hồ → Kim Mã → Ngã Tư Sở → Hà Đông,0,89,44759f08b7f55726
+61,31,CHIEU_1,MP031_1,CHIEU_1: Bến xe Yên Nghĩa → Hà Đông → Linh Đàm → Bến xe Giáp Bát → Times City,0,55,8ee7bf3506e841ea
+62,31,CHIEU_2,MP031_2,CHIEU_2: Times City → Bến xe Giáp Bát → Linh Đàm → Hà Đông → Bến xe Yên Nghĩa,0,55,bd929a5ab198eb56
+63,32,CHIEU_1,MP032_1,CHIEU_1: Văn Điển → Bến xe Nước Ngầm → Pháp Vân → Times City → Aeon Long Biên,0,45,cd5fc1da0c81be53
+64,32,CHIEU_2,MP032_2,CHIEU_2: Aeon Long Biên → Times City → Pháp Vân → Bến xe Nước Ngầm → Văn Điển,0,45,7d3424ab33238826
+65,33,CHIEU_1,MP033_1,CHIEU_1: Bến xe Mỹ Đình → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát → Bến xe Nước Ngầm,0,43,0205e23603ce600b
+66,33,CHIEU_2,MP033_2,CHIEU_2: Bến xe Nước Ngầm → Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Bến xe Mỹ Đình,0,43,0215e3995d0f808c
+67,34,CHIEU_1,MP034_1,CHIEU_1: Công viên Cầu Giấy → Ngã Tư Sở → Linh Đàm → Pháp Vân,0,41,9ebeb1def2079d26
+68,34,CHIEU_2,MP034_2,CHIEU_2: Pháp Vân → Linh Đàm → Ngã Tư Sở → Công viên Cầu Giấy,0,41,8a53a997641f7b8d
+69,35,CHIEU_1,MP035_1,CHIEU_1: Đại học Quốc gia Hà Nội → Kim Mã → Hồ Gươm → Đại học Bách khoa Hà Nội,0,35,a4b5628c22b58f6e
+70,35,CHIEU_2,MP035_2,CHIEU_2: Đại học Bách khoa Hà Nội → Hồ Gươm → Kim Mã → Đại học Quốc gia Hà Nội,0,35,e006f4679c2d9016
+71,36,CHIEU_1,MP036_1,CHIEU_1: Bến xe Gia Lâm → Aeon Long Biên → Times City → Linh Đàm → Hà Đông,0,71,201323b433935ba3
+72,36,CHIEU_2,MP036_2,CHIEU_2: Hà Đông → Linh Đàm → Times City → Aeon Long Biên → Bến xe Gia Lâm,0,71,82c96d3e4d8e9f15
+73,37,CHIEU_1,MP037_1,CHIEU_1: Đông Anh → Bến xe Nam Thăng Long → Bến xe Mỹ Đình → Hà Đông,0,81,947453f3d8266bb0
+74,37,CHIEU_2,MP037_2,CHIEU_2: Hà Đông → Bến xe Mỹ Đình → Bến xe Nam Thăng Long → Đông Anh,0,81,97a7212f11188d26
+75,38,CHIEU_1,MP038_1,CHIEU_1: Tây Hồ → Công viên Cầu Giấy → Hà Đông → Bến xe Yên Nghĩa,0,73,0ab021feb8cb8c6f
+76,38,CHIEU_2,MP038_2,CHIEU_2: Bến xe Yên Nghĩa → Hà Đông → Công viên Cầu Giấy → Tây Hồ,0,73,ac94ad82b67bcde6
+77,39,CHIEU_1,MP039_1,CHIEU_1: Sài Đồng → Aeon Long Biên → Điểm trung chuyển Long Biên → Hồ Gươm → Kim Mã → Công viên Cầu Giấy,0,55,2e8cfaa1cb8c563d
+78,39,CHIEU_2,MP039_2,CHIEU_2: Công viên Cầu Giấy → Kim Mã → Hồ Gươm → Điểm trung chuyển Long Biên → Aeon Long Biên → Sài Đồng,0,55,6f36775432b0ca53
+79,40,CHIEU_1,MP040_1,CHIEU_1: Thanh Trì → Pháp Vân → Đại học Bách khoa Hà Nội → Kim Mã → Đại học Quốc gia Hà Nội,0,54,8ed5f59465a2649b
+80,40,CHIEU_2,MP040_2,CHIEU_2: Đại học Quốc gia Hà Nội → Kim Mã → Đại học Bách khoa Hà Nội → Pháp Vân → Thanh Trì,0,54,d12c303284afbddd
+81,41,CHIEU_1,MP041_1,CHIEU_1: Cầu Diễn → Công viên Cầu Giấy → Hà Đông → Ngã Tư Sở → Bến xe Yên Nghĩa,0,88,f2cd0b4ba34641e0
+82,41,CHIEU_2,MP041_2,CHIEU_2: Bến xe Yên Nghĩa → Ngã Tư Sở → Hà Đông → Công viên Cầu Giấy → Cầu Diễn,0,88,569e5628b3bc7292
+83,42,CHIEU_1,MP042_1,CHIEU_1: Hồ Gươm → Kim Mã → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Hồ Gươm,1,45,1e1576d5ee2136c3
+84,42,CHIEU_2,MP042_2,CHIEU_2: Hồ Gươm → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Kim Mã → Hồ Gươm,1,45,ad964996d749b3ae
+85,43,CHIEU_1,MP043_1,CHIEU_1: Bến xe Giáp Bát → Đại học Bách khoa Hà Nội → Ngã Tư Sở → Hà Đông → Linh Đàm → Bến xe Giáp Bát,1,65,acb586173f2df770
+86,43,CHIEU_2,MP043_2,CHIEU_2: Bến xe Giáp Bát → Linh Đàm → Hà Đông → Ngã Tư Sở → Đại học Bách khoa Hà Nội → Bến xe Giáp Bát,1,65,c6df1b271a5e6348
+87,44,CHIEU_1,MP044_1,CHIEU_1: Bến xe Mỹ Đình → Đại học Quốc gia Hà Nội → Công viên Cầu Giấy → Bến xe Mỹ Đình,1,19,9f872feacc56733f
+88,44,CHIEU_2,MP044_2,CHIEU_2: Bến xe Mỹ Đình → Công viên Cầu Giấy → Đại học Quốc gia Hà Nội → Bến xe Mỹ Đình,1,19,113c981809b05976
+89,45,CHIEU_1,MP045_1,CHIEU_1: Điểm trung chuyển Long Biên → Hồ Gươm → Đại học Bách khoa Hà Nội → Times City → Aeon Long Biên → Điểm trung chuyển Long Biên,1,60,cf9afa5da8188c95
+90,45,CHIEU_2,MP045_2,CHIEU_2: Điểm trung chuyển Long Biên → Aeon Long Biên → Times City → Đại học Bách khoa Hà Nội → Hồ Gươm → Điểm trung chuyển Long Biên,1,60,e57a9e9a8cfb8a4e

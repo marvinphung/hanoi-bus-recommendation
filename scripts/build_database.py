@@ -20,13 +20,9 @@ from common import (ALL_TABLES, CORE_TABLES, DATABASE, DB_REAL, INTERIM, PROCESS
 log = get_logger("build_db")
 SCHEMA_SQLITE = DATABASE / "schema_sqlite.sql"
 SCHEMA_PG = DATABASE / "schema_postgresql.sql"
-SCHEMA_VERSION = "2"
+SCHEMA_VERSION = "3"
 
-PG_ORDER = ["NGUON_DU_LIEU", "THONG_TIN_BO_DU_LIEU", "KHUNG_GIO", "LICH_DICH_VU", "TUYEN_DUONG", "DIEM_DUNG", "HUONG_TUYEN",
-            "DIEM_DUNG_THEO_HUONG", "LICH_HOAT_DONG", "THOI_GIAN_CHANG", "BANG_GIA_VE", "KET_NOI_DI_BO", "NGOAI_LE_LICH",
-            "CHUYEN_XE", "GIO_DUNG_CHUYEN", "DIEM_DUNG_CHI_TIET", "GIA_VE_CHI_TIET", "GIA_VE_TOAN_MANG", "PHAM_VI_TUYEN",
-            "BAN_DO_MA", "NGUON_GOC_TRUONG"]
-
+PG_ORDER = CORE_TABLES
 
 def provenance(ds: dict, mode: str) -> pd.DataFrame:
     rows = []
@@ -102,6 +98,13 @@ def write_sqlite(ds: dict, target: Path, min_rows: dict | None = None) -> dict:
         data = [tuple(_py(v) for v in row) for row in df[cols].itertuples(index=False, name=None)]
         con.executemany(f"INSERT INTO {t} ({','.join(cols)}) VALUES ({','.join('?' * len(cols))})", data)
         counts[t] = len(data)
+    if con.execute("""SELECT 1 FROM CHUYEN_XE c
+        JOIN HUONG_TUYEN h USING(MA_HUONG) LEFT JOIN GIO_DUNG_CHUYEN g USING(MA_CHUYEN)
+        LEFT JOIN DIEM_DUNG_THEO_HUONG d ON d.MA_HUONG=c.MA_HUONG AND d.THU_TU=g.THU_TU
+        GROUP BY c.MA_CHUYEN HAVING COUNT(d.THU_TU)<>h.SO_DIEM_DUNG
+        OR COUNT(g.THU_TU)<>COUNT(d.THU_TU) LIMIT 1""").fetchone():
+        con.close()
+        raise ValueError("Thứ tự giờ dừng không khớp hướng tuyến")
     con.commit()
     fk = con.execute("PRAGMA foreign_key_check").fetchall()
     ic = con.execute("PRAGMA integrity_check").fetchone()[0]
@@ -125,7 +128,7 @@ def export_csv(db: Path, outdir: Path):
     outdir.mkdir(parents=True, exist_ok=True)
     con = connect(db)
     for t in PG_ORDER:
-        df = pd.read_sql_query(f"SELECT * FROM {t} ORDER BY 1, 2" if t not in ("THONG_TIN_BO_DU_LIEU",) else f"SELECT * FROM {t} ORDER BY 1", con)
+        df = pd.read_sql_query(f"SELECT * FROM {t} ORDER BY 1, 2", con)
         for _, name, typ, *_ in con.execute(f"PRAGMA table_info({t})"):
             if typ.upper() == "INTEGER" and df[name].dtype.kind == "f":
                 df[name] = df[name].astype("Int64")      # giữ số nguyên khi cột có NULL (tương thích COPY PostgreSQL)
@@ -144,9 +147,9 @@ def sqlite_to_pg_schema() -> str:
         stmts[m.group(1)] = f"CREATE TABLE {m.group(1)} ({body}\n);"
     idx = re.findall(r"(CREATE INDEX .*?;)", src)
     head = ("-- Lược đồ PostgreSQL sinh tự động từ schema_sqlite.sql bởi scripts/build_database.py\n"
-            "-- Khác biệt: REAL→DOUBLE PRECISION, DA_KIEM_CHUNG→BOOLEAN, CHECK GLOB→regex, bỏ WITHOUT ROWID,\n"
+            "-- Khác biệt: REAL→DOUBLE PRECISION, DA_KIEM_CHUNG→BOOLEAN, bỏ WITHOUT ROWID,\n"
             "-- thứ tự bảng sắp theo phụ thuộc khóa ngoại. Giờ dịch vụ có thể > 24:00:00 nên GIO_* giữ kiểu TEXT\n"
-            "-- kèm cột giây (GIAY_*). NGAY_CAP_NHAT giữ TEXT ISO-8601 để tương thích tệp CSV.\n"
+            "-- kèm cột giây (GIAY_*).\n"
             "BEGIN;\n" + "\n".join(f"DROP TABLE IF EXISTS {t} CASCADE;" for t in reversed(PG_ORDER)) + "\n\n")
     return head + "\n\n".join(stmts[t] for t in PG_ORDER) + "\n\n" + "\n".join(idx) + "\nCOMMIT;\n"
 
@@ -177,6 +180,8 @@ def run(mode: str = "real"):
     ds["NGUON_GOC_TRUONG"] = provenance(ds, prov_mode)
     ds["THONG_TIN_BO_DU_LIEU"] = pd.DataFrame(list(ds.get("_info", {}).items()) + [("SCHEMA_VERSION", SCHEMA_VERSION)],
                                               columns=["KHOA", "GIA_TRI"]).drop_duplicates("KHOA", keep="last")
+    from migrate_v3 import prepare
+    prepare(ds, target)
     counts = write_sqlite(ds, target)
     export_csv(target, csv_dir)
     SCHEMA_PG.write_text(sqlite_to_pg_schema(), encoding="utf-8")

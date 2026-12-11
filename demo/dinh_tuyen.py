@@ -99,7 +99,6 @@ class DoThi:
             self.thoi_gian=tg
             self.lich=list(c.execute('SELECT MA_HUONG,NGAY_HOAT_DONG,GIAY_BAT_DAU,GIAY_KET_THUC,GIAN_CACH_PHUT,TRANG_THAI FROM LICH_HOAT_DONG ORDER BY MA_HUONG,GIAY_BAT_DAU'))
             self.dich_vu={r[0]:r[1:] for r in c.execute('SELECT MA_DICH_VU,THU_2,THU_3,THU_4,THU_5,THU_6,THU_7,CHU_NHAT,NGAY_BAT_DAU,NGAY_KET_THUC FROM LICH_DICH_VU')}
-            self.ngoai_le={(a,b):k for a,b,k in c.execute('SELECT MA_DICH_VU,NGAY,LOAI_NGOAI_LE FROM NGOAI_LE_LICH')}
             meta={i:(h,dv) for i,h,dv in c.execute('SELECT MA_CHUYEN,MA_HUONG,MA_DICH_VU FROM CHUYEN_XE')}
             self.chuyen_goc=defaultdict(list); buf=defaultdict(list)
             for i,k,a,b in c.execute('SELECT MA_CHUYEN,THU_TU,GIAY_DEN,GIAY_DI FROM GIO_DUNG_CHUYEN ORDER BY MA_CHUYEN,THU_TU'):
@@ -109,7 +108,6 @@ class DoThi:
                 if len(rows)!=n or [r[0] for r in rows]!=list(range(1,n+1)): continue
                 if any(x[2]>y[1] for x,y in zip(rows,rows[1:])): continue
                 self.chuyen_goc[h].append((dv,Chuyen(str(i),tuple(r[1] for r in rows),tuple(r[2] for r in rows),'LICH_NGUON')))
-            self.che_do=dict(c.execute('SELECT KHOA,GIA_TRI FROM THONG_TIN_BO_DU_LIEU'))
         self.thong_ke={'tuyen':len(self.tuyen),'huong':len(self.huong),'diem_dung':len(self.diem),'canh_di_xe':sum(len(v)-1 for v in self.diem_huong.values()),'canh_di_bo':sum(map(len,self.di_bo.values())),'canh_len_xe':sum(len(v)-1 for v in self.diem_huong.values()),'canh_xuong_xe':sum(len(v)-1 for v in self.diem_huong.values()),'chuyen_nguon':sum(map(len,self.chuyen_goc.values()))}
         self.thong_ke['dinh']=len(self.diem)+sum(map(len,self.diem_huong.values()))
 
@@ -120,7 +118,6 @@ class DoThi:
 
     def hoat_dong(self,dv,ngay):
         ngay_s=ngay.isoformat()
-        if (dv,ngay_s) in self.ngoai_le: return self.ngoai_le[dv,ngay_s]==1
         v=self.dich_vu[dv]
         return v[7]<=ngay_s<=v[8] and v[ngay.weekday()]
 

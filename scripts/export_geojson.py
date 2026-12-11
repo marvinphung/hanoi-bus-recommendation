@@ -11,7 +11,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from common import DB_REAL, DB_SYNTHETIC, GEOJSON, SYNTHETIC, connect, get_logger
+from common import metadata_dir, DB_REAL, DB_SYNTHETIC, GEOJSON, SYNTHETIC, connect, get_logger
 
 log = get_logger("geojson")
 CRS = {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}}
@@ -29,17 +29,20 @@ def _dump(path: Path, name: str, feats: list, note: str | None = None):
 
 def run(db: Path, outdir: Path):
     con = connect(db)
-    dd = pd.read_sql_query("""SELECT d.MA_DIEM_DUNG, d.TEN_DIEM_DUNG, d.VI_DO, d.KINH_DO, c.MA_GOC, c.VI_TRI_PHAM_VI,
+    dd = pd.read_sql_query("""SELECT d.MA_DIEM_DUNG, d.TEN_DIEM_DUNG, d.VI_DO, d.KINH_DO, d.VI_TRI_PHAM_VI,
                               (SELECT COUNT(*) FROM DIEM_DUNG_THEO_HUONG x WHERE x.MA_DIEM_DUNG=d.MA_DIEM_DUNG) SO_LUOT_HUONG
-                              FROM DIEM_DUNG d LEFT JOIN DIEM_DUNG_CHI_TIET c USING (MA_DIEM_DUNG) ORDER BY d.MA_DIEM_DUNG""", con)
+                              FROM DIEM_DUNG d ORDER BY d.MA_DIEM_DUNG""", con)
+    mapping = pd.read_csv(metadata_dir(db)/"ban_do_ma.csv", dtype={"MA_GOC":str})
+    dd["MA_GOC"] = dd.MA_DIEM_DUNG.map(mapping[mapping.BANG=="DIEM_DUNG"].set_index("MA_MOI").MA_GOC)
     feats = [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [round(r.KINH_DO, 7), round(r.VI_DO, 7)]},
               "properties": {"MA_DIEM_DUNG": int(r.MA_DIEM_DUNG), "TEN_DIEM_DUNG": r.TEN_DIEM_DUNG, "MA_GOC": r.MA_GOC,
                              "VI_TRI_PHAM_VI": r.VI_TRI_PHAM_VI, "SO_LUOT_HUONG": int(r.SO_LUOT_HUONG)}} for r in dd.itertuples()]
     _dump(outdir / "diem_dung.geojson", "diem_dung", feats)
     pos = dd.set_index("MA_DIEM_DUNG")[["KINH_DO", "VI_DO"]]
-    h = pd.read_sql_query("""SELECT h.MA_HUONG, h.CHIEU_DI, h.MA_HUONG_GOC, h.MO_TA, h.LA_VONG, t.MA_TUYEN, t.SO_HIEU_TUYEN, t.TEN_TUYEN,
-                             p.TRANG_THAI PHAM_VI, p.CAT_BIEN FROM HUONG_TUYEN h JOIN TUYEN_DUONG t USING (MA_TUYEN)
-                             LEFT JOIN PHAM_VI_TUYEN p ON p.MA_TUYEN = t.MA_TUYEN ORDER BY h.MA_HUONG""", con)
+    h = pd.read_sql_query("""SELECT h.MA_HUONG, h.CHIEU_DI, h.MA_HUONG_GOC, h.MO_TA, h.LA_VONG, t.MA_TUYEN, t.SO_HIEU_TUYEN, t.TEN_TUYEN FROM HUONG_TUYEN h JOIN TUYEN_DUONG t USING (MA_TUYEN)
+                             ORDER BY h.MA_HUONG""", con)
+    scope = pd.read_csv(metadata_dir(db)/"pham_vi_tuyen.csv").dropna(subset=["MA_TUYEN"])
+    h["CAT_BIEN"] = h.MA_TUYEN.map(scope.set_index("MA_TUYEN").CAT_BIEN)
     seq = pd.read_sql_query("SELECT MA_HUONG, THU_TU, MA_DIEM_DUNG FROM DIEM_DUNG_THEO_HUONG ORDER BY MA_HUONG, THU_TU", con)
     feats = []
     for r in h.itertuples():

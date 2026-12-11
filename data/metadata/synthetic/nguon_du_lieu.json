@@ -1,0 +1,20 @@
+[
+  {
+    "MA_NGUON": 1,
+    "TEN_NGUON": "Bộ sinh mạng mô phỏng (scripts/generate_synthetic_data.py, seed 20241)",
+    "NGAY_CAP_NHAT": "2026-12-08T00:00:00",
+    "GIA_DINH": "Toàn bộ tuyến, điểm dừng, lịch, thời gian là MÔ PHỎNG. Không phải dữ liệu thật."
+  },
+  {
+    "MA_NGUON": 2,
+    "TEN_NGUON": "OpenStreetMap – mạng đường (chỉ dùng tạo hành lang/khoảng cách)",
+    "NGAY_CAP_NHAT": "2026-05-18T14:45:00",
+    "GIA_DINH": "ODbL 1.0 © OpenStreetMap contributors"
+  },
+  {
+    "MA_NGUON": 3,
+    "TEN_NGUON": "Biểu giá vé QĐ 18/2014 & QĐ 5290/2024 (áp cho tuyến mô phỏng theo cự ly)",
+    "NGAY_CAP_NHAT": "2014-01-01T00:00:00",
+    "GIA_DINH": "Bậc giá công khai, cự ly tuyến là mô phỏng."
+  }
+]

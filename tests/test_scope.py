@@ -4,6 +4,8 @@ import pandas as pd
 import pytest
 from shapely.geometry import Polygon
 
+from common import metadata_dir
+import pandas as pd
 from common import DB_REAL, DB_SYNTHETIC, connect
 from filter_routes_by_scope import ScopeTester, load_polygon
 from markers import needs_real, needs_synth
@@ -61,7 +63,9 @@ def test_boundary_point_counts_as_inside(t):
 def test_one_pattern_qualifies_other_outside_real():
     """Tuyến 64 (dữ liệu thật): 64_1 = O→I→O, 64_2 hoàn toàn ngoài → giữ tuyến với CẢ HAI hướng."""
     con = connect(DB_REAL)
-    row = con.execute("SELECT TRANG_THAI, CHUOI_IO, MA_TUYEN FROM PHAM_VI_TUYEN WHERE SO_HIEU_TUYEN='64'").fetchone()
+    scope = pd.read_csv(metadata_dir(DB_REAL)/"pham_vi_tuyen.csv",dtype={"SO_HIEU_TUYEN":str})
+    record = scope.loc[scope.SO_HIEU_TUYEN=="64"].iloc[0]
+    row = (record.TRANG_THAI,record.CHUOI_IO,int(record.MA_TUYEN))
     assert row[0] == "GIU_LAI" and "64_2:O" in row[1]
     dirs = {r[0] for r in con.execute("SELECT MA_HUONG_GOC FROM HUONG_TUYEN WHERE MA_TUYEN=?", (row[2],))}
     assert dirs == {"64_1", "64_2"}
@@ -76,19 +80,19 @@ def test_real_polygon_valid_and_documented():
 def test_outside_stops_of_kept_routes_retained():
     for db in [d for d in (DB_REAL, DB_SYNTHETIC) if d.exists()]:
         con = connect(db)
-        n_out = con.execute("SELECT COUNT(*) FROM DIEM_DUNG_CHI_TIET WHERE VI_TRI_PHAM_VI='NGOAI'").fetchone()[0]
+        n_out = con.execute("SELECT COUNT(*) FROM DIEM_DUNG WHERE VI_TRI_PHAM_VI='NGOAI'").fetchone()[0]
         assert n_out > 0
         # mọi điểm ngoài đều thuộc một hướng của tuyến được giữ
-        orphan = con.execute("""SELECT COUNT(*) FROM DIEM_DUNG_CHI_TIET c WHERE VI_TRI_PHAM_VI='NGOAI'
+        orphan = con.execute("""SELECT COUNT(*) FROM DIEM_DUNG c WHERE VI_TRI_PHAM_VI='NGOAI'
                                 AND NOT EXISTS (SELECT 1 FROM DIEM_DUNG_THEO_HUONG d WHERE d.MA_DIEM_DUNG=c.MA_DIEM_DUNG)""").fetchone()[0]
         assert orphan == 0
 
 
 @needs_synth
 def test_synthetic_has_multi_crossing_and_excluded_routes():
-    con = connect(DB_SYNTHETIC)
-    assert con.execute("SELECT MAX(SO_LAN_DOI_IO_TOI_DA) FROM PHAM_VI_TUYEN WHERE TRANG_THAI='GIU_LAI'").fetchone()[0] >= 4
-    assert con.execute("SELECT COUNT(*) FROM PHAM_VI_TUYEN WHERE TRANG_THAI='LOAI_BO'").fetchone()[0] >= 1
+    scope = pd.read_csv(metadata_dir(DB_SYNTHETIC)/"pham_vi_tuyen.csv")
+    assert scope[scope.TRANG_THAI=="GIU_LAI"].SO_LAN_DOI_IO_TOI_DA.max() >= 4
+    assert (scope.TRANG_THAI=="LOAI_BO").any()
 
 
 @needs_real

@@ -38,7 +38,7 @@ Khi dịch vụ báo healthy, mở [trang chủ](http://localhost:8000). Hai t�
 
 - [Tìm lộ trình](http://localhost:8000/) hiển thị các chặng và thẻ gợi ý trên bản đồ. Vị trí thẻ có thể khác hạng toàn tập để ưu tiên các chuỗi tuyến khác nhau.
 - [Quy trình xử lý](http://localhost:8000/workflow) cho xem từng bước tìm đường, lọc và xếp hạng. Mỗi vòng mở rộng thêm một lượt lên xe. Tại mỗi trạm, thuật toán giữ nhiều nhãn theo giờ đến, đi bộ và chi phí. Giới hạn 10 nhãn mỗi pha và vòng có thể làm mất một số hành trình.
-- [Cơ sở dữ liệu](http://localhost:8000/database) hỗ trợ tra cứu chỉ đọc, xem khóa và sơ đồ của 14 bảng nghiệp vụ hoặc toàn bộ 21 bảng.
+- [Cơ sở dữ liệu](http://localhost:8000/database) hỗ trợ tra cứu chỉ đọc, xem khóa và sơ đồ của 12 bảng nghiệp vụ với 16 quan hệ khóa ngoại.
 
 Pareto loại phương án bị phương án khác vượt trội khi bật lọc. TOPSIS chuẩn hóa lại bốn tiêu chí cần giảm trên tập còn lại và xếp theo độ gần nghiệm lý tưởng. Điểm giữa hai tập khác nhau không cùng hệ quy chiếu.
 
@@ -54,7 +54,7 @@ docker compose --profile test run --build --rm tests
 - `demo/` chứa máy chủ, định tuyến, Pareto, TOPSIS và tài nguyên web trong `static/`.
 - `database/` chứa SQLite và lược đồ. `data/` chứa dữ liệu nguồn, dữ liệu xử lý, dữ liệu mô phỏng riêng và kịch bản.
 - `scripts/` và `config/` chứa quy trình dựng dữ liệu, cấu hình và giả thiết. Chỉ khi cần tạo lại dữ liệu, cài requirements.txt rồi chạy `python scripts/build_all.py --offline` trong bản sao riêng.
-- `tests/` và `qa/` chứa kiểm thử. `reports/academic_report/` chứa mã LaTeX, sơ đồ, ảnh chụp và mã sinh hình. `reports/final_revision/` lưu kết quả kiểm chứng.
+- `tests/` và `qa/` chứa kiểm thử. `reports/academic_report/` chứa mã LaTeX, sơ đồ, ảnh chụp và mã sinh hình. `reports/final_v3/` lưu kết quả kiểm chứng.
 
 ## Nguồn và giới hạn
 
@@ -62,3 +62,9 @@ docker compose --profile test run --build --rm tests
 - © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Dữ liệu đường và cơ sở dữ liệu dẫn xuất được phân phối theo [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Bản đồ trực tuyến và tra cứu Photon phụ thuộc mạng. Có nền đường và tìm kiếm địa điểm cục bộ.
 - Lịch bổ sung, tiền vé theo cự ly, khoảng cách đi bộ và hình học bám đường có phần ước lượng. Xem [nguồn dữ liệu](reports/DATA_SOURCES.md) và [giả thiết](config/estimation.yaml). Bản đồ có thể mới hơn lịch xe.
 - Giấy phép thư viện kèm theo [Leaflet](demo/static/vendor/leaflet/LICENSE) và [Cytoscape.js](demo/static/vendor/cytoscape/LICENSE).
+
+## Dữ liệu V3
+
+Lịch phục vụ dựa trên thứ trong tuần và khoảng hiệu lực. Hệ thống chưa xử lý ngày ngoại lệ. Nguồn, ánh xạ mã, phạm vi tuyến và chi tiết kiểm toán nằm trong `data/metadata/real/` và `data/metadata/synthetic/`. Để chuyển hai tệp V2, sao lưu chúng vào thư mục riêng rồi chạy `python scripts/migrate_v3.py DUONG_DAN_THU_MUC_SAO_LUU` trong bản sao dự án đã cài requirements.txt. Lệnh ghi lại hai tệp đích, CSV và metadata. Bản phân phối đã dùng V3.
+
+Xem [đối chiếu dữ liệu](reports/final_v3/DATABASE_MIGRATION.md) và [kết quả kiểm thử](reports/final_v3/TEST_RESULTS.md).

@@ -296,7 +296,7 @@ def build(cfg_est=None) -> dict:
                      pd.DataFrame({"BANG": "DIEM_DUNG", "MA_MOI": dct.MA_DIEM_DUNG, "KHONG_GIAN_MA": "MO_PHONG", "MA_GOC": dct.MA_GOC, "GHI_CHU": "mô phỏng"})])
     ds = {"NGUON_DU_LIEU": nguon, "TUYEN_DUONG": tuyen, "DIEM_DUNG": diem, "HUONG_TUYEN": huong, "DIEM_DUNG_THEO_HUONG": ddth,
           "LICH_HOAT_DONG": lich, "THOI_GIAN_CHANG": chang, "BANG_GIA_VE": gia, "KET_NOI_DI_BO": walk, "KHUNG_GIO": kg,
-          "LICH_DICH_VU": lich_dv, "NGOAI_LE_LICH": pd.DataFrame(columns=["MA_DICH_VU", "NGAY", "LOAI_NGOAI_LE", "MA_NGUON"]),
+          "LICH_DICH_VU": lich_dv,
           "CHUYEN_XE": pd.DataFrame(chuyen), "GIO_DUNG_CHUYEN": gio, "DIEM_DUNG_CHI_TIET": dct, "GIA_VE_CHI_TIET": gia_ct,
           "GIA_VE_TOAN_MANG": gia_mang, "PHAM_VI_TUYEN": pv, "BAN_DO_MA": bdm, "_walk_stats": wstats,
           "_info": {"CHE_DO_DU_LIEU": "MO_PHONG", "MO_TA_CHE_DO": f"Mạng mô phỏng tất định (seed {SEED}); hành lang {corr_method}",

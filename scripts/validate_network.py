@@ -72,7 +72,7 @@ def run(db: Path, mode: str) -> dict:
     cfg = load_yaml("estimation.yaml")
     con = connect(db)
     G, seq, walk = build_graph(con)
-    stops = pd.read_sql_query("SELECT d.MA_DIEM_DUNG, d.TEN_DIEM_DUNG, d.VI_DO, d.KINH_DO, c.VI_TRI_PHAM_VI FROM DIEM_DUNG d JOIN DIEM_DUNG_CHI_TIET c USING (MA_DIEM_DUNG)", con)
+    stops = pd.read_sql_query("SELECT d.MA_DIEM_DUNG, d.TEN_DIEM_DUNG, d.VI_DO, d.KINH_DO, d.VI_TRI_PHAM_VI FROM DIEM_DUNG d", con)
     huong = pd.read_sql_query("SELECT h.MA_HUONG, t.SO_HIEU_TUYEN FROM HUONG_TUYEN h JOIN TUYEN_DUONG t USING (MA_TUYEN)", con)
     wcc = sorted((len(c) for c in nx.weakly_connected_components(G)), reverse=True)
     scc = sorted((len(c) for c in nx.strongly_connected_components(G)), reverse=True)

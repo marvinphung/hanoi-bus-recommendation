@@ -157,13 +157,15 @@ def test_overnight_trip(trip_departure,expected):
         assert opts[0]['gio_den']=='24:01:40'
 
 
-def test_calendar_weekday_range_and_exceptions():
+def test_calendar_weekday_and_inclusive_date_range():
     g=object.__new__(DoThi)
     g.dich_vu={'weekday':(1,1,1,1,1,0,0,'2018-01-01','2018-12-31')}
-    g.ngoai_le={('weekday','2018-06-12'):2,('weekday','2018-06-16'):1}
+    assert g.hoat_dong('weekday',date(2018,1,1))
+    assert g.hoat_dong('weekday',date(2018,12,31))
+    assert not g.hoat_dong('weekday',date(2017,12,29))
     assert g.hoat_dong('weekday',date(2018,6,11))
-    assert not g.hoat_dong('weekday',date(2018,6,12))
-    assert g.hoat_dong('weekday',date(2018,6,16))
+    assert g.hoat_dong('weekday',date(2018,6,12))
+    assert not g.hoat_dong('weekday',date(2018,6,16))
     assert not g.hoat_dong('weekday',date(2018,6,17))
     assert not g.hoat_dong('weekday',date(2019,6,11))
 

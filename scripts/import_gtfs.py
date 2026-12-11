@@ -47,6 +47,8 @@ def read_feed(path: Path, label: str, namespace: str) -> Feed:
             df = pd.read_csv(p, dtype=str, encoding="utf-8-sig", keep_default_na=False)
             df.columns = [c.strip() for c in df.columns]
             fd.tables[f[:-4]] = df.apply(lambda s: s.str.strip())
+            if f == "calendar_dates.txt" and not df.empty:
+                log.warning("%s: V3 không hỗ trợ ngoại lệ lịch (calendar_dates.txt, %d dòng). Chỉ áp dụng lịch tuần.", label, len(df))
             fd.present.append(f)
         else:
             fd.missing.append(f)

@@ -21,7 +21,7 @@ docker compose down
 docker compose --profile test run --build --rm tests
 ```
 
-Lần build đầu có thể cần Internet để tải ảnh nền Python. Ảnh runtime gồm Python chuẩn, hai SQLite, thư viện frontend vendored, nền đường và nét tuyến. SQLite chạy chỉ đọc. Volume `cache` lưu riêng cache Photon. `docker compose down` giữ volume; thêm `-v` sẽ xóa cache. Cơ sở dữ liệu gốc ở thư mục dự án và bản sao trong ảnh.
+Lần build đầu có thể cần Internet để tải ảnh nền Python. Ảnh runtime gồm Python chuẩn, hai SQLite, thư viện frontend vendored, nền đường và nét tuyến. SQLite chỉ đọc gồm 12 bảng. Danh sách bảng và sơ đồ quan hệ lấy trực tiếp từ SQLite. Thông tin nguồn được lưu ngoài CSDL trong thư mục `data/metadata/`. Volume `cache` lưu riêng cache Photon. `docker compose down` giữ volume; thêm `-v` sẽ xóa cache. Cơ sở dữ liệu gốc ở thư mục dự án và bản sao trong ảnh.
 
 Nền chi tiết mặc định dùng tile từ OpenStreetMap Deutschland có ghi công. Khi mạng chậm hoặc không khả dụng, Leaflet vẫn hiển thị nền đường cục bộ và nét tuyến. Có thể tắt nền trực tuyến trong **Lớp bản đồ** hoặc để trống `HANOIBUS_TILE_URL`. Autocomplete dùng dữ liệu cục bộ. Nút **Tìm địa chỉ trực tuyến** mới gửi truy vấn đến Photon. Lịch xe mô phỏng dùng ngày 12/06/2018.
 
@@ -43,7 +43,7 @@ Python 3.10 trở lên. Từ thư mục gốc chạy `python3 -m demo.may_chu` h
 - Nạp toàn bộ CSDL `database/xe_buyt_ha_noi.sqlite3` ở chế độ chỉ đọc. Giữ nguyên 102 tuyến, 204 hướng và 6.864 điểm dừng, bao gồm các phần tuyến ngoài Vành đai 3. Không cần chạy lại bộ thu thập dữ liệu.
 - Đồ thị trạng thái: mỗi điểm dừng ngoài xe và mỗi vị trí theo hướng tuyến là một đỉnh. Cạnh đi bộ lấy từ bảng `KET_NOI_DI_BO`; cạnh đi xe theo thứ tự `DIEM_DUNG_THEO_HUONG`. Cạnh lên/xuống và cạnh theo từng chuyến được biểu diễn ngầm khi duyệt.
 - Định tuyến theo vòng, mỗi vòng là một lượt lên xe. Nhãn gồm thời điểm đến, tổng quãng đường đi bộ, tổng tiền và dấu vết hành trình. Số vòng xác định số lần chuyển tuyến. Với một vị trí lên xe và thời điểm sẵn sàng, tìm chuyến khởi hành không sớm hơn thời điểm đó, chọn chuyến đến sớm nhất ở mỗi vị trí xuống xe phía sau (có xử lý chuyến sau đến trước).
-- Sử dụng lịch chi tiết `CHUYEN_XE`, `GIO_DUNG_CHUYEN`, `LICH_DICH_VU`. Chế độ lịch lai bổ sung các chuyến xuất phát cách nhau `GIAN_CACH_PHUT` trong các cửa sổ ước lượng; giờ đến trạm sau tính bằng `THOI_GIAN_CHANG` theo khung giờ. Chế độ chỉ GTFS không sinh thêm chuyến. Không dùng h/2 để khẳng định bắt kịp chuyến cuối.
+- Sử dụng lịch chi tiết `CHUYEN_XE`, `GIO_DUNG_CHUYEN`, `LICH_DICH_VU`. Ngày phục vụ dùng khoảng ngày hiệu lực và thứ trong tuần, không xử lý ngày lễ hoặc ngày đặc biệt. Chế độ lịch lai bổ sung các chuyến xuất phát cách nhau `GIAN_CACH_PHUT` trong các cửa sổ ước lượng; giờ đến trạm sau tính bằng `THOI_GIAN_CHANG` theo khung giờ. Chế độ chỉ GTFS không sinh thêm chuyến. Không dùng h/2 để khẳng định bắt kịp chuyến cuối.
 - Lọc các nhãn bị vượt trội, giữ tối đa 10 nhãn khi giao diện gửi loc_pareto (5 với API cũ) tại mỗi điểm dừng mỗi vòng; sau khi xuống xe cho phép đi bộ qua tối đa một liên kết trước lượt lên xe tiếp theo. Đệm chuyển tuyến 60 giây. Tính điểm đi/đến bằng bán kính tìm trạm và khoảng cách Haversine × 1,3; vận tốc đi bộ 1,33 m/s.
 - Lọc giới hạn T, N, D, C; lọc Pareto khi bật trên tập ứng viên tìm được. TOPSIS chuẩn hóa vector, nhân trọng số, lấy min/max theo từng tiêu chí chi phí, tính khoảng cách Euclid và q. Cột toàn 0 đóng góp 0; nếu các phương án đồng nhất trên tiêu chí có trọng số, q=0,5 và đồng hạng về điểm (thứ tự hiển thị phụ theo T,N,D,C).
 - API thường có bộ nhớ đệm tập ứng viên. Giao diện dùng API luồng sự kiện, tái sử dụng tối đa bốn tập ứng viên khi đổi trọng số hoặc bật tắt Pareto. Tập ứng viên không phụ thuộc trọng số.
@@ -57,11 +57,11 @@ Python 3.10 trở lên. Từ thư mục gốc chạy `python3 -m demo.may_chu` h
 | `demo/static/` | HTML/CSS/JS, Leaflet, Cytoscape, nền đường và nét tuyến OSM |
 | `demo/tao_ban_do.py` | Tạo nền từ cache OSM (chỉ bản đầy đủ có cache gốc) |
 | `demo/kiem_thu.py` | 12 bài kiểm thử và chạy 13 kịch bản KB |
-| `reports/final_revision/TEST_RESULTS.md` | Kết quả thực nghiệm trên CSDL |
-| `reports/final_revision/FINAL_REVIEW.md` | Tóm tắt kết quả, quyết định thiết kế và hạn chế |
+| `reports/final_v3/TEST_RESULTS.md` | Kết quả thực nghiệm trên CSDL |
+| `reports/final_v3/FINAL_REPORT.md` | Tóm tắt kết quả, quyết định thiết kế và hạn chế |
 | `database/xe_buyt_ha_noi.sqlite3` | CSDL lai lịch sử đã có dữ liệu |
 | `database/schema_sqlite.sql` / `so_do_ERD.mmd` | Lược đồ và ERD nguồn |
-| `reports/final_revision/DATABASE_AUDIT.md` | Kiểm toán cấu trúc và toàn vẹn SQLite |
+| `reports/final_v3/DATABASE_MIGRATION.md` | Kiểm toán cấu trúc và toàn vẹn SQLite |
 
 API: GET `/api/health`, GET `/api/init`, POST `/api/search`, POST `/api/search-stream` (NDJSON). Ví dụ:
 
@@ -96,10 +96,10 @@ Bấm **Xuất nhật ký** để lưu các sự kiện JSON của lần chạy 
 
 ## Bằng chứng nghiệm thu
 
-Xem [kết quả kiểm tra](reports/final_revision/TEST_RESULTS.md) và [tổng kết nghiệm thu](reports/final_revision/FINAL_REVIEW.md) để tái lập kết quả đã đo trên ngày lịch sử 12/06/2018. Demo ngoại tuyến chỉ cần Python chuẩn; cài phụ thuộc phát triển khi chạy kiểm tra pipeline hoặc Chrome E2E.
+Xem [kết quả kiểm tra](reports/final_v3/TEST_RESULTS.md) và [tổng kết nghiệm thu](reports/final_v3/FINAL_REPORT.md) để tái lập kết quả đã đo trên ngày lịch sử 12/06/2018. Demo ngoại tuyến chỉ cần Python chuẩn; cài phụ thuộc phát triển khi chạy kiểm tra pipeline hoặc Chrome E2E.
 
 ## Thử độ đa dạng và lọc Pareto
 
 Mở [Bách khoa → UET, 07:30](http://localhost:8000/?kich_ban=HUST_UET). Công tắc **Lọc Pareto** mặc định tắt. Tắt sẽ xếp hạng toàn bộ ứng viên khả thi sau loại trùng. Bật chỉ xếp hạng các ứng viên không bị vượt trội. Công tắc giữ tọa độ và điều kiện, dùng lại ứng viên nếu còn trong cache. Thẻ ban đầu ưu tiên chuỗi tuyến khác nhau, hạng TOPSIS đầy đủ vẫn có trong workflow.
 
-`POST /api/search` và `POST /api/search-stream` nhận Boolean `loc_pareto`. Gửi rõ `false` hoặc `true` để dùng mô hình mới. Bỏ trường giữ hành vi API cũ. Đặt `HANOIBUS_DISPLAY_DETOUR_RATIO` trong `.env` để chỉnh ngưỡng thời gian của thẻ bổ sung, giá trị mặc định 1,6. [Nghiệm thu](reports/final_revision/FINAL_REVIEW.md).
+`POST /api/search` và `POST /api/search-stream` nhận Boolean `loc_pareto`. Gửi rõ `false` hoặc `true` để dùng mô hình mới. Bỏ trường giữ hành vi API cũ. Đặt `HANOIBUS_DISPLAY_DETOUR_RATIO` trong `.env` để chỉnh ngưỡng thời gian của thẻ bổ sung, giá trị mặc định 1,6. [Nghiệm thu](reports/final_v3/FINAL_REPORT.md).

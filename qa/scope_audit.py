@@ -1,4 +1,5 @@
 """Đối chiếu GTFS, hình học, SQLite, GeoJSON, ERD và khả năng đi có hướng."""
+import csv
 import collections
 import json
 import re
@@ -27,12 +28,14 @@ def main():
     db_path=ROOT/'database/xe_buyt_ha_noi.sqlite3'
     with sqlite3.connect(db_path.as_uri()+'?mode=ro',uri=True) as db:
         stored=collections.defaultdict(list)
-        for h,s in db.execute('''select h.MA_HUONG_GOC,c.MA_GOC
+        with (ROOT/'data/metadata/id_mapping.csv').open(encoding='utf-8-sig') as fh:
+            mapped={int(r['MA_MOI']):r['MA_GOC'] for r in csv.DictReader(fh) if r['BANG']=='DIEM_DUNG'}
+        for h,s in db.execute('''select h.MA_HUONG_GOC,d.MA_DIEM_DUNG
                  from HUONG_TUYEN h join DIEM_DUNG_THEO_HUONG d using(MA_HUONG)
-                 join DIEM_DUNG_CHI_TIET c using(MA_DIEM_DUNG)
                  order by h.MA_HUONG,d.THU_TU'''):
-            stored[h].append(s)
-        scope=list(db.execute('select SO_HIEU_TUYEN,MA_TUYEN_GOC,TRANG_THAI from PHAM_VI_TUYEN'))
+            stored[h].append(mapped[s])
+        with (ROOT/'data/metadata/scope_audit.csv').open(encoding='utf-8-sig') as fh:
+            scope=[(r['SO_HIEU_TUYEN'],r['MA_TUYEN_GOC'],r['TRANG_THAI']) for r in csv.DictReader(fh)]
         scope_errors=[]
         for r,ids,status in scope:
             patterns=ids.split(';')
@@ -66,7 +69,7 @@ def main():
                      walking=dict(zip(['n','zero_distance_or_time','min_m','max_m','min_mps','max_mps'],walk)),
                      static_reachability=dict(anchor=start,forward=reach(forward),reverse=reach(reverse),stops=len(nodes)))
         erd=(ROOT/'database/so_do_ERD.mmd').read_text()
-        names={n for (n,) in db.execute("select name from sqlite_master where type='table'")}
+        names={n for (n,) in db.execute("select name from sqlite_master where type='table' and name not glob 'sqlite_*'")}
         summary['erd_entities_match']=names==set(re.findall(r'^    (\w+) \{',erd,re.M))
         geo={}
         for name in ['diem_dung','tuyen_duong','ket_noi_di_bo']:

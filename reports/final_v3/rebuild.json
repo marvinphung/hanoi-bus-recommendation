@@ -1,0 +1,18 @@
+{
+  "xe_buyt_ha_noi.sqlite3": {
+    "sha256": "1a090e43b727cf47769b80353fa36d52f2e589bec7b8bc5fbe1eda4fd10c635e",
+    "offline_identical": true,
+    "integrity": "ok",
+    "fk_errors": 0,
+    "missing_times": 0,
+    "extra_times": 0
+  },
+  "xe_buyt_ha_noi_mo_phong.sqlite3": {
+    "sha256": "26573f1d28526dc27648a252f9eb26fc3727dcbc96b86a1549e0caf9f968bb52",
+    "offline_identical": true,
+    "integrity": "ok",
+    "fk_errors": 0,
+    "missing_times": 0,
+    "extra_times": 0
+  }
+}

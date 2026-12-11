@@ -153,14 +153,11 @@ def browser_test():
         el('tabDb').click()
         assert page.url.endswith('/database')
         expect(el('erd')).to_be_visible()
-        page.wait_for_function('dbGraph?.nodes().length === 14 && dbGraph.edges().length === 26')
-        expect(el('erdScope')).to_contain_text('Ẩn 6 quan hệ')
-        expect(el('dbTables').locator('button')).to_have_count(14)
-        shot(page,'database_explorer','01-erd-nghiep-vu')
-        el('erdMode').select_option('all')
-        page.wait_for_function('dbGraph?.nodes().length === 21 && dbGraph.edges().length === 32')
-        expect(el('dbTables').locator('button')).to_have_count(21)
-        expect(el('erdScope')).not_to_contain_text('Ẩn')
+        page.wait_for_function('dbGraph?.nodes().length === 12 && dbGraph.edges().length === dbInfo.relationships')
+        expect(el('erdMode')).to_have_count(0)
+        expect(el('dbTables').locator('button')).to_have_count(12)
+        expect(el('erdScope')).to_contain_text('12 bảng')
+        assert page.evaluate('dbGraph.edges().length===dbSchema.reduce((n,t)=>n+t.foreign_keys.length,0)')
         shot(page,'database_explorer','02-erd-day-du')
         el('dbTableSearch').fill('HUONG_TUYEN')
         table_btn=lambda name:el('dbTables').locator(f'[data-table="{name}"]')
@@ -219,7 +216,7 @@ def browser_test():
 
 if __name__=='__main__':
     db=api('/api/database/overview')
-    assert db['user_tables']==21
+    assert db['user_tables']==12 and len(db['counts'])==12
     api('/api/database/tables/fake/rows',404)
     api('/api/database/tables/TUYEN_DUONG/rows?size=101',400)
     api('/api/database/tables/TUYEN_DUONG/rows?sort=not_a_column',400)

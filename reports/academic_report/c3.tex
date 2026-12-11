@@ -1,167 +1,137 @@
-\chapter{Thực hiện ca sử dụng và kết quả thực nghiệm}
-\newcommand{\anhTN}[3]{\begin{figure}[H]\centering
-\includegraphics[width=#1\linewidth,height=.35\textheight,keepaspectratio]{figures/demo/#2.png}
-\caption{#3}\label{fig:#2}\end{figure}}
-\section{UC-01. Tìm đường từ Bách khoa đến UET}
-Nhóm chạy phiên bản Docker ngày 11/12/2026 (mã ảnh
-\texttt{56a650f0840c}) qua Chromium tại \url{http://localhost:8000}.
-Ba ca cùng xuất phát lúc 07:30 ngày dịch vụ 12/06/2018, từ khuôn viên
-Đại học Bách khoa Hà Nội, 1 Đại Cồ Việt $(21{,}005527;\,105{,}843540)$,
-đến nhà E3, Trường Đại học Công nghệ, 144 Xuân Thủy
-$(21{,}038260;\,105{,}782700)$. Hai tọa độ biểu diễn địa điểm trong
-khuôn viên, không xác định chính xác cổng vào.
-
-Lịch lai kết hợp chuyến nguồn và chuyến ước lượng. Bán kính tìm trạm là
-600~m, giới hạn đi bộ 1\,600~m, chuyển tuyến hai lần, chi phí 35\,000~đồng
-và thời lượng 180~phút. Cấu hình gốc dùng $W=(0{,}40;0{,}20;0{,}25;0{,}15)$
-theo thứ tự $T,N,D,C$, tắt lọc Pareto.
-Các ca sau chỉ thay đổi yếu tố được nêu riêng.
-
-Có 90 điểm dừng gần nơi đi và 69 gần nơi đến. Sau ba vòng, cả 316
-lượt ghép chặng cuối đều đạt ràng buộc. Con số này không tính các nhãn
-bị loại sớm. Loại hai biến thể gần trùng còn 314 hành trình thuộc
-138 chuỗi tuyến. Bảng~\ref{tab:the} sắp theo vị trí thẻ, khác thứ hạng trên toàn tập.
-\begin{table}[H]\centering\small
-\caption{Sáu thẻ đầu tiên khi tắt Pareto}\label{tab:the}
-\begin{tabular}{clrrrrrr}\toprule
-Mã & Tuyến & $T$ (phút)&$N$&$D$ (m)&$C$ (đồng)&$q$&Hạng\\\midrule
-A1&26&43,80&0&540,97&7\,000&0,98493&1\\
-A2&$25\to32$&42,07&1&545,09&16\,000&0,81149&9\\
-A3&$31\to38\to32$&67,07&2&528,29&21\,000&0,61943&98\\
-A4&32&47,07&0&545,09&7\,000&0,96042&2\\
-A5&$21\mathrm{B}\to26$&43,80&1&540,97&14\,000&0,81802&6\\
-A6&35A&61,60&0&788,33&7\,000&0,81451&7\\\bottomrule
-\end{tabular}\end{table}
-\clearpage
-\section{Tác động của bộ lọc Pareto}
-Hình~\ref{fig:uc01_tim_lo_trinh} cho thấy tuyến 26 được đề xuất.
-Tuyến 32 cũng đi thẳng với cùng giá vé, nhưng lâu hơn 3,27 phút và
-phải đi bộ thêm 4,12~m. Vì thế A4 bị A1 trội và biến mất khi bật lọc.
-\anhTN{.78}{uc01_tim_lo_trinh}{Tuyến 26 trên nền OpenStreetMap, chế độ cân bằng, tắt lọc}
-\begin{table}[H]\centering\small
-\caption{Hai lần xếp hạng cùng tập khả thi, có dùng bộ nhớ đệm}
-\begin{tabular}{lrr}\toprule
-Đại lượng & Tắt & Bật\\\midrule
-Khả thi sau loại trùng / số chuỗi tuyến &314 / 138&314 / 138\\
-Không bị trội / bị trội &5 / 309&5 / 309\\
-Đưa vào TOPSIS / số chuỗi còn lại &314 / 138&5 / 5\\
-Thẻ hiển thị ban đầu / tuyến đề xuất &6 / 26&5 / 26\\
-Xác định biên Pareto (ms)&1,962&2,330\\
-Tính TOPSIS (ms)&1,451&0,065\\\bottomrule
-\end{tabular}\end{table}
-Khi tắt lọc, hệ thống vẫn tính quan hệ trội để giải thích kết quả.
-Thời gian trên đo riêng từng bước phía máy chủ trong một lượt mỗi chế độ,
-không đại diện cho độ trễ tìm đường lần đầu. Việc loại 309 phương án
-làm thay đổi chuẩn cột và hai nghiệm lý tưởng. Vì vậy không thể suy ra
-chất lượng tuyến 26 giảm chỉ vì điểm đổi từ 0,98493 xuống 0,97112.
-
-\clearpage
-\section{Kiểm tra TOPSIS trên toàn bộ năm phương án sau lọc}
-Các hàng từ trên xuống ứng với $26$, $25\to32$, $26\to26$,
-$31\to38\to32$, $26\to18\to49$. Trường hợp $26\to26$ đổi chuyến
-cùng số tuyến để giảm đi bộ. Bốn cột lần lượt là phút, lần, mét và đồng.
-Các số chỉ được làm tròn khi trình bày.
-\begingroup\small\renewcommand{\arraystretch}{1.03}
-\[
- M=\begin{bmatrix}
-43{,}80360&0&540{,}97132&7000\\
-42{,}07027&1&545{,}08983&16000\\
-91{,}80360&1&525{,}39316&14000\\
-67{,}07027&2&528{,}28665&21000\\
-89{,}12027&2&525{,}39316&21000
-\end{bmatrix}
-\]
-Chia mỗi cột cho chuẩn tương ứng $(156{,}70803;\,3{,}16228;\,1192{,}03004;\,37188{,}70796)$,
-sau đó nhân với từng trọng số cân bằng, ta được
-\[
- \setlength{\arraycolsep}{2pt} R=\begin{bmatrix}
-0{,}27952&0&0{,}45382&0{,}18823\\
-0{,}26846&0{,}31623&0{,}45728&0{,}43024\\
-0{,}58583&0{,}31623&0{,}44075&0{,}37646\\
-0{,}42800&0{,}63246&0{,}44318&0{,}56469\\
-0{,}56870&0{,}63246&0{,}44075&0{,}56469
-\end{bmatrix}
-\quad
- V=\begin{bmatrix}
-0{,}11181&0&0{,}11346&0{,}02823\\
-0{,}10739&0{,}06325&0{,}11432&0{,}06454\\
-0{,}23433&0{,}06325&0{,}11019&0{,}05647\\
-0{,}17120&0{,}12649&0{,}11080&0{,}08470\\
-0{,}22748&0{,}12649&0{,}11019&0{,}08470
-\end{bmatrix}.
-\]
-\[
-\begin{aligned}
-v^+&=(0{,}10739;\;0;\;0{,}11019;\;0{,}02823),\\
-v^-&=(0{,}23433;\;0{,}12649;\;0{,}11432;\;0{,}08470).
-\end{aligned}
-\]
-\begin{table}[H]\centering
-\caption{Khoảng cách đến hai nghiệm lý tưởng và xếp hạng sau lọc}
-\begin{tabular}{lrrrr}\toprule Tuyến&$S^+$&$S^-$&$q$&Hạng\\\midrule
-26&0,00550&0,18493&0,97112&1\\
-$25\to32$&0,07304&0,14325&0,66231&2\\
-$26\to26$&0,14461&0,06938&0,32423&3\\
-$31\to38\to32$&0,15252&0,06323&0,29308&4\\
-$26\to18\to49$&0,18334&0,00800&0,04180&5\\\bottomrule
-\end{tabular}\end{table}
-\endgroup
-Ví dụ, $q_1\simeq0{,}18493/(0{,}18493+0{,}00550)\simeq0{,}9711$.
-Tính lại bằng Python từ bốn tiêu chí gốc, dùng chuẩn Euclid và
-không gọi hàm xếp hạng của ứng dụng, cho sai lệch tuyệt đối lớn nhất
-dưới $3\cdot10^{-16}$ đối với điểm của cả năm hàng. Kiểm tra từng cặp
-trong 314 phương án cũng xác nhận đúng năm mã hành trình trên biên.
-
-\clearpage
-\section{UC-02. Độ nhạy của đề xuất theo trọng số}
-Tắt lọc và đối chiếu mã hành trình cho thấy cả bốn cấu hình cùng xếp hạng
-314 lựa chọn. A1 có bộ tiêu chí $(43{,}80;0;540{,}97;7000)$, A2 có
-$(42{,}07;1;545{,}09;16000)$. Bảng~\ref{tab:weights} theo dõi đúng hai
-hành trình này, kể cả khi thay đổi vị trí trên màn hình.
-\begin{table}[H]\centering\small
-\caption{Điểm và hạng khi đổi trọng số, theo thứ tự $T,N,D,C$}\label{tab:weights}
-\begin{tabular}{llrrrr}\toprule
-Ưu tiên&Trọng số (\%)&$q$ A1&Hạng A1&$q$ A2&Hạng A2\\\midrule
-Cân bằng&40/20/25/15&0,98493&1&0,81149&9\\
-Ưu tiên thời gian&90/2/4/4&0,98319&1&0,98136&2\\
-Ưu tiên ít đi bộ&10/10/75/5&0,98341&1&0,92210&9\\
-Chỉ thời gian&100/0/0/0&0,98318&3&1,00000&1\\\bottomrule
-\end{tabular}\end{table}
-Với 90\% cho thời gian, lợi thế không chuyển xe và giá thấp vẫn
-giúp A1 đứng đầu. Khi ba trọng số còn lại bằng 0, A2 và
-$25\to90\to32$ đều đạt $q=1$. Hệ thống đặt A2 trước vì chỉ chuyển
-một lần thay vì hai. Hình~\ref{fig:uc02_chi_thoi_gian} thể hiện thay đổi
-so với Hình~\ref{fig:uc01_tim_lo_trinh}.
+\chapter{Luồng thực hiện}
+\section{Luồng xử lý tổng thể}
+Hình~\ref{luong} cho thấy vị trí duy nhất mà công tắc Pareto thay đổi tập xếp hạng. Khi đổi giờ xuất phát, hệ thống phải xét lại khả năng nối chuyến. Khi chỉ đổi trọng số, hệ thống có thể lấy lại các ứng viên đã lưu trước bước lọc.
 \begin{figure}[H]\centering
-\includegraphics[width=.455\linewidth,height=.36\textheight,keepaspectratio]{figures/demo/uc02_chi_thoi_gian_focus.png}\hspace{4mm}
-\includegraphics[width=.455\linewidth,height=.36\textheight,keepaspectratio]{figures/demo/pareto_tat_focus.png}
-\caption{Chỉ ưu tiên thời gian (trái) và ưu tiên cân bằng (phải)}\label{fig:uc02_chi_thoi_gian}\end{figure}
+\begin{tikzpicture}[y=.91cm,every node/.style={font=\small},b/.style={draw=Ocean,fill=SoftBlue,rounded corners=2pt,align=center,minimum height=8mm,text width=7.5cm},arr/.style={-Stealth,thick,Ocean}]
+\node[b] (a) at (0,0){Tiếp nhận yêu cầu};
+\node[b] (b) at (0,-1.2){Đọc dữ liệu mạng và lịch phục vụ};
+\node[b] (c) at (0,-2.4){Tìm trạm tiếp cận hai đầu};
+\node[b] (d) at (0,-3.6){Sinh hành trình theo lượt lên xe};
+\node[b] (e) at (0,-4.8){Kiểm tra ràng buộc và loại trùng};
+\node[b,text width=2.6cm] (f) at (5.8,-4.8){Không có\\hành trình};
+\node[draw=Ocean,diamond,aspect=3] (p) at (0,-6.5){Lọc Pareto?};
+\node[b,text width=5cm] (g) at (-3.4,-8.2){Giữ biên Pareto};
+\node[b,text width=5cm] (h) at (3.4,-8.2){Giữ tập sau loại trùng};
+\node[b] (i) at (0,-9.7){Tính lại TOPSIS trên tập được giữ};
+\node[b] (j) at (0,-10.9){Xếp hạng và đề xuất};
+\foreach \u/\v in {a/b,b/c,c/d,d/e,e/p,i/j}\draw[arr](\u)--(\v);
+\draw[arr](e)--node[above]{Rỗng}(f);
+\draw[arr](p.west)-|node[above,pos=.25]{Bật}(g);
+\draw[arr](p.east)-|node[above,pos=.25]{Tắt}(h);
+\draw[arr](g)--(g|-i.north);
+\draw[arr](h)--(h|-i.north);
+\end{tikzpicture}
+\caption{Luồng quyết định với hai chế độ lọc}\label{luong}
+\end{figure}
+\clearpage
+\section{Công thức tính các biến môi trường}
+\subsection{Khoảng cách và thời gian đi bộ}
+Từ vĩ độ $\varphi$ và kinh độ $\lambda$ trong \texttt{DIEM\_DUNG}, đổi sang radian. Với hai điểm $a,b$, đặt $\Delta\varphi=\varphi_b-\varphi_a$ và $\Delta\lambda=\lambda_b-\lambda_a$. Khi tìm trạm gần, chương trình dùng công thức Haversine với $R_{\mathrm{TraiDat}}=6\,371\,000$ m:
+\begin{equation}
+ z=\sin^2\frac{\Delta\varphi}{2}+\cos\varphi_a\cos\varphi_b\sin^2\frac{\Delta\lambda}{2},
+ \qquad d=2R_{\mathrm{TraiDat}}\arcsin\sqrt{\min(1,z)} .
+\end{equation}
+Bán kính tìm kiếm được so với $d$. Để ước lượng đoạn tiếp cận hoặc rời trạm, hệ thống lấy $\mathrm{KhoangCachDiBo}=1{,}3d$ nhằm tính đến đường vòng. Với $\mathrm{VanTocDiBo}=1{,}33$ m/s, thời lượng tính bằng phút là
+\begin{equation}
+\mathrm{ThoiGianDiBo}=\frac{\mathrm{KhoangCachDiBo}}{60\,\mathrm{VanTocDiBo}} .
+\end{equation}
+
+Khi đổi trạm, bộ định tuyến đọc trực tiếp \texttt{KHOANG\_CACH\_MET} và \texttt{THOI\_GIAN\_GIAY} trong \texttt{KET\_NOI\_DI\_BO}. Các giá trị được làm tròn riêng đến một chữ số thập phân khi dựng CSDL. Mỗi liên kết dài tối đa 500 m. Giới hạn này khác với tổng quãng đi bộ hành khách chấp nhận cho cả hành trình.
+
+Trong 114.854 liên kết, 80.772 liên kết sử dụng đường ngắn nhất trên mạng đường OSM cho phép đi bộ cộng hai đoạn nối tới nút đường \cite{osm}. Có 34.066 liên kết giữa các điểm cách nhau dưới 30 m và 16 liên kết dự phòng không gắn đủ hai đầu vào mạng. Hai nhóm sau dùng khoảng cách thẳng nhân $1{,}3$. Trường hợp dự phòng chỉ xét cặp cách nhau tối đa 150 m khi có mạng đường. Mọi liên kết đều là ước lượng. Vị trí lối sang đường, cầu vượt và vật cản thực tế có thể làm thay đổi quãng đi bộ.
 
 \clearpage
-\section{UC-03. Xem chi tiết và so sánh hành trình}
-Khi trở về trọng số cân bằng và bật Pareto, chọn phương án thứ hai
-như Hình~\ref{fig:uc03_chuyen_tuyen}. Cả hai chuyến đều có trong lịch
-nguồn. Bảng~\ref{tab:legs} ghi thời điểm làm tròn đến giây.
-\begin{table}[H]\centering\small
-\caption{Hai lượt lên xe của hành trình A2}\label{tab:legs}
-\begin{tabularx}{\linewidth}{llX}\toprule
-Bắt đầu&Kết thúc&Hoạt động\\\midrule
-07:30:00&07:33:45&Đi bộ 298,75~m đến điểm 2301, đường Giải Phóng.\\
-07:33:45&07:37:38&Chờ chuyến 3513 trong 233,37 giây.\\
-07:37:38&07:51:32&Tuyến 25, hướng 72, chiều 2. Từ vị trí 6 đến 15, qua 9 chặng (10 điểm kể cả hai đầu), xuống tại Kim Mã.\\
-07:51:32&07:54:01&Đổi từ điểm 2310 sang 2771 cùng tọa độ, đệm 60 giây rồi chờ 89 giây.\\
-07:54:01&08:08:59&Tuyến 32, hướng 85, chiều 1, chuyến 4428. Từ vị trí 16 đến 23, qua 7 chặng (8 điểm), xuống tại Xuân Thủy.\\
-08:08:59&08:12:04&Đi bộ 246,34~m từ điểm 2778 đến E3.\\\bottomrule
-\end{tabularx}\end{table}
-A2 mất 42,07 phút, đi bộ 545,09~m, đổi xe một lần, trả
-$9\,000+7\,000=16\,000$ đồng. So với A1, khách tiết kiệm khoảng
-104 giây nhưng trả thêm 9\,000 đồng và phải nối chuyến tại Kim Mã.
-\anhTN{.81}{uc03_chuyen_tuyen}{Chi tiết chuyển tuyến tại Kim Mã trên hành trình từ Bách khoa tới E3}
+\subsection{Giãn cách và thời gian trên xe}
+Với cùng hướng và khung giờ, sắp các giá trị \texttt{GIAY\_KHOI\_HANH} của \texttt{CHUYEN\_XE} thành $t_1,\ldots,t_n$. Khi $n\geq2$, trường \texttt{GIAN\_CACH\_PHUT} trong \texttt{LICH\_HOAT\_DONG} được xác định theo
+\begin{equation}
+\mathrm{GianCach}=\frac{\operatorname{TrungVi}_{1\le k<n}(t_{k+1}-t_k)}{60}.
+\end{equation}
+Nếu thiếu quan sát, dùng khung tham chiếu, sau đó xét trung vị các khung có dữ liệu, cuối cùng dùng mức nền 30 phút. Giãn cách ước lượng được nhân hệ số theo khung và chặn trong $[3,60]$ phút. Khung sớm và tối dùng hệ số $1{,}5$ so với buổi sáng và chiều tương ứng. Phần trống cuối khung có thể được kéo dài theo giãn cách quan sát nếu sau mốc bổ sung đầu tiên còn ít nhất 30 phút.
+
+\begin{table}[H]\centering
+\caption{Tham số ước lượng chặng theo giờ dịch vụ}
+\begin{tabular}{@{}lccc@{}}\toprule
+Khung & Khoảng giờ & Vận tốc (km/h) & Hệ số thời gian\\\midrule
+Sớm & 05:00--06:30 & 22 & 0,9\\
+Sáng & 06:30--09:30 & 15 & 1,0\\
+Trưa & 09:30--16:00 & 18 & 1,0\\
+Chiều & 16:00--19:00 & 14 & 1,0\\
+Tối & 19:00--21:00 & 20 & 0,9\\\bottomrule
+\end{tabular}
+\end{table}
+Trên mỗi hướng, hai thứ tự liên tiếp $k,k+1$ xác định một chặng. Từ \texttt{GIO\_DUNG\_CHUYEN}, lấy trung vị của $(\mathrm{GiayDen}_{k+1}-\mathrm{GiayDi}_k)/60$ theo khung khởi hành đầu tuyến. Khi thiếu, ưu tiên trung vị dương của khung tham chiếu nhân hệ số thời gian. Nếu không có tham chiếu phù hợp hoặc trung vị quan sát không dương, dùng chiều dài ước lượng $1{,}3d/1000$ km:
+\begin{equation}
+\mathrm{ThoiGianChang}=\max\left(0{,}25,\frac{60\,\mathrm{ChieuDaiChang}}{\mathrm{VanTocTrungBinh}}\right)\ \text{phút}.
+\end{equation}
+Trong 33.300 dòng \texttt{THOI\_GIAN\_CHANG}, 18.952 dòng dựa trên lịch nguồn và 14.348 dòng là ước lượng. Thời gian chặng này được dùng khi sinh chuyến bổ sung. Với chuyến có lịch chi tiết, lấy giờ đến tại điểm xuống trừ giờ rời điểm lên, kể cả thời gian dừng dọc đường.
 
 \clearpage
-\section{Kiểm chứng kết quả}
-Hình~\ref{fig:pareto_bat_focus} cho thấy năm lựa chọn còn lại khi bật bộ lọc. Để kiểm tra kết quả, nhóm lấy 314 hành trình trước lọc, so sánh từng cặp theo bốn tiêu chí rồi đối chiếu mã hành trình với kết quả trả về. Hai tập năm phần tử trùng nhau. Phép tính độc lập bằng Python dùng số liệu chưa làm tròn và tính lại điểm cho từng cấu hình. Sai lệch tuyệt đối lớn nhất nhỏ hơn $3\times10^{-16}$.
-\anhTN{.96}{pareto_bat_focus}{Các hành trình còn lại khi bật lọc với cùng điểm đi và điểm đến}
-Nhóm chạy cùng bộ kiểm thử trên Linux và trong môi trường Docker dùng Python 3.12. Cả hai lượt đều đạt 182 trên 182 ca, không có ca lỗi hoặc bỏ qua. Đây là hai lần kiểm tra cùng một tập ca.
+\subsection{Lịch phục vụ và nối chuyến}
+Trong \texttt{LICH\_DICH\_VU}, ngày $d$ phải thuộc khoảng hiệu lực và có cờ phục vụ ứng với thứ trong tuần bằng 1.
+\begin{equation}
+\mathrm{PhucVu}(d)=\mathbf{1}_{d_{\min}\le d\le d_{\max}}\cdot\mathrm{CoThu}(\mathrm{Thu}(d)).
+\end{equation}
+Hệ thống không xét ngoại lệ ngày lễ hay ngày phục vụ đặc biệt. Ngày 12/06/2018 có 8.619 chuyến nguồn trên 204 hướng. Lịch lai đạt 12.771 chuyến sau khi thêm các lượt theo giãn cách, bỏ giờ đầu tuyến trùng trên cùng hướng. Mỗi chặng bổ sung tra \texttt{THOI\_GIAN\_PHUT} theo thời điểm rời trạm, đổi sang giây và làm tròn, tối thiểu một giây.
 
-Khi không có chuyến phù hợp, danh sách rỗng là kết quả hợp lệ.
+Gọi $a$ là giờ tới trạm sau đi bộ, $\delta$ bằng 0 khi lên lần đầu và 60 giây khi đổi xe. Chỉ xét chuyến có giờ rời $p\geq a+\delta$ tại chính trạm lên. Nếu thứ tự đến không đổi, lấy chuyến đầu tiên còn kịp. Nếu có vượt chuyến, tìm giờ đến sớm nhất cho từng điểm xuống trong các chuyến còn kịp. Với giờ đến $b$, tính theo giây:
+\begin{equation}
+\mathrm{ThoiGianChoXe}=p-a-\delta,\quad
+\mathrm{ThoiGianDiXe}=b-p,\quad
+\mathrm{ThoiGianChuyenTuyen}=\delta.
+\end{equation}
+Nửa giãn cách chỉ là kỳ vọng khi khách đến ngẫu nhiên và xe chạy đều. Nếu lỡ chuyến cuối, nhánh đó dừng. Giờ yêu cầu phải thuộc ngày dịch vụ, các mốc lịch từ 24 giờ trở đi vẫn tính tiếp trên cùng trục giây.
+
+\subsection{Giá vé theo lượt}
+Với $\mathrm{LoaiVe}=\texttt{VE\_LUOT}$, $\mathrm{GiaVe}$ là \texttt{SO\_TIEN} trong \texttt{BANG\_GIA\_VE} theo mã tuyến. Biểu lịch sử \cite{fare} được áp dụng theo chiều dài ước lượng của hướng dài nhất. Dưới 25 km, từ 25 đến dưới 30 km và từ 30 km trở lên lần lượt tính 7.000, 8.000 và 9.000 đồng. Chương trình dùng loại vé cố định cho năm 2018, không tự chọn biểu theo ngày hay tính vé tháng.
+
+Các thời lượng được đổi sang phút và cộng theo công thức~\eqref{eq:tong}. Mỗi lần lên xe tăng số lượt và chi phí, mỗi đoạn đi bộ làm tăng tổng quãng đường. Ví dụ với chuyến chuyển tại Kim Mã trong UC-03, hành khách phải chờ hai lần nhưng chỉ cần một lần đệm.
+\clearpage
+\section{Thuật toán tìm lộ trình}
+Hệ thống tìm đường bằng cách \textbf{lan truyền nhiều nhãn theo từng vòng}. Vòng thứ nhất xét các tuyến đi thẳng. Vòng thứ hai xét hành trình có một lần đổi xe, chẳng hạn đi tuyến 25 rồi chuyển sang tuyến 32. Tại cùng một trạm, hành trình đến muộn hơn vẫn có thể đáng giữ nếu giúp giảm tiền vé hoặc quãng đi bộ. TOPSIS chỉ xếp hạng sau khi quá trình tìm đường kết thúc.
+
+Một nhãn lưu giờ đến, mét đi bộ tích lũy, tiền vé, nhãn cha và chặng vừa đi. Mỗi vòng tăng đúng một lượt lên xe nên các nhãn ở cùng vòng có cùng số lần chuyển. Thuật toán dưới đây mô tả đường xử lý của giao diện hành khách.
+\begin{quote}\small
+\textbf{Thủ tục $\mathrm{SinhLoTrinh}$}\\
+1. Tìm các trạm gần hai đầu. Nếu hai điểm trùng nhau hoặc thiếu một tập trạm, dừng và nêu lý do. Khởi tạo nhãn sau khi đi bộ tới các trạm đầu.\\
+2. Với mỗi vòng từ $1$ đến $N_{\max}+1$, thực hiện các bước sau.\\
+\hspace*{1em}a) Xét từng nhãn chờ và vị trí lên có lịch, có giá vé. Bỏ nhánh vượt ngân sách. Cộng đệm nếu phải chuyển tuyến.\\
+\hspace*{1em}b) Tìm nhị phân trên danh sách giờ rời trạm để xác định chuyến đầu tiên còn kịp lên. Từ đó, tra chỉ mục để chọn chuyến đến sớm nhất cho từng trạm phía sau, kể cả khi chuyến xuất phát sau đến trước. Bỏ lượt đến quá hạn. Ở vòng đầu, thử hoàn tất hành trình thẳng trước khi cắt nhãn tại trạm gần đích.\\
+\hspace*{1em}c) Cập nhật nhãn đến. Từ vòng thứ hai, thử hoàn tất từ nhãn giữ lại. Mỗi lần hoàn tất đều cộng cả đi bộ cuối và kiểm tra tổng mét, tổng thời gian.\\
+\hspace*{1em}d) Dừng nếu hết nhãn. Nếu còn vòng, giữ phương án chờ tại chỗ và thử tối đa một cạnh đi bộ giữa hai lượt xe, kiểm tra lại giới hạn.\\
+3. Lần ngược các nhãn cha, đảo thứ tự chặng, tính tiêu chí và loại trùng.
+\end{quote}
+\textbf{Cắt nhãn.} Tại cùng trạm và cùng pha của một vòng, nếu đã có nhãn tới không muộn hơn, đi bộ không xa hơn và tốn không nhiều tiền hơn thì có thể bỏ nhãn mới. Khi vượt 10 nhãn, giữ các cực tiểu riêng rồi điền theo giá trị tăng dần của $(t-t_0)/3600+D/1000+C/15000$ với $t$ đo bằng giây. Đây là quy tắc giới hạn tìm kiếm, độc lập với sở thích của hành khách.
+
+\textbf{Chi phí xử lý.} Tìm trạm gần quét tuyến tính theo số trạm. Sau khi lập chỉ mục, một lần xét vị trí lên trên hướng có $m$ chuyến và $\ell$ vị trí xuống còn lại cần $O(\log m+\ell)$ để chọn chuyến, chưa kể cập nhật nhãn. Số lần xét phụ thuộc các nhãn còn sống và các cạnh đi bộ. Giới hạn nhãn và việc không ghép nhiều cạnh đi bộ có thể làm mất phương án khả thi.
+
+\clearpage
+\section{Phương pháp lọc Pareto}
+Hệ thống loại dấu vết trùng. Trong cùng chuỗi tuyến và cùng giá, một biến thể chậm hơn từ 0 đến 1 phút và đi bộ thêm từ 0 đến 60 m so với phương án đã giữ cũng được gộp. Những lựa chọn đổi thời gian lấy quãng đi bộ ngắn hơn vẫn có thể được giữ lại.
+
+Đặt $g(A_i)=(T_i,N_i,D_i,C_i)$. Phương án $p$ trội $q$ khi $g_j(A_p)\le g_j(A_q)$ với mọi $j$ và có ít nhất một bất đẳng thức nghiêm ngặt (mức cải thiện vượt $10^{-8}$ trong chương trình). Hai vectơ bằng nhau không trội nhau.
+
+Gọi $P=\{a\in F:\nexists b\in F\text{ trội }a\}$. Khi bật lọc Pareto, $\mathcal{R}=P$. Mặc định bộ lọc tắt và $\mathcal{R}=F$. Thao tác tắt không khôi phục nhãn đã mất ở trạm trung gian. Do đó chỉ có thể kết luận về biên Pareto trong tập đã tìm được.
+
+\section{Phương pháp TOPSIS}\label{pp:topsis}
+Phương pháp TOPSIS đánh giá mức gần nghiệm tốt và xa nghiệm xấu \cite{tdk3,topsis-course}. Lập ma trận quyết định $M$ gồm các hàng $g(A_i)$ của $\mathcal{R}$. Với bốn mức ưu tiên hữu hạn $u_j\geq0$ và $u_*=\max_j u_j>0$, chuẩn hóa thành $W=(w_1,w_2,w_3,w_4)$ theo
+\begin{equation}
+w_j=\frac{u_j/u_*}{\sum_{k=1}^4 u_k/u_*},\qquad
+b_j=\sqrt{\sum_i M_{ij}^2},\qquad
+r_{ij}=\begin{cases}M_{ij}/b_j& b_j>0,\\0&b_j=0.\end{cases}
+\end{equation}
+Ma trận chuẩn hóa $R=(r_{ij})$ có cùng kích thước với $M$. Chia trước cho $u_*$ hạn chế tràn số. Tổng trọng số bằng 1. Tiêu chí có trọng số 0 không đóng góp vào khoảng cách, nhưng giới hạn cứng tương ứng vẫn được áp dụng. Với cả bốn cột đều cần giảm, ta có
+\begin{equation}
+v_{ij}=w_jr_{ij},\quad v_j^+=\min_i v_{ij},\quad v_j^-=\max_i v_{ij},
+\qquad S_i^\pm=\sqrt{\sum_{j=1}^4(v_{ij}-v_j^\pm)^2}.
+\end{equation}
+\begin{equation}
+ q_i=\begin{cases}
+ S_i^-/(S_i^++S_i^-)& S_i^++S_i^->0,\\
+ 0{,}5& S_i^++S_i^-=0,
+ \end{cases}
+.
+\end{equation}
+\section{Xếp hạng và đề xuất lộ trình}
+Xếp giảm dần theo $q_i$, phá hòa theo $T,N,D,C$ tăng dần rồi thứ tự đầu vào. Khi $\mathcal{R}$ thay đổi, tính lại toàn bộ ma trận.
+
+Khi tắt lọc, giao diện ưu tiên đề xuất, các cực trị và chuỗi tuyến khác nhau trong tối đa sáu thẻ. Nút xem thêm giữ nguyên thứ hạng.

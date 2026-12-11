@@ -7,8 +7,6 @@ import re
 import sqlite3
 from urllib.parse import unquote
 
-CORE = frozenset('TUYEN_DUONG DIEM_DUNG HUONG_TUYEN DIEM_DUNG_THEO_HUONG LICH_HOAT_DONG THOI_GIAN_CHANG BANG_GIA_VE KET_NOI_DI_BO NGUON_DU_LIEU KHUNG_GIO LICH_DICH_VU NGOAI_LE_LICH CHUYEN_XE GIO_DUNG_CHUYEN'.split())
-
 
 def ident(name):
     return '"' + name.replace('"','""') + '"'
@@ -51,7 +49,7 @@ def checks(sql):
 def schema(path):
     with closing(connect(path)) as db:
         tables={}
-        for row in db.execute("SELECT name,sql FROM sqlite_master WHERE type='table' ORDER BY name"):
+        for row in db.execute("SELECT name,sql FROM sqlite_master WHERE type='table' AND name NOT GLOB 'sqlite_*' ORDER BY name"):
             name,sql=row
             q=ident(name)
             cols=select(db,'PRAGMA table_xinfo('+q+')')
@@ -72,7 +70,7 @@ def schema(path):
                 keys=[pk]+[x['columns'] for x in indexes if x['unique'] and not x['partial']]
                 rule['children_max']=1 if any(cols and set(cols)<=child for cols in keys) else 'n'
                 rule['parent_min']=1 if all(c['required'] for c in cols if c['name'] in child) else 0
-            tables[name]={'name':name,'core':name in CORE,'system':name.startswith('sqlite_'),
+            tables[name]={'name':name,
                           'columns':cols,'primary_key':pk,'indexes':indexes,'foreign_keys':list(fk.values()),
                           'checks':checks(sql),'sql':sql}
         for table in tables.values():
@@ -90,8 +88,7 @@ def overview(path):
         counts={name:db.execute('SELECT COUNT(*) FROM '+ident(name)).fetchone()[0] for name in tables}
         ride_edges=db.execute('SELECT SUM(SO_DIEM_DUNG-1) FROM HUONG_TUYEN').fetchone()[0]
         return {'engine':'SQLite '+sqlite3.sqlite_version,'bytes':path.stat().st_size,'counts':counts,'ride_edges':ride_edges,
-                'user_tables':sum(not t['system'] for t in tables.values()),'system_tables':sum(t['system'] for t in tables.values()),
-                'sources':select(db,'SELECT * FROM NGUON_DU_LIEU'),'metadata':select(db,'SELECT * FROM THONG_TIN_BO_DU_LIEU')}
+                'user_tables':len(tables),'relationships':sum(len(t['foreign_keys']) for t in tables.values())}
 
 
 def integer(q,k,default,lo,hi):
@@ -147,7 +144,7 @@ def details(db, kind, identifier):
         return {'stops':sequence,'schedules':get('SELECT * FROM LICH_HOAT_DONG WHERE MA_HUONG=? ORDER BY GIAY_BAT_DAU',h)}
     if kind=='routes':
         result['patterns']=[dict(h,**pattern(h['MA_HUONG'])) for h in get('SELECT * FROM HUONG_TUYEN WHERE MA_TUYEN=? ORDER BY MA_HUONG',identifier)]
-        result['fares']=get('SELECT f.*,c.TRANG_THAI,c.DON_VI_TIEN FROM BANG_GIA_VE f LEFT JOIN GIA_VE_CHI_TIET c USING(MA_GIA_VE) WHERE MA_TUYEN=? ORDER BY MA_GIA_VE',identifier)
+        result['fares']=get('SELECT * FROM BANG_GIA_VE WHERE MA_TUYEN=? ORDER BY MA_GIA_VE',identifier)
     elif kind=='patterns':
         result.update(pattern(identifier))
         result['segments']=get('SELECT * FROM THOI_GIAN_CHANG WHERE MA_HUONG=? ORDER BY THU_TU_DAU,KHUNG_GIO',identifier)

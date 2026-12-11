@@ -21,7 +21,7 @@ def test_erd_columns_and_foreign_keys(db):
     erd=(ROOT/'database/so_do_ERD.mmd').read_text()
     actual={}
     fk=set()
-    for name, in db.execute("select name from sqlite_master where type='table'"):
+    for name, in db.execute("select name from sqlite_master where type='table' and name not glob 'sqlite_*'"):
         actual[name]={r[1] for r in db.execute(f'pragma table_info("{name}")')}
         groups=collections.defaultdict(list)
         for n,i,parent,src,dst,*_ in db.execute(f'pragma foreign_key_list("{name}")'):

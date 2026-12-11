@@ -1,0 +1,11 @@
+{
+  "CHE_DO_DU_LIEU": "THUC_LAI_LICH_SU",
+  "MO_TA_CHE_DO": "Lai (hybrid): cấu trúc tuyến/điểm dừng/lịch từ GTFS World Bank 2018 (lịch sử) + ước lượng có ghi nhãn",
+  "NIEN_DAI_DU_LIEU": "2018 (lịch GTFS FULLW 2018-01-01→2018-12-31; tài nguyên công bố 2020-06-12)",
+  "LA_CSDL_DEMO_MAC_DINH": "1",
+  "KHONG_GIAN_MA": "WB2018",
+  "GIAY_PHEP": "GTFS: CC BY 4.0 (World Bank). Dữ liệu dẫn xuất OSM: ODbL 1.0 © OpenStreetMap contributors.",
+  "CANH_BAO": "KHÔNG phải dữ liệu xe buýt chính thức hiện hành của Hà Nội.",
+  "DA_GIAC_PHAM_VI": "data/geojson/ranh_gioi_vanh_dai_3.geojson (xấp xỉ)",
+  "SCHEMA_VERSION": "3"
+}

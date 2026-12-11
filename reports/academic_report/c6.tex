@@ -1,61 +1,14 @@
-\chapter{Công thức tính các biến môi trường}
-\section{Khoảng cách và thời gian đi bộ}
-Từ vĩ độ $\varphi$ và kinh độ $\lambda$ trong \texttt{DIEM\_DUNG}, đổi sang radian. Với hai điểm $a,b$, đặt $\Delta\varphi=\varphi_b-\varphi_a$ và $\Delta\lambda=\lambda_b-\lambda_a$. Khi tìm trạm gần, chương trình dùng công thức Haversine với $R_{\mathrm{TraiDat}}=6\,371\,000$ m:
-\[
- z=\sin^2\frac{\Delta\varphi}{2}+\cos\varphi_a\cos\varphi_b\sin^2\frac{\Delta\lambda}{2},
- \qquad d=2R_{\mathrm{TraiDat}}\arcsin\sqrt{\min(1,z)} .
-\]
-Bán kính tìm kiếm được so với $d$. Để ước lượng đoạn tiếp cận hoặc rời trạm, hệ thống lấy $\mathrm{KhoangCachDiBo}=1{,}3d$ nhằm tính đến đường vòng. Với $\mathrm{VanTocDiBo}=1{,}33$ m/s, thời lượng tính bằng phút là
-\[
-\mathrm{ThoiGianDiBo}=\frac{\mathrm{KhoangCachDiBo}}{60\,\mathrm{VanTocDiBo}} .
-\]
+\chapter{Kết luận}
+Hệ thống hỗ trợ hành khách chọn giữa các hành trình trực tiếp và chuyển tuyến trong mạng xe buýt Hà Nội. Người dùng có thể xem rõ tác động của từng mức ưu tiên lên thứ hạng và đối chiếu điểm số với các chặng cụ thể.
 
-Khi đổi trạm, bộ định tuyến đọc trực tiếp \texttt{KHOANG\_CACH\_MET} và \texttt{THOI\_GIAN\_GIAY} trong \texttt{KET\_NOI\_DI\_BO}. Các giá trị được làm tròn riêng đến một chữ số thập phân khi dựng CSDL. Mỗi liên kết dài tối đa 500 m. Giới hạn này khác với tổng quãng đi bộ hành khách chấp nhận cho cả hành trình.
+Phương pháp tìm đường theo vòng xác định các hành trình nối chuyến được theo lịch. Pareto giúp thu hẹp danh sách khi hành khách muốn loại các phương án bị trội. TOPSIS thể hiện sự đánh đổi giữa bốn tiêu chí. Trên hành trình từ Bách khoa tới Đại học Công nghệ, cấu hình cân bằng ưu tiên tuyến 26. Nếu chỉ xét thời gian, phương án đổi từ tuyến 25 sang tuyến 32 đứng đầu, tiết kiệm khoảng 104 giây với chi phí tăng 9.000 đồng.
 
-Trong 114.854 liên kết, 80.772 liên kết sử dụng đường ngắn nhất trên mạng đường OSM cho phép đi bộ cộng hai đoạn nối tới nút đường \cite{osm}. Có 34.066 liên kết giữa các điểm cách nhau dưới 30 m và 16 liên kết dự phòng không gắn đủ hai đầu vào mạng. Hai nhóm sau dùng khoảng cách thẳng nhân $1{,}3$. Trường hợp dự phòng chỉ xét cặp cách nhau tối đa 150 m khi có mạng đường. Mọi liên kết đều là ước lượng. Vị trí lối sang đường, cầu vượt và vật cản thực tế có thể làm thay đổi quãng đi bộ.
-
-\clearpage
-\section{Giãn cách và thời gian trên xe}
-Với cùng hướng và khung giờ, sắp các giá trị \texttt{GIAY\_KHOI\_HANH} của \texttt{CHUYEN\_XE} thành $t_1,\ldots,t_n$. Khi $n\geq2$, trường \texttt{GIAN\_CACH\_PHUT} trong \texttt{LICH\_HOAT\_DONG} được xác định theo
-\[
-\mathrm{GianCach}=\frac{\operatorname{TrungVi}_{1\le k<n}(t_{k+1}-t_k)}{60}.
-\]
-Nếu thiếu quan sát, dùng khung tham chiếu, sau đó xét trung vị các khung có dữ liệu, cuối cùng dùng mức nền 30 phút. Giãn cách ước lượng được nhân hệ số theo khung và chặn trong $[3,60]$ phút. Khung sớm và tối dùng hệ số $1{,}5$ so với buổi sáng và chiều tương ứng. Phần trống cuối khung có thể được kéo dài theo giãn cách quan sát nếu sau mốc bổ sung đầu tiên còn ít nhất 30 phút.
-
-\begin{table}[H]\centering
-\caption{Tham số ước lượng chặng theo giờ dịch vụ}
-\begin{tabular}{@{}lccc@{}}\toprule
-Khung & Khoảng giờ & Vận tốc (km/h) & Hệ số thời gian\\\midrule
-Sớm & 05:00--06:30 & 22 & 0,9\\
-Sáng & 06:30--09:30 & 15 & 1,0\\
-Trưa & 09:30--16:00 & 18 & 1,0\\
-Chiều & 16:00--19:00 & 14 & 1,0\\
-Tối & 19:00--21:00 & 20 & 0,9\\\bottomrule
-\end{tabular}
-\end{table}
-Trên mỗi hướng, hai thứ tự liên tiếp $k,k+1$ xác định một chặng. Từ \texttt{GIO\_DUNG\_CHUYEN}, lấy trung vị của $(\mathrm{GiayDen}_{k+1}-\mathrm{GiayDi}_k)/60$ theo khung khởi hành đầu tuyến. Khi thiếu, ưu tiên trung vị dương của khung tham chiếu nhân hệ số thời gian. Nếu không có tham chiếu phù hợp hoặc trung vị quan sát không dương, dùng chiều dài ước lượng $1{,}3d/1000$ km:
-\[
-\mathrm{ThoiGianChang}=\max\left(0{,}25,\frac{60\,\mathrm{ChieuDaiChang}}{\mathrm{VanTocTrungBinh}}\right)\ \text{phút}.
-\]
-Trong 33.300 dòng \texttt{THOI\_GIAN\_CHANG}, 18.952 dòng dựa trên lịch nguồn và 14.348 dòng là ước lượng. Thời gian chặng này được dùng khi sinh chuyến bổ sung. Với chuyến có lịch chi tiết, lấy giờ đến tại điểm xuống trừ giờ rời điểm lên, kể cả thời gian dừng dọc đường.
-
-\clearpage
-\section{Lịch phục vụ và nối chuyến}
-Ngoại lệ trong \texttt{NGOAI\_LE\_LICH} được xét trước khoảng ngày và thứ trong \texttt{LICH\_DICH\_VU}. Ngày 12/06/2018 có 8.619 chuyến nguồn trên 204 hướng. Lịch lai đạt 12.771 chuyến sau khi thêm các lượt theo giãn cách, bỏ giờ đầu tuyến trùng trên cùng hướng. Mỗi chặng bổ sung tra \texttt{THOI\_GIAN\_PHUT} theo thời điểm rời trạm, đổi sang giây và làm tròn, tối thiểu một giây.
-
-Gọi $a$ là giờ tới trạm sau đi bộ, $\delta$ bằng 0 khi lên lần đầu và 60 giây khi đổi xe. Chỉ xét chuyến có giờ rời $p\geq a+\delta$ tại chính trạm lên. Nếu thứ tự đến không đổi, lấy chuyến đầu tiên còn kịp. Nếu có vượt chuyến, tìm giờ đến sớm nhất cho từng điểm xuống trong các chuyến còn kịp. Với giờ đến $b$, tính theo giây:
-\[
-\mathrm{ThoiGianChoXe}=p-a-\delta,\quad
-\mathrm{ThoiGianDiXe}=b-p,\quad
-\mathrm{ThoiGianChuyenTuyen}=\delta.
-\]
-Nửa giãn cách chỉ là kỳ vọng khi khách đến ngẫu nhiên và xe chạy đều. Nếu lỡ chuyến cuối, nhánh đó dừng. Giờ yêu cầu phải thuộc ngày dịch vụ, các mốc lịch từ 24 giờ trở đi vẫn tính tiếp trên cùng trục giây.
-
-\section{Vé lượt và kiểm tra UC-03}
-Với $\mathrm{LoaiVe}=\texttt{VE\_LUOT}$, $\mathrm{GiaVe}$ là \texttt{SO\_TIEN} trong \texttt{BANG\_GIA\_VE} theo mã tuyến. Biểu lịch sử \cite{fare} được áp dụng theo chiều dài ước lượng của hướng dài nhất. Dưới 25 km, từ 25 đến dưới 30 km và từ 30 km trở lên lần lượt tính 7.000, 8.000 và 9.000 đồng. Chương trình dùng loại vé cố định cho năm 2018, không tự chọn biểu theo ngày hay tính vé tháng.
-
-Ở UC-03, tuyến $25\to32$ cần đi bộ $298{,}753+0+246{,}337=545{,}090$ m. Hai mã trạm chuyển cùng tọa độ vẫn cần một phút đệm. Cộng các thành phần theo phút, chỉ làm tròn khi trình bày:
-\[
-T_i\simeq6{,}8307+5{,}3729+28{,}8667+1=42{,}0703.
-\]
-Hai lượt lên cho $N_i=1$ và $C_i=9.000+7.000=16.000$ đồng. Chỉ khi mọi đoạn nối, giờ xe, hướng và ngày phục vụ đều hợp lệ thì $\mathrm{KhaThi}_i(t_0)=1$. Đây là tính khả thi theo lịch mô hình, chưa bảo đảm nối chuyến ngoài thực địa.
+Giới hạn nhãn có thể làm mất phương án tại trạm trung gian. Hệ thống không xét ngoại lệ ngày lễ. Lịch năm 2018, giá vé ước lượng và đường đi bộ tái tạo chỉ phù hợp để nghiên cứu. Để chỉ dẫn thực tế cần cập nhật dữ liệu và kiểm chứng thời gian nối chuyến tại trạm.
+\begin{thebibliography}{9}
+\bibitem{tdk12} Trần Đình Khang, \textit{Hệ trợ giúp quyết định}, học liệu Chương 1--2: Nhập môn; Ra quyết định và môi trường ra quyết định.
+\bibitem{tdk3} Trần Đình Khang, \textit{Hệ trợ giúp quyết định}, học liệu Chương 3: Mô hình hóa và các phương pháp quyết định đa thuộc tính.
+\bibitem{topsis-course} Tài liệu học phần \textit{Ví dụ phương pháp TOPSIS}, bảng tính chuẩn hóa, trọng số, nghiệm lý tưởng và xếp hạng.
+\bibitem{gtfs} World Bank Group. \textit{Hanoi, Vietnam -- General Transit Feed Specification (GTFS)}, bộ 0038236. Lịch năm 2018, công bố 12/06/2020, CC BY 4.0. Bản sáng và giữa ngày được thu thập qua bản sao ngày 08/12/2026 theo hồ sơ nguồn. \url{https://datacatalog.worldbank.org/search/dataset/0038236/hanoi-vietnam-general-transit-feed-specification-gtfs}.
+\bibitem{osm} \copyright\ OpenStreetMap contributors. Mạng đường Hà Nội, bản lưu ngày 18/05/2026, ODbL 1.0. Nền bản đồ minh họa truy cập ngày 11/12/2026. \url{https://www.openstreetmap.org/copyright}.
+\bibitem{fare} UBND thành phố Hà Nội. Biểu giá vé năm 2014 theo Quyết định 18/2014/QĐ-UBND, dẫn lại qua nguồn tổng hợp trong hồ sơ dữ liệu. \url{https://hoatieu.vn/phap-luat/gia-ve-xe-bus-ha-noi-210942}. Hồ sơ không ghi ngày truy cập nguồn này.
+\end{thebibliography}
