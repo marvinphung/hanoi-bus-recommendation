@@ -1,0 +1,271 @@
+MA_GIA_VE,DON_VI_TIEN,PHAM_VI_TINH,HIEU_LUC_TU,HIEU_LUC_DEN,DIEU_KIEN,CAN_CU,CU_LY_TUYEN_KM,TRANG_THAI,DO_TIN_CAY,MA_NGUON
+1,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 28.2 km ∈ [25, 30) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,28.23,MO_PHONG,THAP,3
+2,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,28.23,MO_PHONG,TRUNG_BINH,3
+3,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,28.23,MO_PHONG,TRUNG_BINH,3
+4,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,28.23,MO_PHONG,TRUNG_BINH,3
+5,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 28.2 km ∈ [25, 30) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,28.23,MO_PHONG,THAP,3
+6,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,28.23,MO_PHONG,TRUNG_BINH,3
+7,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 12.3 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,12.3,MO_PHONG,TRUNG_BINH,3
+8,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,12.3,MO_PHONG,TRUNG_BINH,3
+9,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,12.3,MO_PHONG,TRUNG_BINH,3
+10,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,12.3,MO_PHONG,TRUNG_BINH,3
+11,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 12.3 km ∈ [0, 15) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,12.3,MO_PHONG,TRUNG_BINH,3
+12,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,12.3,MO_PHONG,TRUNG_BINH,3
+13,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 15.1 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.12,MO_PHONG,TRUNG_BINH,3
+14,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.12,MO_PHONG,TRUNG_BINH,3
+15,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.12,MO_PHONG,TRUNG_BINH,3
+16,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.12,MO_PHONG,TRUNG_BINH,3
+17,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 15.1 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,15.12,MO_PHONG,THAP,3
+18,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.12,MO_PHONG,TRUNG_BINH,3
+19,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 11.6 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,11.56,MO_PHONG,TRUNG_BINH,3
+20,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,11.56,MO_PHONG,TRUNG_BINH,3
+21,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,11.56,MO_PHONG,TRUNG_BINH,3
+22,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,11.56,MO_PHONG,TRUNG_BINH,3
+23,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 11.6 km ∈ [0, 15) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,11.56,MO_PHONG,TRUNG_BINH,3
+24,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,11.56,MO_PHONG,TRUNG_BINH,3
+25,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 18.6 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.62,MO_PHONG,TRUNG_BINH,3
+26,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.62,MO_PHONG,TRUNG_BINH,3
+27,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.62,MO_PHONG,TRUNG_BINH,3
+28,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.62,MO_PHONG,TRUNG_BINH,3
+29,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 18.6 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,18.62,MO_PHONG,TRUNG_BINH,3
+30,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.62,MO_PHONG,TRUNG_BINH,3
+31,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 20.2 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.17,MO_PHONG,TRUNG_BINH,3
+32,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.17,MO_PHONG,TRUNG_BINH,3
+33,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.17,MO_PHONG,TRUNG_BINH,3
+34,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.17,MO_PHONG,TRUNG_BINH,3
+35,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 20.2 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,20.17,MO_PHONG,TRUNG_BINH,3
+36,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.17,MO_PHONG,TRUNG_BINH,3
+37,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 21.4 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.4,MO_PHONG,TRUNG_BINH,3
+38,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.4,MO_PHONG,TRUNG_BINH,3
+39,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.4,MO_PHONG,TRUNG_BINH,3
+40,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.4,MO_PHONG,TRUNG_BINH,3
+41,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 21.4 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,21.4,MO_PHONG,TRUNG_BINH,3
+42,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.4,MO_PHONG,TRUNG_BINH,3
+43,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 14.9 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.87,MO_PHONG,TRUNG_BINH,3
+44,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.87,MO_PHONG,TRUNG_BINH,3
+45,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.87,MO_PHONG,TRUNG_BINH,3
+46,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.87,MO_PHONG,TRUNG_BINH,3
+47,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 14.9 km ∈ [0, 15) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,14.87,MO_PHONG,THAP,3
+48,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.87,MO_PHONG,TRUNG_BINH,3
+49,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 20.9 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.86,MO_PHONG,TRUNG_BINH,3
+50,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.86,MO_PHONG,TRUNG_BINH,3
+51,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.86,MO_PHONG,TRUNG_BINH,3
+52,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.86,MO_PHONG,TRUNG_BINH,3
+53,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 20.9 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,20.86,MO_PHONG,TRUNG_BINH,3
+54,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.86,MO_PHONG,TRUNG_BINH,3
+55,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 10.3 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,10.3,MO_PHONG,TRUNG_BINH,3
+56,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,10.3,MO_PHONG,TRUNG_BINH,3
+57,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,10.3,MO_PHONG,TRUNG_BINH,3
+58,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,10.3,MO_PHONG,TRUNG_BINH,3
+59,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 10.3 km ∈ [0, 15) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,10.3,MO_PHONG,TRUNG_BINH,3
+60,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,10.3,MO_PHONG,TRUNG_BINH,3
+61,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 33.5 km ∈ [30, ∞) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,33.47,MO_PHONG,TRUNG_BINH,3
+62,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,33.47,MO_PHONG,TRUNG_BINH,3
+63,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,33.47,MO_PHONG,TRUNG_BINH,3
+64,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,33.47,MO_PHONG,TRUNG_BINH,3
+65,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 33.5 km ∈ [30, 40) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,33.47,MO_PHONG,TRUNG_BINH,3
+66,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,33.47,MO_PHONG,TRUNG_BINH,3
+67,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 22.0 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.0,MO_PHONG,TRUNG_BINH,3
+68,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.0,MO_PHONG,TRUNG_BINH,3
+69,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.0,MO_PHONG,TRUNG_BINH,3
+70,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.0,MO_PHONG,TRUNG_BINH,3
+71,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 22.0 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,22.0,MO_PHONG,TRUNG_BINH,3
+72,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.0,MO_PHONG,TRUNG_BINH,3
+73,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 13.5 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,13.52,MO_PHONG,TRUNG_BINH,3
+74,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,13.52,MO_PHONG,TRUNG_BINH,3
+75,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,13.52,MO_PHONG,TRUNG_BINH,3
+76,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,13.52,MO_PHONG,TRUNG_BINH,3
+77,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 13.5 km ∈ [0, 15) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,13.52,MO_PHONG,THAP,3
+78,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,13.52,MO_PHONG,TRUNG_BINH,3
+79,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 18.2 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.17,MO_PHONG,TRUNG_BINH,3
+80,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.17,MO_PHONG,TRUNG_BINH,3
+81,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.17,MO_PHONG,TRUNG_BINH,3
+82,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.17,MO_PHONG,TRUNG_BINH,3
+83,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 18.2 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,18.17,MO_PHONG,TRUNG_BINH,3
+84,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.17,MO_PHONG,TRUNG_BINH,3
+85,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 20.4 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.4,MO_PHONG,TRUNG_BINH,3
+86,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.4,MO_PHONG,TRUNG_BINH,3
+87,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.4,MO_PHONG,TRUNG_BINH,3
+88,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.4,MO_PHONG,TRUNG_BINH,3
+89,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 20.4 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,20.4,MO_PHONG,TRUNG_BINH,3
+90,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.4,MO_PHONG,TRUNG_BINH,3
+91,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 15.3 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.34,MO_PHONG,TRUNG_BINH,3
+92,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.34,MO_PHONG,TRUNG_BINH,3
+93,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.34,MO_PHONG,TRUNG_BINH,3
+94,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.34,MO_PHONG,TRUNG_BINH,3
+95,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 15.3 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,15.34,MO_PHONG,THAP,3
+96,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.34,MO_PHONG,TRUNG_BINH,3
+97,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 15.3 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.32,MO_PHONG,TRUNG_BINH,3
+98,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.32,MO_PHONG,TRUNG_BINH,3
+99,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.32,MO_PHONG,TRUNG_BINH,3
+100,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.32,MO_PHONG,TRUNG_BINH,3
+101,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 15.3 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,15.32,MO_PHONG,THAP,3
+102,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.32,MO_PHONG,TRUNG_BINH,3
+103,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 23.4 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,23.39,MO_PHONG,THAP,3
+104,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,23.39,MO_PHONG,TRUNG_BINH,3
+105,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,23.39,MO_PHONG,TRUNG_BINH,3
+106,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,23.39,MO_PHONG,TRUNG_BINH,3
+107,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 23.4 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,23.39,MO_PHONG,THAP,3
+108,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,23.39,MO_PHONG,TRUNG_BINH,3
+109,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 21.9 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.9,MO_PHONG,TRUNG_BINH,3
+110,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.9,MO_PHONG,TRUNG_BINH,3
+111,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.9,MO_PHONG,TRUNG_BINH,3
+112,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.9,MO_PHONG,TRUNG_BINH,3
+113,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 21.9 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,21.9,MO_PHONG,TRUNG_BINH,3
+114,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.9,MO_PHONG,TRUNG_BINH,3
+115,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 14.2 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.16,MO_PHONG,TRUNG_BINH,3
+116,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.16,MO_PHONG,TRUNG_BINH,3
+117,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.16,MO_PHONG,TRUNG_BINH,3
+118,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.16,MO_PHONG,TRUNG_BINH,3
+119,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 14.2 km ∈ [0, 15) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,14.16,MO_PHONG,THAP,3
+120,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.16,MO_PHONG,TRUNG_BINH,3
+121,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 24.3 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.31,MO_PHONG,THAP,3
+122,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.31,MO_PHONG,TRUNG_BINH,3
+123,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.31,MO_PHONG,TRUNG_BINH,3
+124,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.31,MO_PHONG,TRUNG_BINH,3
+125,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 24.3 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,24.31,MO_PHONG,THAP,3
+126,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.31,MO_PHONG,TRUNG_BINH,3
+127,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 20.4 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.38,MO_PHONG,TRUNG_BINH,3
+128,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.38,MO_PHONG,TRUNG_BINH,3
+129,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.38,MO_PHONG,TRUNG_BINH,3
+130,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.38,MO_PHONG,TRUNG_BINH,3
+131,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 20.4 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,20.38,MO_PHONG,TRUNG_BINH,3
+132,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,20.38,MO_PHONG,TRUNG_BINH,3
+133,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 11.4 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,11.36,MO_PHONG,TRUNG_BINH,3
+134,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,11.36,MO_PHONG,TRUNG_BINH,3
+135,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,11.36,MO_PHONG,TRUNG_BINH,3
+136,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,11.36,MO_PHONG,TRUNG_BINH,3
+137,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 11.4 km ∈ [0, 15) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,11.36,MO_PHONG,TRUNG_BINH,3
+138,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,11.36,MO_PHONG,TRUNG_BINH,3
+139,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 17.4 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,17.43,MO_PHONG,TRUNG_BINH,3
+140,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,17.43,MO_PHONG,TRUNG_BINH,3
+141,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,17.43,MO_PHONG,TRUNG_BINH,3
+142,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,17.43,MO_PHONG,TRUNG_BINH,3
+143,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 17.4 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,17.43,MO_PHONG,TRUNG_BINH,3
+144,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,17.43,MO_PHONG,TRUNG_BINH,3
+145,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 24.7 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.74,MO_PHONG,THAP,3
+146,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.74,MO_PHONG,TRUNG_BINH,3
+147,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.74,MO_PHONG,TRUNG_BINH,3
+148,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.74,MO_PHONG,TRUNG_BINH,3
+149,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 24.7 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,24.74,MO_PHONG,THAP,3
+150,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.74,MO_PHONG,TRUNG_BINH,3
+151,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 15.7 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.71,MO_PHONG,TRUNG_BINH,3
+152,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.71,MO_PHONG,TRUNG_BINH,3
+153,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.71,MO_PHONG,TRUNG_BINH,3
+154,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.71,MO_PHONG,TRUNG_BINH,3
+155,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 15.7 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,15.71,MO_PHONG,THAP,3
+156,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.71,MO_PHONG,TRUNG_BINH,3
+157,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 15.7 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.75,MO_PHONG,TRUNG_BINH,3
+158,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.75,MO_PHONG,TRUNG_BINH,3
+159,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.75,MO_PHONG,TRUNG_BINH,3
+160,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.75,MO_PHONG,TRUNG_BINH,3
+161,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 15.7 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,15.75,MO_PHONG,THAP,3
+162,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,15.75,MO_PHONG,TRUNG_BINH,3
+163,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 16.9 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,16.88,MO_PHONG,TRUNG_BINH,3
+164,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,16.88,MO_PHONG,TRUNG_BINH,3
+165,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,16.88,MO_PHONG,TRUNG_BINH,3
+166,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,16.88,MO_PHONG,TRUNG_BINH,3
+167,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 16.9 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,16.88,MO_PHONG,THAP,3
+168,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,16.88,MO_PHONG,TRUNG_BINH,3
+169,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 26.0 km ∈ [25, 30) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,26.02,MO_PHONG,THAP,3
+170,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,26.02,MO_PHONG,TRUNG_BINH,3
+171,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,26.02,MO_PHONG,TRUNG_BINH,3
+172,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,26.02,MO_PHONG,TRUNG_BINH,3
+173,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 26.0 km ∈ [25, 30) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,26.02,MO_PHONG,THAP,3
+174,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,26.02,MO_PHONG,TRUNG_BINH,3
+175,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 36.2 km ∈ [30, ∞) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,36.25,MO_PHONG,TRUNG_BINH,3
+176,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,36.25,MO_PHONG,TRUNG_BINH,3
+177,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,36.25,MO_PHONG,TRUNG_BINH,3
+178,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,36.25,MO_PHONG,TRUNG_BINH,3
+179,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 36.2 km ∈ [30, 40) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,36.25,MO_PHONG,TRUNG_BINH,3
+180,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,36.25,MO_PHONG,TRUNG_BINH,3
+181,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 22.1 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.13,MO_PHONG,TRUNG_BINH,3
+182,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.13,MO_PHONG,TRUNG_BINH,3
+183,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.13,MO_PHONG,TRUNG_BINH,3
+184,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.13,MO_PHONG,TRUNG_BINH,3
+185,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 22.1 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,22.13,MO_PHONG,TRUNG_BINH,3
+186,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.13,MO_PHONG,TRUNG_BINH,3
+187,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 18.4 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.43,MO_PHONG,TRUNG_BINH,3
+188,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.43,MO_PHONG,TRUNG_BINH,3
+189,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.43,MO_PHONG,TRUNG_BINH,3
+190,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.43,MO_PHONG,TRUNG_BINH,3
+191,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 18.4 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,18.43,MO_PHONG,TRUNG_BINH,3
+192,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.43,MO_PHONG,TRUNG_BINH,3
+193,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 17.6 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,17.6,MO_PHONG,TRUNG_BINH,3
+194,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,17.6,MO_PHONG,TRUNG_BINH,3
+195,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,17.6,MO_PHONG,TRUNG_BINH,3
+196,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,17.6,MO_PHONG,TRUNG_BINH,3
+197,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 17.6 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,17.6,MO_PHONG,TRUNG_BINH,3
+198,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,17.6,MO_PHONG,TRUNG_BINH,3
+199,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 16.5 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,16.51,MO_PHONG,TRUNG_BINH,3
+200,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,16.51,MO_PHONG,TRUNG_BINH,3
+201,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,16.51,MO_PHONG,TRUNG_BINH,3
+202,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,16.51,MO_PHONG,TRUNG_BINH,3
+203,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 16.5 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,16.51,MO_PHONG,THAP,3
+204,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,16.51,MO_PHONG,TRUNG_BINH,3
+205,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 14.3 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.26,MO_PHONG,TRUNG_BINH,3
+206,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.26,MO_PHONG,TRUNG_BINH,3
+207,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.26,MO_PHONG,TRUNG_BINH,3
+208,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.26,MO_PHONG,TRUNG_BINH,3
+209,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 14.3 km ∈ [0, 15) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,14.26,MO_PHONG,THAP,3
+210,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,14.26,MO_PHONG,TRUNG_BINH,3
+211,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 28.5 km ∈ [25, 30) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,28.52,MO_PHONG,THAP,3
+212,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,28.52,MO_PHONG,TRUNG_BINH,3
+213,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,28.52,MO_PHONG,TRUNG_BINH,3
+214,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,28.52,MO_PHONG,TRUNG_BINH,3
+215,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 28.5 km ∈ [25, 30) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,28.52,MO_PHONG,THAP,3
+216,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,28.52,MO_PHONG,TRUNG_BINH,3
+217,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 32.9 km ∈ [30, ∞) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,32.95,MO_PHONG,TRUNG_BINH,3
+218,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,32.95,MO_PHONG,TRUNG_BINH,3
+219,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,32.95,MO_PHONG,TRUNG_BINH,3
+220,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,32.95,MO_PHONG,TRUNG_BINH,3
+221,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 32.9 km ∈ [30, 40) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,32.95,MO_PHONG,TRUNG_BINH,3
+222,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,32.95,MO_PHONG,TRUNG_BINH,3
+223,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 30.0 km ∈ [25, 30) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,29.97,MO_PHONG,THAP,3
+224,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,29.97,MO_PHONG,TRUNG_BINH,3
+225,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,29.97,MO_PHONG,TRUNG_BINH,3
+226,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,29.97,MO_PHONG,TRUNG_BINH,3
+227,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 30.0 km ∈ [25, 30) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,29.97,MO_PHONG,THAP,3
+228,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,29.97,MO_PHONG,TRUNG_BINH,3
+229,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 22.6 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.58,MO_PHONG,TRUNG_BINH,3
+230,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.58,MO_PHONG,TRUNG_BINH,3
+231,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.58,MO_PHONG,TRUNG_BINH,3
+232,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.58,MO_PHONG,TRUNG_BINH,3
+233,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 22.6 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,22.58,MO_PHONG,TRUNG_BINH,3
+234,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,22.58,MO_PHONG,TRUNG_BINH,3
+235,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 21.7 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.73,MO_PHONG,TRUNG_BINH,3
+236,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.73,MO_PHONG,TRUNG_BINH,3
+237,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.73,MO_PHONG,TRUNG_BINH,3
+238,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.73,MO_PHONG,TRUNG_BINH,3
+239,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 21.7 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,21.73,MO_PHONG,TRUNG_BINH,3
+240,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,21.73,MO_PHONG,TRUNG_BINH,3
+241,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 36.7 km ∈ [30, ∞) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,36.74,MO_PHONG,TRUNG_BINH,3
+242,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,36.74,MO_PHONG,TRUNG_BINH,3
+243,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,36.74,MO_PHONG,TRUNG_BINH,3
+244,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,36.74,MO_PHONG,TRUNG_BINH,3
+245,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 36.7 km ∈ [30, 40) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,36.74,MO_PHONG,TRUNG_BINH,3
+246,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,36.74,MO_PHONG,TRUNG_BINH,3
+247,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 18.1 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.07,MO_PHONG,TRUNG_BINH,3
+248,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.07,MO_PHONG,TRUNG_BINH,3
+249,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.07,MO_PHONG,TRUNG_BINH,3
+250,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.07,MO_PHONG,TRUNG_BINH,3
+251,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 18.1 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,18.07,MO_PHONG,TRUNG_BINH,3
+252,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,18.07,MO_PHONG,TRUNG_BINH,3
+253,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 26.5 km ∈ [25, 30) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,26.51,MO_PHONG,THAP,3
+254,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,26.51,MO_PHONG,TRUNG_BINH,3
+255,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,26.51,MO_PHONG,TRUNG_BINH,3
+256,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,26.51,MO_PHONG,TRUNG_BINH,3
+257,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 26.5 km ∈ [25, 30) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,26.51,MO_PHONG,THAP,3
+258,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,26.51,MO_PHONG,TRUNG_BINH,3
+259,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 6.7 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,6.7,MO_PHONG,TRUNG_BINH,3
+260,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,6.7,MO_PHONG,TRUNG_BINH,3
+261,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,6.7,MO_PHONG,TRUNG_BINH,3
+262,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,6.7,MO_PHONG,TRUNG_BINH,3
+263,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 6.7 km ∈ [0, 15) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,6.7,MO_PHONG,TRUNG_BINH,3
+264,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,6.7,MO_PHONG,TRUNG_BINH,3
+265,VND,MOI_LUOT_LEN_XE,2014-01-01,2024-10-31,"Cự ly tuyến ước lượng 24.7 km ∈ [0, 25) km",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.7,MO_PHONG,THAP,3
+266,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.7,MO_PHONG,TRUNG_BINH,3
+267,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.7,MO_PHONG,TRUNG_BINH,3
+268,VND,MOI_THANG,2014-01-01,2024-10-31,Vé tháng đi 1 tuyến; KHÔNG tính theo lượt lên xe,Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.7,MO_PHONG,TRUNG_BINH,3
+269,VND,MOI_LUOT_LEN_XE,2024-11-01,,"Cự ly tuyến ước lượng 24.7 km ∈ [15, 25) km",Quyết định 5290/QĐ-UBND ngày 09/10/2024; áp dụng từ 01/11/2024,24.7,MO_PHONG,THAP,3
+270,VND,MIEN_PHI_THEO_DOI_TUONG,2014-01-01,,"Người có công, người cao tuổi, người khuyết tật, trẻ em dưới 6 tuổi, thành viên hộ nghèo (theo QĐ 18/2014, có điều kiện thẻ)",Quyết định 18/2014/QĐ-UBND (theo hoatieu.vn); áp dụng tới 31/10/2024,24.7,MO_PHONG,TRUNG_BINH,3

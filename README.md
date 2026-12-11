@@ -1,1 +1,64 @@
-# hanoi-bus-recommendation
+# Hệ trợ giúp lựa chọn lộ trình xe buýt tại Hà Nội
+
+**Hệ trợ giúp quyết định – IT4341 · Nhóm 4**  
+Trường Công nghệ Thông tin và Truyền thông, Đại học Bách khoa Hà Nội  
+Giảng viên hướng dẫn Trần Đình Khang
+
+| Họ và tên | MSSV |
+|---|---|
+| Nguyễn Quang Dũng | 20230020 |
+| Trương Nguyên Minh | 20230052 |
+| Trần Sỹ Nguyên | 20235181 |
+| Phùng Minh Vũ | 20235252 |
+
+Ứng dụng giúp hành khách so sánh thời gian, số lần đổi xe, quãng đi bộ và tiền vé. Mạng xe buýt và lịch phục vụ dựa trên **dữ liệu lịch sử năm 2018**. Kết quả chỉ phục vụ học tập và thực nghiệm.
+
+## Chạy bằng Docker Compose
+
+Cài Docker có Compose, mở terminal và chạy
+
+```bash
+git clone https://github.com/marvinphung/hanoi-bus-recommendation.git
+cd hanoi-bus-recommendation
+docker compose up -d --build
+docker compose ps
+```
+
+Khi dịch vụ báo healthy, mở [trang chủ](http://localhost:8000). Hai tệp SQLite đã có sẵn. Lần dựng đầu cần mạng để tải ảnh Python. Nếu cổng 8000 đang bận, đặt HANOIBUS_PORT trong tệp .env theo .env.example. Dừng bằng `docker compose down`.
+
+## Ba ca sử dụng
+
+1. **UC-01 · Tìm và đề xuất hành trình.** Mở [Bách khoa → Đại học Công nghệ](http://localhost:8000/?kich_ban=HUST_UET) lúc 07:30 ngày 12/06/2018. Chọn lịch lai, ưu tiên cân bằng và tắt Pareto.
+2. **UC-02 · Điều chỉnh mức độ ưu tiên.** Thử bật lọc Pareto, sau đó tắt và đặt trọng số thời gian 100%, ba trọng số còn lại 0%. Quan sát thay đổi thứ hạng.
+3. **UC-03 · Xem chi tiết và so sánh.** Chọn lại cấu hình cân bằng, bật Pareto và so sánh tuyến 26 với hành trình 25 → 32 qua Kim Mã.
+
+![Bản đồ và các phương án](reports/academic_report/figures/demo/uc01_tim_lo_trinh.png)
+
+## Ba giao diện và phương pháp
+
+- [Tìm lộ trình](http://localhost:8000/) hiển thị các chặng và thẻ gợi ý trên bản đồ. Vị trí thẻ có thể khác hạng toàn tập để ưu tiên các chuỗi tuyến khác nhau.
+- [Quy trình xử lý](http://localhost:8000/workflow) cho xem từng bước tìm đường, lọc và xếp hạng. Mỗi vòng mở rộng thêm một lượt lên xe. Tại mỗi trạm, thuật toán giữ nhiều nhãn theo giờ đến, đi bộ và chi phí. Giới hạn 10 nhãn mỗi pha và vòng có thể làm mất một số hành trình.
+- [Cơ sở dữ liệu](http://localhost:8000/database) hỗ trợ tra cứu chỉ đọc, xem khóa và sơ đồ của 14 bảng nghiệp vụ hoặc toàn bộ 21 bảng.
+
+Pareto loại phương án bị phương án khác vượt trội khi bật lọc. TOPSIS chuẩn hóa lại bốn tiêu chí cần giảm trên tập còn lại và xếp theo độ gần nghiệm lý tưởng. Điểm giữa hai tập khác nhau không cùng hệ quy chiếu.
+
+![Các bước tính](reports/academic_report/figures/demo/workflow_tong_the.png)
+![Ma trận TOPSIS](reports/academic_report/figures/demo/workflow_topsis.png)
+
+## Kiểm thử và cấu trúc
+
+```bash
+docker compose --profile test run --build --rm tests
+```
+
+- `demo/` chứa máy chủ, định tuyến, Pareto, TOPSIS và tài nguyên web trong `static/`.
+- `database/` chứa SQLite và lược đồ. `data/` chứa dữ liệu nguồn, dữ liệu xử lý, dữ liệu mô phỏng riêng và kịch bản.
+- `scripts/` và `config/` chứa quy trình dựng dữ liệu, cấu hình và giả thiết. Chỉ khi cần tạo lại dữ liệu, cài requirements.txt rồi chạy `python scripts/build_all.py --offline` trong bản sao riêng.
+- `tests/` và `qa/` chứa kiểm thử. `reports/academic_report/` chứa mã LaTeX, sơ đồ, ảnh chụp và mã sinh hình. `reports/final_revision/` lưu kết quả kiểm chứng.
+
+## Nguồn và giới hạn
+
+- © World Bank Group, [Hanoi GTFS 0038236](https://datacatalog.worldbank.org/search/dataset/0038236/hanoi-vietnam-general-transit-feed-specification-gtfs), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Nhóm kết hợp lịch sáng và giữa ngày, chọn các tuyến liên quan Vành đai 3 và giữ toàn bộ hành trình của tuyến được chọn.
+- © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Dữ liệu đường và cơ sở dữ liệu dẫn xuất được phân phối theo [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Bản đồ trực tuyến và tra cứu Photon phụ thuộc mạng. Có nền đường và tìm kiếm địa điểm cục bộ.
+- Lịch bổ sung, tiền vé theo cự ly, khoảng cách đi bộ và hình học bám đường có phần ước lượng. Xem [nguồn dữ liệu](reports/DATA_SOURCES.md) và [giả thiết](config/estimation.yaml). Bản đồ có thể mới hơn lịch xe.
+- Giấy phép thư viện kèm theo [Leaflet](demo/static/vendor/leaflet/LICENSE) và [Cytoscape.js](demo/static/vendor/cytoscape/LICENSE).

@@ -1,0 +1,90 @@
+# Danh mục nguồn dữ liệu được thử theo thứ tự ưu tiên.
+# Mỗi nguồn có các URL thay thế (mirror). Bản sao GitHub được ghim theo commit
+# để việc tải lại cho kết quả byte-giống-nhau (kiểm tra bằng sha256).
+http:
+  timeout_seconds: 60
+  max_retries: 2
+  backoff_seconds: 3
+  user_agent: "HUST-IT4341-Group4-data-pipeline/1.0 (academic, non-commercial)"
+
+gtfs_feeds:
+  - key: wb_hanoi_gtfs_md
+    name: "World Bank – Hanoi GTFS, midday (MD)"
+    provider: "World Bank Group (Development Data Hub), dataset 0038236"
+    page_url: "https://datacatalog.worldbank.org/search/dataset/0038236/hanoi-vietnam-general-transit-feed-specification-gtfs"
+    license: "CC BY 4.0"
+    published: "2020-06-12"            # 'Last Updated' của tài nguyên trên trang World Bank
+    role: baseline
+    namespace: WB2018
+    local_dir: data/raw/gtfs/hanoi_gtfs_md
+    files: [calendar.txt, routes.txt, stops.txt, trips.txt, stop_times.txt]
+    candidates:
+      - kind: zip
+        url: "https://datacatalogfiles.worldbank.org/ddh-published/0038236/1/DR0046583/hanoi_gtfs_md.zip"
+        note: "URL gốc của World Bank"
+      - kind: zip
+        url: "https://hub.tumidata.org/dataset/be4bd93d-df74-4836-ad4b-2d9d1504fa70/resource/4b9a9939-ff2a-4fe9-985f-63b927b39655/download/hanoi_gtfs_md.zip"
+        note: "Bản sao của TUMI Datahub"
+      - kind: files
+        base_url: "https://raw.githubusercontent.com/Promagicshow95/plugin_MIDOC/081a64f13b1806e2d8bce6d878f2ad3c32cf9e4a/gama.extension.GTFS/models/GTFS/includes/hanoi_gtfs_pm/"
+        note: "Bản sao bên thứ ba trên GitHub (thư mục tên 'hanoi_gtfs_pm' nhưng nội dung là feed MD: trip_id *_MD_*, giờ 09:30–18:58)"
+  - key: wb_hanoi_gtfs_am
+    name: "World Bank – Hanoi GTFS, morning (AM)"
+    provider: "World Bank Group (Development Data Hub), dataset 0038236"
+    page_url: "https://datacatalog.worldbank.org/search/dataset/0038236/hanoi-vietnam-general-transit-feed-specification-gtfs"
+    license: "CC BY 4.0"
+    published: "2020-06-12"
+    role: supplementary_schedule
+    namespace: WB2018
+    local_dir: data/raw/gtfs/hanoi_gtfs_am
+    files: [calendar.txt, routes.txt, stops.txt, trips.txt, stop_times.txt]
+    candidates:
+      - kind: zip
+        url: "https://datacatalogfiles.worldbank.org/ddh-published/0038236/1/DR0046582/hanoi_gtfs_am.zip"
+        note: "URL gốc của World Bank"
+      - kind: zip
+        url: "https://hub.tumidata.org/dataset/gtfs-hanoi-morning"
+        note: "Trang TUMI Datahub (AM)"
+      - kind: zip
+        url: "https://raw.githubusercontent.com/LongAloso/hanoi-busmap-web/d8706cfcad78dc4d4a88697f1b05e9f4e5d728f6/data/gtfs/hanoi_gtfs_am.zip"
+        note: "Bản sao bên thứ ba trên GitHub; tệp zip có dấu thời gian nội bộ 2024-01-22 (trùng ngày TUMI tạo tài nguyên)"
+  - key: wb_hanoi_gtfs_pm
+    name: "World Bank – Hanoi GTFS, afternoon (PM)"
+    provider: "World Bank Group (Development Data Hub), dataset 0038236"
+    page_url: "https://datacatalog.worldbank.org/search/dataset/0038236/hanoi-vietnam-general-transit-feed-specification-gtfs"
+    license: "CC BY 4.0"
+    published: "2020-06-12"
+    role: optional
+    namespace: WB2018
+    local_dir: data/raw/gtfs/hanoi_gtfs_pm
+    files: [calendar.txt, routes.txt, stops.txt, trips.txt, stop_times.txt]
+    candidates:
+      - kind: zip
+        url: "https://datacatalogfiles.worldbank.org/ddh-published/0038236/1/DR0046584/hanoi_gtfs_pm.zip"
+        note: "URL gốc của World Bank"
+
+osm:
+  key: osm_overpass_roads_2026_05_18
+  name: "OpenStreetMap – mạng đường Hà Nội (bản cache Overpass/OSMnx, network_type=drive)"
+  provider: "OpenStreetMap contributors (qua Overpass API); bản cache được công bố trong repo GitHub dung06coder/hanoi-bus-routing"
+  license: "ODbL 1.0 – © OpenStreetMap contributors"
+  osm_base_timestamp: "2026-05-18T14:45:00Z"
+  local_dir: data/raw/osm
+  base_url: "https://raw.githubusercontent.com/dung06coder/hanoi-bus-routing/181f552f23b8352c270668f583b52a2e849a99c4/backend/cache/"
+  files:
+    - 4c0dd5184ed8691d11718ceba8791a3be0fee7bb.json
+    - 5fe19e3fb682d4eefd003690cd9ed6f8bbc5bd3a.json
+    - 995842ee6966995487c2004fe1b9853e529b80a3.json
+    - d64df5405656003d246ebacc3ac5e4138989b41b.json
+  overpass_live_endpoint: "https://overpass-api.de/api/interpreter"
+
+# Nguồn đã khảo sát nhưng không dùng được trong phiên này (ghi lại để minh bạch).
+other_sources_checked:
+  - name: "BusMaps Hanoi GTFS"
+    url: "https://busmaps.com/en/vietnam/Transport-Hanoi/hanoi-gtfs"
+  - name: "timbus.vn"
+    url: "https://timbus.vn/"
+  - name: "Transerco"
+    url: "https://transerco.com.vn/"
+  - name: "Geofabrik Vietnam extract"
+    url: "https://download.geofabrik.de/asia/vietnam.html"

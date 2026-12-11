@@ -1,0 +1,10 @@
+KHOA,GIA_TRI
+CANH_BAO,DỮ LIỆU MÔ PHỎNG – KHÔNG phải tuyến xe buýt thật.
+CHE_DO_DU_LIEU,MO_PHONG
+DA_GIAC_PHAM_VI,data/geojson/ranh_gioi_vanh_dai_3.geojson
+GIAY_PHEP,Mã nguồn của nhóm; hành lang dẫn xuất OSM (ODbL 1.0)
+KHONG_GIAN_MA,MO_PHONG
+LA_CSDL_DEMO_MAC_DINH,0
+MO_TA_CHE_DO,Mạng mô phỏng tất định (seed 20241); hành lang MANG_DUONG_OSM
+NIEN_DAI_DU_LIEU,Không áp dụng (mô phỏng)
+SCHEMA_VERSION,2

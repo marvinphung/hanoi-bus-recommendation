@@ -1,0 +1,21 @@
+\chapter{Phân tích ca sử dụng}
+\section{Tác nhân và phạm vi}
+Hành khách tìm đường rồi điều chỉnh ưu tiên hoặc so sánh các chặng của từng phương án như Hình~\ref{uc}.
+\begin{figure}[H]\centering
+\begin{tikzpicture}[font=\small]
+\draw[rounded corners] (-4.9,1) rectangle (5,-4.15);
+\node at (0,.55){\textbf{Hệ trợ giúp lựa chọn lộ trình}};
+\draw (-6.8,-.95) circle (.24) (-6.8,-1.19)--(-6.8,-2) (-7.25,-1.5)--(-6.35,-1.5) (-7.2,-2.5)--(-6.8,-2)--(-6.4,-2.5);
+\node at (-6.8,-3){Hành khách};
+\foreach \i/\t in {1/UC-01. Tìm và đề xuất hành trình,2/UC-02. Điều chỉnh mức độ ưu tiên,3/UC-03. Xem chi tiết và so sánh hành trình}{
+\node[ellipse,draw,fill=SoftBlue,minimum width=9cm,minimum height=1cm,inner sep=1pt] (u\i) at (0,{1.04-1.46*\i}) {\t};
+\draw (-6.35,-1.5)--(u\i.west);}
+\end{tikzpicture}
+\caption{Ba ca sử dụng của hành khách}\label{uc}
+\end{figure}
+\section{Đặc tả ca sử dụng}
+\textbf{UC-01. Tìm và đề xuất hành trình.} Hành khách chọn hai vị trí, giờ đi, lịch và các giới hạn. Hệ thống tìm đường, tính điểm rồi hiển thị các lựa chọn trên bản đồ. Nếu thiếu trạm trong bán kính hoặc hết chuyến, hệ thống nêu lý do và giữ nguyên điều kiện để hành khách điều chỉnh.
+
+\textbf{UC-02. Điều chỉnh mức độ ưu tiên.} Khi đã có kết quả, hành khách đổi trọng số hoặc bật, tắt lọc Pareto. Tổng trọng số phải dương. Hệ thống tính lại thứ hạng và cập nhật bản đồ. Nếu bộ lọc loại lựa chọn cũ, giao diện chọn phương án đứng đầu.
+
+\textbf{UC-03. Xem chi tiết và so sánh hành trình.} Khi có ít nhất một kết quả, hành khách chọn thẻ để xem trạm lên xuống, thời gian chờ và giá vé. Chọn thẻ khác để so sánh mà vẫn giữ thứ hạng. Nếu chỉ có một lựa chọn, hành khách chỉ xem được chi tiết.

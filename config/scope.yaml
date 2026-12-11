@@ -1,0 +1,38 @@
+# Cấu hình phạm vi: vùng bên trong Vành đai 3 (CT.37), tính cả biên.
+polygon:
+  output: data/geojson/ranh_gioi_vanh_dai_3.geojson
+  # Tâm dùng để quét theo góc (gần Hồ Gươm). Vành đai 3 gần như "hình sao" so với điểm này.
+  center_lat: 21.03
+  center_lon: 105.85
+  angular_bin_degrees: 0.5
+  densify_meters: 40
+  simplify_meters: 15
+  # Các đoạn đường OSM cấu thành Vành đai 3 (lọc theo ref hoặc tên, chỉ lấy đường chính).
+  component_ref_contains: ["CT.37"]
+  component_names:
+    - "Đường cao tốc Vành đai 3 TP. Hà Nội"
+    - "Đường cao tốc Vành đai 3"
+    - "Đường Phạm Văn Đồng"
+    - "Đường Phạm Hùng"
+    - "Đường Khuất Duy Tiến"
+    - "Đường Nguyễn Xiển"
+    - "Đường Nghiêm Xuân Yêm"
+    - "Cầu Thăng Long"
+    - "Cầu Thanh Trì"
+    - "Đường Võ Văn Kiệt"
+    - "Đường Hoàng Sa"
+  component_highways: [motorway, trunk, primary, secondary]
+  # Giới hạn hộp để loại các đoạn trùng tên ở xa (ví dụ Võ Văn Kiệt kéo dài tới Nội Bài).
+  component_bbox: {min_lat: 20.95, max_lat: 21.135, min_lon: 105.77, max_lon: 105.965}
+  # Đoạn phía Bắc (Đông Anh) giữa đầu Đông đường Hoàng Sa và cầu Thạc Quả (CT.07;CT.37)
+  # không có ref CT.37 trong bản cache → nối bằng đoạn thẳng, ghi nhãn XẤP XỈ.
+  gap_fill_segments:
+    - name: "Nội suy thẳng Đông Anh: Hoàng Sa (đầu Đông) → cầu Thạc Quả"
+      from: [21.1250, 105.8262]
+      to:   [21.1215, 105.9115]
+  # Chu vi Vành đai 3 công bố khoảng 65 km – dùng để kiểm tra hợp lý.
+  expected_perimeter_km: [55, 75]
+
+selection:
+  boundary_tolerance_m: 15        # điểm cách biên ≤ 15 m được xem là "trên biên" (I)
+  uncertain_boundary_band_m: 300  # tuyến chỉ đạt nhờ hình học xấp xỉ trong dải này → độ tin cậy thấp

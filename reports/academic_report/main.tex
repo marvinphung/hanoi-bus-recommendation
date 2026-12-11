@@ -1,0 +1,91 @@
+% !TeX program = pdflatex
+% Template originated from the supplied FChain report.
+\documentclass[12pt,a4paper]{extreport}
+\usepackage[utf8]{vietnam}
+\usepackage[left=3.5cm,right=2cm,top=3.5cm,bottom=3cm]{geometry}
+\usepackage{fancybox,graphicx,amsmath,amssymb,longtable,array,enumitem,tikz,fancyhdr,listings,xurl}
+\usetikzlibrary{shapes.geometric,positioning,calc,arrows.meta,fit,backgrounds}
+\usepackage[unicode,hidelinks]{hyperref}
+\pagestyle{fancy}\fancyhf{}\rhead{HỆ TRỢ GIÚP QUYẾT ĐỊNH -- IT4341}\cfoot{\thepage}
+\makeatletter\let\ps@plain\ps@fancy\makeatother
+\setcounter{tocdepth}{1}
+\raggedbottom
+\usepackage{titlesec}
+\titleformat{\chapter}[display]{\bfseries\LARGE}{\Large Chương \thechapter}{6pt}{}
+\titlespacing*{\chapter}{0pt}{0pt}{18pt}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+\setlength{\emergencystretch}{2em}
+\usepackage{tabularx,booktabs,float,pdflscape,caption,setspace}
+\usepackage{etoolbox}
+\usepackage{ragged2e}
+\usepackage{tikz}
+\usetikzlibrary{calc,arrows.meta}
+\definecolor{Ocean}{HTML}{1D506E}
+\definecolor{SoftBlue}{HTML}{EFF5F8}
+\definecolor{Muted}{HTML}{4C6070}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\maximize}{\operatorname*{maximize}}
+\lstdefinestyle{SQLStyle}{basicstyle=\ttfamily\scriptsize,breaklines=true,breakatwhitespace=false,frame=single,rulecolor=\color{gray!30},backgroundcolor=\color{SoftBlue},numbers=left,numberstyle=\tiny\color{Muted},numbersep=7pt,keywordstyle=\bfseries\color{Ocean},commentstyle=\itshape\color{Muted},showstringspaces=false,columns=fullflexible,tabsize=2}
+\setstretch{1.12}
+\setlength{\parindent}{0.85cm}
+\setlength{\parskip}{3pt}
+\renewcommand{\arraystretch}{1.18}
+\setlength{\headheight}{19pt}
+\setlist[itemize]{leftmargin=1.1cm,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=1.1cm,itemsep=2pt,topsep=3pt}
+\renewcommand{\contentsname}{MỤC LỤC}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\bibname}{TÀI LIỆU THAM KHẢO}
+\hypersetup{hidelinks}
+
+\begin{document}
+
+\thispagestyle{empty}
+\thisfancypage{
+	\setlength{\fboxsep}{0pt}
+	\fbox}{}
+
+\begin{center}
+	
+	{\fontsize{13pt}{1}\selectfont\textbf{ĐẠI HỌC BÁCH KHOA HÀ NỘI}}
+	\\
+	{\fontsize{13pt}{1}\selectfont\textbf{TRƯỜNG CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG}}
+	\\		
+	\textbf{--------------------  o0o  ---------------------}\\[1cm]
+	\includegraphics[scale=0.5]{logo.jpg} \\[1.0cm]
+	\textbf{{\large Báo cáo Bài tập lớn}}
+\textbf{}\\[0.2cm]
+\textbf{{\large HỆ TRỢ GIÚP QUYẾT ĐỊNH (IT4341)}}\\[0.5cm]
+\textbf{{\large Đề tài}} \\[0.2cm]
+\textbf{{\large HỆ TRỢ GIÚP LỰA CHỌN LỘ TRÌNH}} \\[0.1cm]
+\textbf{{\large XE BUÝT TẠI HÀ NỘI}} \\[0.2cm]
+\end{center}
+\begin{center}
+\textbf{Giảng viên hướng dẫn: Trần Đình Khang}\\[0.5cm]
+
+\textbf{Sinh viên thực hiện: Nhóm 4}\\[0.3cm]
+
+\begin{tabular}{|l|c|}
+    \hline
+    \textbf{Họ và tên} & \textbf{MSSV} \\ \hline
+    Nguyễn Quang Dũng & 20230020 \\ \hline
+    Trương Nguyên Minh & 20230052 \\ \hline
+    Trần Sỹ Nguyên & 20235181 \\ \hline
+    Phùng Minh Vũ & 20235252 \\ \hline
+\end{tabular}
+\end{center}
+
+
+
+
+
+\tableofcontents
+
+\input{c1}\input{c2}\input{c3}\input{c4}\input{c5}\input{c6}\input{c7}
+
+
+
+\end{document}

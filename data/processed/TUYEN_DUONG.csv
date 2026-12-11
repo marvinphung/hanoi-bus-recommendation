@@ -1,0 +1,103 @@
+MA_TUYEN,SO_HIEU_TUYEN,TEN_TUYEN,DON_VI_VAN_HANH,KHONG_GIAN_MA,MA_NGUON
+1,01,Tuyến 01: Phố Ngô Gia Khảm ↔ 01_1_S36,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+2,02,Tuyến 02: Đường Trần Khánh Dư ↔ 02_1_S38,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+3,03A,Tuyến 03A: Đường Giải Phóng ↔ Phố Ngô Gia Khảm,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+4,03B,Tuyến 03B: Đường Ngọc Hồi ↔ Đường Phúc Lợi,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+5,04,Tuyến 04: Đường Yên Phụ ↔ Đường Ngọc Hồi,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+6,05,Tuyến 05: Phố Nguyễn Duy Trinh ↔ Đường Trại Gà,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+7,06A,Tuyến 06A: Đường Giải Phóng ↔ Quốc lộ 1,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+8,06B,Tuyến 06B: Đường Giải Phóng ↔ Đường Tỉnh 427,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+9,06C,Tuyến 06C: Đường Giải Phóng ↔ Đê Hữu Hồng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+10,06D,Tuyến 06D: Đường Giải Phóng ↔ 06D_1_S43,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+11,06E,Tuyến 06E: Đường Giải Phóng ↔ 06E_1_S42,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+12,07,Tuyến 07: Phố Huỳnh Thúc Kháng ↔ 07_1_S29,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+13,08A,Tuyến 08A: Đường Yên Phụ ↔ Đường Đông Mỹ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+14,08B,Tuyến 08B: Đường Yên Phụ ↔ Đê Hữu Hồng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+15,09,Tuyến 09: Phố Đinh Tiên Hoàng ↔ Phố Đinh Tiên Hoàng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+16,10A,Tuyến 10A: Đường Trần Nhật Duật ↔ Đường Minh Khai,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+17,10B,Tuyến 10B: Đường Yên Phụ ↔ Đường Trung Mầu,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+18,11,Tuyến 11: Phố Trần Bình Trọng ↔ 11_1_S27,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+19,12,Tuyến 12: Đường Nguyễn Văn Huyên ↔ Đường Đại Hưng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+20,13,Tuyến 13: Phố Trịnh Công Sơn ↔ Tây Thăng Long,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+21,14,Tuyến 14: Phố Đinh Tiên Hoàng ↔ Đường Tân Xuân,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+22,15,Tuyến 15: Phố Ngô Gia Khảm ↔ Quốc lộ 3,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+23,16,Tuyến 16: Đường Phạm Hùng ↔ Đường Ngọc Hồi,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+24,17,Tuyến 17: Đường Yên Phụ ↔ 17_1_S43,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+25,18,Tuyến 18: Phố Trần Đại Nghĩa ↔ Phố Trần Đại Nghĩa,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+26,19,Tuyến 19: Đường Trần Khánh Dư ↔ Đường Hoàng Tùng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+27,20A,Tuyến 20A: Phố Huỳnh Thúc Kháng ↔ Đường Vạn Xuân,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+28,20B,Tuyến 20B: Phố Huỳnh Thúc Kháng ↔ Phố Chùa Thông,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+29,21A,Tuyến 21A: Đường Giải Phóng ↔ Đường Quang Trung,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+30,21B,Tuyến 21B: 21B_1_S1 ↔ Đường Phạm Hùng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+31,22A,Tuyến 22A: Phố Ngô Gia Khảm ↔ Đường Phạm Hùng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+32,22B,Tuyến 22B: 22B_1_S1 ↔ Đường Phạm Hùng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+33,22C,Tuyến 22C: Đường Giải Phóng ↔ Phố Nguyễn Trác,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+34,23,Tuyến 23: Phố Nguyễn Công Trứ ↔ Phố Ngô Thì Nhậm,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+35,24,Tuyến 24: Đường Yên Phụ ↔ Phố Huỳnh Thúc Kháng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+36,25,Tuyến 25: Đường Bờ kênh ↔ Đường Giải Phóng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+37,26,Tuyến 26: Đường Tam Trinh ↔ Đường Lê Đức Thọ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+38,27,Tuyến 27: 27_1_S1 ↔ Phố Đỗ Nhuận,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+39,28,Tuyến 28: Đường Giải Phóng ↔ Đường Đức Thắng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+40,29,Tuyến 29: Đường Giải Phóng ↔ Đường Hạ Hội,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+41,30,Tuyến 30: Đường Tam Trinh ↔ Đường Phạm Hùng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+42,31,Tuyến 31: Phố Trần Đại Nghĩa ↔ Đường Đức Thắng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+43,32,Tuyến 32: Đường Giải Phóng ↔ Đường Cầu Diễn,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+44,33,Tuyến 33: 33_1_S1 ↔ Đường Xuân La,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+45,34,Tuyến 34: Đường Phạm Hùng ↔ Phố Ngô Gia Khảm,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+46,35A,Tuyến 35A: Đường Trần Khánh Dư ↔ Phố Đỗ Nhuận,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+47,35B,Tuyến 35B: Phố Đỗ Nhuận ↔ Quốc lộ 23,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+48,36,Tuyến 36: Đường Yên Phụ ↔ Phố Nguyễn Duy Trinh,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+49,37,Tuyến 37: Đường Giải Phóng ↔ Đường Chúc Sơn,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+50,38,Tuyến 38: Phố Đỗ Nhuận ↔ Đường Tam Trinh,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+51,39,Tuyến 39: Đường Nguyễn Văn Huyên ↔ Phố Đống Kỳ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+52,40,Tuyến 40: Phố Trần Bình Trọng ↔ Quốc lộ 5,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+53,41,Tuyến 41: Đường Âu Cơ ↔ Đường Giải Phóng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+54,42,Tuyến 42: Đường Giải Phóng ↔ Phố Đức Giang,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+55,43,Tuyến 43: Phố Trần Bình Trọng ↔ Đường Cao Lỗ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+56,44,Tuyến 44: Đường Trần Khánh Dư ↔ Đường Phạm Hùng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+57,45,Tuyến 45: Đường Số 1 Times City - 458 Minh Khai ↔ Phố Đỗ Nhuận,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+58,46,Tuyến 46: Đường Phạm Hùng ↔ Đường Cao Lỗ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+59,47A,Tuyến 47A: Đường Yên Phụ ↔ Đường Chợ Gốm,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+60,47B,Tuyến 47B: Phố Trần Đại Nghĩa ↔ Đường Kim Lan,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+61,48,Tuyến 48: Đường Nguyễn Văn Linh ↔ Đường Ngọc Hồi,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+62,49,Tuyến 49: Đường Trần Khánh Dư ↔ Phố Nguyễn Cơ Thạch,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+63,50,Tuyến 50: Đường Yên Phụ ↔ Đường Lê Đức Thọ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+64,51,Tuyến 51: Đường Trần Khánh Dư ↔ Phố Khúc Thừa Dụ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+65,52A,Tuyến 52A: Phố Trần Bình Trọng ↔ Đường Dương Đức Hiền,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+66,52B,Tuyến 52B: Phố Trần Bình Trọng ↔ Đường Ỷ Lan,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+67,53A,Tuyến 53A: Đường Hoàng Quốc Việt ↔ Đường Cao Lỗ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+68,53B,Tuyến 53B: Đường Phạm Hùng ↔ 53B_1_S22,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+69,54,Tuyến 54: Đường Yên Phụ ↔ 54_1_S44,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+70,55,Tuyến 55: Đường Số 1 Times City - 458 Minh Khai ↔ Phố Huỳnh Thúc Kháng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+71,55B,Tuyến 55B: 55B_1_S1 ↔ Phố Huỳnh Thúc Kháng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+72,56A,Tuyến 56A: Phố Đỗ Nhuận ↔ Đường tỉnh 296,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+73,57,Tuyến 57: Phố Đỗ Nhuận ↔ 57_1_S59,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+74,58,Tuyến 58: Đường Yên Phụ ↔ Đường tỉnh 312,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+75,59,Tuyến 59: 59_1_S1 ↔ Đường Cao Lỗ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+76,60A,Tuyến 60A: 60A_1_S1 ↔ Phố Trịnh Công Sơn,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+77,60B,Tuyến 60B: Đường Ngọc Hồi ↔ Đường Bờ kênh,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+78,61,Tuyến 61: Ngõ 4 Đường Vân Hà ↔ Phố Khúc Thừa Dụ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+79,64,Tuyến 64: Đường Võ Văn Kiệt ↔ Quốc lộ 3,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+80,65,Tuyến 65: Đường Thụy Lôi ↔ Đường Yên Phụ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+81,74,Tuyến 74: Đường Phạm Hùng ↔ Đường Hữu Nghị,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+82,84,Tuyến 84: 84_1_S1 ↔ Phố Nguyễn Duy Trinh,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+83,85,Tuyến 85: Đường Nguyễn Văn Huyên ↔ Phố Cầu Đơ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+84,86,Tuyến 86: Đường Lê Duẩn ↔ Đường Võ Nguyên Giáp,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+85,87,Tuyến 87: Đường Phạm Hùng ↔ Đường Xuân Mai,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+86,88,Tuyến 88: Đường Phạm Hùng ↔ Quốc lộ 21 - Đường Hồ Chí Minh,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+87,90,Tuyến 90: Phố Kim Mã ↔ 90_1_S21,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+88,93,Tuyến 93: Phố Đỗ Nhuận ↔ 93_1_S42,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+89,94,Tuyến 94: Đường Giải Phóng ↔ Quốc lộ 21B,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+90,95,Tuyến 95: Phố Đỗ Nhuận ↔ Đường Nguyễn Văn Linh,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+91,96,Tuyến 96: Đường Nguyễn Văn Huyên ↔ Đường Uy Nỗ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+92,97,Tuyến 97: Đường Vạn Xuân ↔ Đường Nguyễn Văn Huyên,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+93,98,Tuyến 98: Đường Yên Phụ ↔ 98_1_S29,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+94,99,Tuyến 99: Phố Kim Mã ↔ Phố Đống Kỳ,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+95,100,Tuyến 100: Đường Yên Phụ ↔ 100_1_S26,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+96,101,Tuyến 101: Đường Giải Phóng ↔ Đường Đôi Trung Tâm Thương Mại,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+97,103,Tuyến 103: Đường Phạm Hùng ↔ 103_1_S78,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+98,104,Tuyến 104: Đường Lê Đức Thọ ↔ Phố Bằng Liệt,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+99,105,Tuyến 105: Phố Yên Lộ ↔ Phố Huỳnh Thúc Kháng,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+100,106,Tuyến 106: Phố Vũ Trọng Khánh ↔ 106_1_S38,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+101,107,Tuyến 107: Phố Kim Mã ↔ 107_1_S48,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1
+102,BRT01,Tuyến BRT01: Đường Quang Trung ↔ Phố Kim Mã,Chưa xác định (feed GTFS World Bank 2018 không có agency.txt),WB2018,1

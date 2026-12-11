@@ -1,0 +1,7 @@
+{
+  "ma_kich_ban": "HUST_UET",
+  "loai": ["DA_DANG", "HUST_UET"],
+  "diem_di": {"ma": "HUST_DCV", "ten": "Đại học Bách khoa Hà Nội · 1 Đại Cồ Việt", "vi_do": 21.005527, "kinh_do": 105.84354},
+  "diem_den": {"ma": "UET_E3", "ten": "Đại học Công nghệ, ĐHQGHN · 144 Xuân Thủy", "vi_do": 21.03826, "kinh_do": 105.7827},
+  "gio_khoi_hanh_du_kien": "07:30"
+}

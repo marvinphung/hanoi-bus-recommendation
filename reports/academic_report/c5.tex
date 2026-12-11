@@ -1,0 +1,21 @@
+\chapter{Sơ đồ thực thể liên kết}
+\section{Lược đồ nghiệp vụ}
+Sơ đồ thực thể liên kết (ERD) ở Hình~\ref{fig:erdnv} gồm 14 bảng với 26 quan hệ. Khi hành khách chọn một tuyến, hệ thống xác định chiều chạy qua HUONG\_TUYEN. Quan hệ nhiều–nhiều giữa hướng và trạm đi qua DIEM\_DUNG\_THEO\_HUONG. Thứ tự trong bảng này cho biết hành khách có thể xuống ở những trạm nào sau khi lên xe.
+
+Hai mũi tên từ THOI\_GIAN\_CHANG đến bảng thứ tự biểu diễn hai khóa ghép. Mỗi mũi tên gắn với một vị trí trên cùng hướng. Hai mũi tên từ KET\_NOI\_DI\_BO lại tham chiếu trực tiếp hai mã điểm dừng. Đảo điểm đầu và cuối tạo thành một liên kết đi bộ khác.
+
+\section{Lược đồ đầy đủ và bội số}
+Hình~\ref{fig:erdtong} bổ sung bảy bảng và sáu quan hệ. SQLite trả về 34 dòng siêu dữ liệu khóa ngoại. Hai khóa ghép chiếm bốn dòng nên có 32 quan hệ sau khi nhóm theo bảng con và mã khóa ngoại. Mỗi ký hiệu [S] màu xanh đại diện cho một liên kết riêng đến khóa MA\_NGUON. Cách ghi này giúp người đọc lần theo quan hệ về nguồn mà không phải dò các đường nối cắt ngang nhiều bảng.
+
+Khóa ngoại ở PHAM\_VI\_TUYEN và NGUON\_GOC\_TRUONG cho phép giá trị rỗng. Ngược lại, mỗi dòng DIEM\_DUNG\_CHI\_TIET và GIA\_VE\_CHI\_TIET phải có đúng một dòng cha, còn mỗi dòng cha có thể có hoặc không có một dòng chi tiết. Hai bảng THONG\_TIN\_BO\_DU\_LIEU và BAN\_DO\_MA không khai báo khóa ngoại.
+\begin{landscape}
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth,height=.91\textwidth,keepaspectratio]{figures/diagrams/erd_nghiep_vu.pdf}
+\caption{Các quan hệ nghiệp vụ từ tuyến và trạm đến lịch chuyến}\label{fig:erdnv}
+\end{figure}
+\clearpage
+\begin{figure}[p]\centering
+\includegraphics[width=\linewidth,height=.91\textwidth,keepaspectratio]{figures/diagrams/erd_tong_the.pdf}
+\caption{Toàn bộ 21 bảng và 32 quan hệ khóa ngoại trong SQLite}\label{fig:erdtong}
+\end{figure}
+\end{landscape}

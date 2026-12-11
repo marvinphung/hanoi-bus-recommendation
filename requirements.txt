@@ -1,0 +1,10 @@
+# Đã kiểm thử với Python 3.13 và các phiên bản trong ngoặc; phạm vi cho phép bản vá/nhỏ tương thích.
+pandas>=2.2,<4          # 3.0.5
+numpy>=1.26,<3          # 2.5.3
+scipy>=1.11,<2          # 1.18.1
+scikit-learn>=1.4,<2    # 1.9.1
+networkx>=3.2,<4        # 3.7
+shapely>=2.0,<3         # 2.2.0
+PyYAML>=6.0,<7          # 6.0.3
+requests>=2.31,<3       # 2.34.2
+pytest>=8,<10           # 9.1.1

@@ -1,0 +1,30 @@
+services:
+  hanoi-bus-dss:
+    build:
+      context: .
+      target: runtime
+    container_name: hanoi-bus-dss
+    ports:
+      - "127.0.0.1:${HANOIBUS_PORT:-8000}:8000"
+    environment:
+      - HANOIBUS_TILE_URL
+      - HANOIBUS_TILE_ATTRIBUTION
+      - HANOIBUS_GEOCODER
+      - HANOIBUS_DISPLAY_DETOUR_RATIO
+    volumes:
+      - cache:/var/cache/hanoibus
+    read_only: true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; import json; assert json.load(urlopen('http://127.0.0.1:8000/api/health', timeout=3))['ok']"]
+      interval: 8s
+      timeout: 4s
+      retries: 4
+      start_period: 15s
+  tests:
+    profiles: ["test"]
+    build:
+      context: .
+      target: test
+volumes:
+  cache:

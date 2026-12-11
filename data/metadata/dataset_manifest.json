@@ -1,0 +1,104 @@
+{
+  "tao_luc": "2026-12-08T14:35:02+00:00",
+  "csdl_demo_mac_dinh": "database/xe_buyt_ha_noi.sqlite3",
+  "che_do_mac_dinh": "THUC_LAI_LICH_SU",
+  "bo_du_lieu": {
+    "thuc_lai": {
+      "csdl": "database/xe_buyt_ha_noi.sqlite3",
+      "kich_thuoc_byte": 27389952,
+      "sha256": "ad403705576c37d47bfedd505b7686b9798876cc08edb7d8d9827a88ba68048b",
+      "thu_muc_csv": "data/processed",
+      "thong_tin": {
+        "CHE_DO_DU_LIEU": "THUC_LAI_LICH_SU",
+        "MO_TA_CHE_DO": "Lai (hybrid): cấu trúc tuyến/điểm dừng/lịch từ GTFS World Bank 2018 (lịch sử) + ước lượng có ghi nhãn",
+        "NIEN_DAI_DU_LIEU": "2018 (lịch GTFS FULLW 2018-01-01→2018-12-31; tài nguyên công bố 2020-06-12)",
+        "LA_CSDL_DEMO_MAC_DINH": "1",
+        "KHONG_GIAN_MA": "WB2018",
+        "GIAY_PHEP": "GTFS: CC BY 4.0 (World Bank). Dữ liệu dẫn xuất OSM: ODbL 1.0 © OpenStreetMap contributors.",
+        "CANH_BAO": "KHÔNG phải dữ liệu xe buýt chính thức hiện hành của Hà Nội.",
+        "DA_GIAC_PHAM_VI": "data/geojson/ranh_gioi_vanh_dai_3.geojson (xấp xỉ)",
+        "SCHEMA_VERSION": "2"
+      },
+      "so_dong": {
+        "BANG_GIA_VE": 612,
+        "BAN_DO_MA": 15789,
+        "CHUYEN_XE": 8619,
+        "DIEM_DUNG": 6864,
+        "DIEM_DUNG_CHI_TIET": 6864,
+        "DIEM_DUNG_THEO_HUONG": 6864,
+        "GIA_VE_CHI_TIET": 612,
+        "GIA_VE_TOAN_MANG": 5,
+        "GIO_DUNG_CHUYEN": 281558,
+        "HUONG_TUYEN": 204,
+        "KET_NOI_DI_BO": 114854,
+        "KHUNG_GIO": 5,
+        "LICH_DICH_VU": 1,
+        "LICH_HOAT_DONG": 1220,
+        "NGOAI_LE_LICH": 0,
+        "NGUON_DU_LIEU": 6,
+        "NGUON_GOC_TRUONG": 21,
+        "PHAM_VI_TUYEN": 112,
+        "THOI_GIAN_CHANG": 33300,
+        "THONG_TIN_BO_DU_LIEU": 9,
+        "TUYEN_DUONG": 102,
+        "sqlite_stat1": 30
+      }
+    },
+    "mo_phong": {
+      "csdl": "database/xe_buyt_ha_noi_mo_phong.sqlite3",
+      "kich_thuoc_byte": 11763712,
+      "sha256": "dfb5b070f696fa0a0f6b773498572c9602da1544c49144d045d7c039b8cc3672",
+      "thu_muc_csv": "data/synthetic",
+      "thong_tin": {
+        "CHE_DO_DU_LIEU": "MO_PHONG",
+        "MO_TA_CHE_DO": "Mạng mô phỏng tất định (seed 20241); hành lang MANG_DUONG_OSM",
+        "NIEN_DAI_DU_LIEU": "Không áp dụng (mô phỏng)",
+        "LA_CSDL_DEMO_MAC_DINH": "0",
+        "KHONG_GIAN_MA": "MO_PHONG",
+        "GIAY_PHEP": "Mã nguồn của nhóm; hành lang dẫn xuất OSM (ODbL 1.0)",
+        "CANH_BAO": "DỮ LIỆU MÔ PHỎNG – KHÔNG phải tuyến xe buýt thật.",
+        "DA_GIAC_PHAM_VI": "data/geojson/ranh_gioi_vanh_dai_3.geojson",
+        "SCHEMA_VERSION": "2"
+      },
+      "so_dong": {
+        "BANG_GIA_VE": 270,
+        "BAN_DO_MA": 918,
+        "CHUYEN_XE": 7146,
+        "DIEM_DUNG": 873,
+        "DIEM_DUNG_CHI_TIET": 873,
+        "DIEM_DUNG_THEO_HUONG": 4546,
+        "GIA_VE_CHI_TIET": 270,
+        "GIA_VE_TOAN_MANG": 5,
+        "GIO_DUNG_CHUYEN": 370626,
+        "HUONG_TUYEN": 90,
+        "KET_NOI_DI_BO": 4082,
+        "KHUNG_GIO": 5,
+        "LICH_DICH_VU": 1,
+        "LICH_HOAT_DONG": 450,
+        "NGOAI_LE_LICH": 0,
+        "NGUON_DU_LIEU": 3,
+        "NGUON_GOC_TRUONG": 69,
+        "PHAM_VI_TUYEN": 47,
+        "THOI_GIAN_CHANG": 22280,
+        "THONG_TIN_BO_DU_LIEU": 9,
+        "TUYEN_DUONG": 45,
+        "sqlite_stat1": 30
+      }
+    }
+  },
+  "duong_dan": {
+    "geojson": "data/geojson",
+    "metadata": "data/metadata",
+    "demo": "data/demo/test_scenarios.json",
+    "bao_cao": "reports",
+    "schema_sqlite": "database/schema_sqlite.sql",
+    "schema_postgresql": "database/schema_postgresql.sql",
+    "seed_postgresql": "database/seed_postgresql.sql",
+    "erd": "database/so_do_ERD.mmd"
+  },
+  "lenh": [
+    "python scripts/build_all.py",
+    "python scripts/build_all.py --offline",
+    "python -m pytest -q"
+  ]
+}

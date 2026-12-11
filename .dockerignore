@@ -1,0 +1,13 @@
+.git
+.env
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+.qa-venv
+.qa-work
+.venv
+work
+*.zip
+reports/map_upgrade/screenshots
+reports/docker_upgrade/screenshots
+reports/database_explorer/screenshots

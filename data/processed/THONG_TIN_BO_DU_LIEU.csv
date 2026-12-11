@@ -1,0 +1,10 @@
+KHOA,GIA_TRI
+CANH_BAO,KHÔNG phải dữ liệu xe buýt chính thức hiện hành của Hà Nội.
+CHE_DO_DU_LIEU,THUC_LAI_LICH_SU
+DA_GIAC_PHAM_VI,data/geojson/ranh_gioi_vanh_dai_3.geojson (xấp xỉ)
+GIAY_PHEP,GTFS: CC BY 4.0 (World Bank). Dữ liệu dẫn xuất OSM: ODbL 1.0 © OpenStreetMap contributors.
+KHONG_GIAN_MA,WB2018
+LA_CSDL_DEMO_MAC_DINH,1
+MO_TA_CHE_DO,Lai (hybrid): cấu trúc tuyến/điểm dừng/lịch từ GTFS World Bank 2018 (lịch sử) + ước lượng có ghi nhãn
+NIEN_DAI_DU_LIEU,2018 (lịch GTFS FULLW 2018-01-01→2018-12-31; tài nguyên công bố 2020-06-12)
+SCHEMA_VERSION,2

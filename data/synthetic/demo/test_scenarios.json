@@ -1,0 +1,1284 @@
+{
+  "bo_du_lieu": "synthetic",
+  "csdl": "database/xe_buyt_ha_noi_mo_phong.sqlite3",
+  "tao_luc": "2026-12-08T14:35:02+00:00",
+  "kich_ban": [
+    {
+      "ma_kich_ban": "KB01",
+      "loai": [
+        "TRUC_TIEP_HOAC_CHUYEN_TUYEN",
+        "NHIEU_GIO_KHOI_HANH"
+      ],
+      "diem_di": {
+        "ma": "DHBK",
+        "ten": "Đại học Bách khoa Hà Nội",
+        "vi_do": 21.005,
+        "kinh_do": 105.8436
+      },
+      "diem_den": {
+        "ma": "BX_MY_DINH",
+        "ten": "Bến xe Mỹ Đình",
+        "vi_do": 21.0282,
+        "kinh_do": 105.778
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "08:00:00",
+      "cac_gio_khoi_hanh_thu": [
+        "07:00:00",
+        "08:00:00",
+        "12:00:00",
+        "17:30:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 28,
+          "TEN": "Đại học Bách khoa Hà Nội (MP-S0028)",
+          "KHOANG_CACH_M": 182.2
+        },
+        {
+          "MA_DIEM_DUNG": 27,
+          "TEN": "Điểm mô phỏng MP-S0027",
+          "KHOANG_CACH_M": 235.9
+        },
+        {
+          "MA_DIEM_DUNG": 133,
+          "TEN": "Điểm mô phỏng MP-S0133",
+          "KHOANG_CACH_M": 237.8
+        },
+        {
+          "MA_DIEM_DUNG": 281,
+          "TEN": "Điểm mô phỏng MP-S0281",
+          "KHOANG_CACH_M": 275.6
+        },
+        {
+          "MA_DIEM_DUNG": 241,
+          "TEN": "Điểm mô phỏng MP-S0241",
+          "KHOANG_CACH_M": 317.9
+        },
+        {
+          "MA_DIEM_DUNG": 80,
+          "TEN": "Điểm mô phỏng MP-S0080",
+          "KHOANG_CACH_M": 328.0
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 113,
+          "TEN": "Bến xe Mỹ Đình (MP-S0113)",
+          "KHOANG_CACH_M": 57.1
+        },
+        {
+          "MA_DIEM_DUNG": 506,
+          "TEN": "Điểm mô phỏng MP-S0506",
+          "KHOANG_CACH_M": 96.2
+        },
+        {
+          "MA_DIEM_DUNG": 112,
+          "TEN": "Điểm mô phỏng MP-S0112",
+          "KHOANG_CACH_M": 153.8
+        },
+        {
+          "MA_DIEM_DUNG": 423,
+          "TEN": "Điểm mô phỏng MP-S0423",
+          "KHOANG_CACH_M": 212.9
+        },
+        {
+          "MA_DIEM_DUNG": 189,
+          "TEN": "Điểm mô phỏng MP-S0189",
+          "KHOANG_CACH_M": 224.6
+        },
+        {
+          "MA_DIEM_DUNG": 505,
+          "TEN": "Điểm mô phỏng MP-S0505",
+          "KHOANG_CACH_M": 260.1
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 15,
+        "den": 15
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP021#H42",
+        "MP033#H66"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB02",
+      "loai": [
+        "TRUC_TIEP"
+      ],
+      "diem_di": {
+        "ma": "DHBK",
+        "ten": "Đại học Bách khoa Hà Nội",
+        "vi_do": 21.005,
+        "kinh_do": 105.8436
+      },
+      "diem_den": {
+        "ma": "BX_GIAP_BAT",
+        "ten": "Bến xe Giáp Bát",
+        "vi_do": 20.9806,
+        "kinh_do": 105.8413
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "07:30:00",
+      "cac_gio_khoi_hanh_thu": [
+        "07:30:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 28,
+          "TEN": "Đại học Bách khoa Hà Nội (MP-S0028)",
+          "KHOANG_CACH_M": 182.2
+        },
+        {
+          "MA_DIEM_DUNG": 27,
+          "TEN": "Điểm mô phỏng MP-S0027",
+          "KHOANG_CACH_M": 235.9
+        },
+        {
+          "MA_DIEM_DUNG": 133,
+          "TEN": "Điểm mô phỏng MP-S0133",
+          "KHOANG_CACH_M": 237.8
+        },
+        {
+          "MA_DIEM_DUNG": 281,
+          "TEN": "Điểm mô phỏng MP-S0281",
+          "KHOANG_CACH_M": 275.6
+        },
+        {
+          "MA_DIEM_DUNG": 241,
+          "TEN": "Điểm mô phỏng MP-S0241",
+          "KHOANG_CACH_M": 317.9
+        },
+        {
+          "MA_DIEM_DUNG": 80,
+          "TEN": "Điểm mô phỏng MP-S0080",
+          "KHOANG_CACH_M": 328.0
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 121,
+          "TEN": "Bến xe Giáp Bát (MP-S0121)",
+          "KHOANG_CACH_M": 20.3
+        },
+        {
+          "MA_DIEM_DUNG": 847,
+          "TEN": "Điểm mô phỏng MP-S0847",
+          "KHOANG_CACH_M": 55.5
+        },
+        {
+          "MA_DIEM_DUNG": 777,
+          "TEN": "Điểm mô phỏng MP-S0777",
+          "KHOANG_CACH_M": 264.0
+        },
+        {
+          "MA_DIEM_DUNG": 227,
+          "TEN": "Điểm mô phỏng MP-S0227",
+          "KHOANG_CACH_M": 270.4
+        },
+        {
+          "MA_DIEM_DUNG": 699,
+          "TEN": "Điểm mô phỏng MP-S0699",
+          "KHOANG_CACH_M": 295.4
+        },
+        {
+          "MA_DIEM_DUNG": 228,
+          "TEN": "Điểm mô phỏng MP-S0228",
+          "KHOANG_CACH_M": 324.5
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 15,
+        "den": 18
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP003#H6",
+        "MP007#H14",
+        "MP011#H21",
+        "MP020#H40",
+        "MP033#H65",
+        "MP040#H80",
+        "MP043#H85",
+        "MP043#H86"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB03",
+      "loai": [
+        "PHUONG_AN_THAY_THE"
+      ],
+      "diem_di": {
+        "ma": "DHBK",
+        "ten": "Đại học Bách khoa Hà Nội",
+        "vi_do": 21.005,
+        "kinh_do": 105.8436
+      },
+      "diem_den": {
+        "ma": "HO_GUOM",
+        "ten": "Hồ Gươm",
+        "vi_do": 21.0287,
+        "kinh_do": 105.8524
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "09:00:00",
+      "cac_gio_khoi_hanh_thu": [
+        "09:00:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 28,
+          "TEN": "Đại học Bách khoa Hà Nội (MP-S0028)",
+          "KHOANG_CACH_M": 182.2
+        },
+        {
+          "MA_DIEM_DUNG": 27,
+          "TEN": "Điểm mô phỏng MP-S0027",
+          "KHOANG_CACH_M": 235.9
+        },
+        {
+          "MA_DIEM_DUNG": 133,
+          "TEN": "Điểm mô phỏng MP-S0133",
+          "KHOANG_CACH_M": 237.8
+        },
+        {
+          "MA_DIEM_DUNG": 281,
+          "TEN": "Điểm mô phỏng MP-S0281",
+          "KHOANG_CACH_M": 275.6
+        },
+        {
+          "MA_DIEM_DUNG": 241,
+          "TEN": "Điểm mô phỏng MP-S0241",
+          "KHOANG_CACH_M": 317.9
+        },
+        {
+          "MA_DIEM_DUNG": 80,
+          "TEN": "Điểm mô phỏng MP-S0080",
+          "KHOANG_CACH_M": 328.0
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 18,
+          "TEN": "Hồ Gươm (MP-S0018)",
+          "KHOANG_CACH_M": 116.7
+        },
+        {
+          "MA_DIEM_DUNG": 84,
+          "TEN": "Điểm mô phỏng MP-S0084",
+          "KHOANG_CACH_M": 302.2
+        },
+        {
+          "MA_DIEM_DUNG": 708,
+          "TEN": "Điểm mô phỏng MP-S0708",
+          "KHOANG_CACH_M": 313.9
+        },
+        {
+          "MA_DIEM_DUNG": 17,
+          "TEN": "Điểm mô phỏng MP-S0017",
+          "KHOANG_CACH_M": 357.6
+        },
+        {
+          "MA_DIEM_DUNG": 19,
+          "TEN": "Điểm mô phỏng MP-S0019",
+          "KHOANG_CACH_M": 373.6
+        },
+        {
+          "MA_DIEM_DUNG": 571,
+          "TEN": "Điểm mô phỏng MP-S0571",
+          "KHOANG_CACH_M": 394.8
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 15,
+        "den": 10
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP001#H2",
+        "MP003#H5",
+        "MP020#H39",
+        "MP028#H55",
+        "MP035#H70",
+        "MP042#H83",
+        "MP042#H84",
+        "MP045#H90"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB04",
+      "loai": [
+        "CHUYEN_TUYEN"
+      ],
+      "diem_di": {
+        "ma": "BX_MY_DINH",
+        "ten": "Bến xe Mỹ Đình",
+        "vi_do": 21.0282,
+        "kinh_do": 105.778
+      },
+      "diem_den": {
+        "ma": "BX_GIA_LAM",
+        "ten": "Bến xe Gia Lâm",
+        "vi_do": 21.0484,
+        "kinh_do": 105.8783
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "10:00:00",
+      "cac_gio_khoi_hanh_thu": [
+        "10:00:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 113,
+          "TEN": "Bến xe Mỹ Đình (MP-S0113)",
+          "KHOANG_CACH_M": 57.1
+        },
+        {
+          "MA_DIEM_DUNG": 506,
+          "TEN": "Điểm mô phỏng MP-S0506",
+          "KHOANG_CACH_M": 96.2
+        },
+        {
+          "MA_DIEM_DUNG": 112,
+          "TEN": "Điểm mô phỏng MP-S0112",
+          "KHOANG_CACH_M": 153.8
+        },
+        {
+          "MA_DIEM_DUNG": 423,
+          "TEN": "Điểm mô phỏng MP-S0423",
+          "KHOANG_CACH_M": 212.9
+        },
+        {
+          "MA_DIEM_DUNG": 189,
+          "TEN": "Điểm mô phỏng MP-S0189",
+          "KHOANG_CACH_M": 224.6
+        },
+        {
+          "MA_DIEM_DUNG": 505,
+          "TEN": "Điểm mô phỏng MP-S0505",
+          "KHOANG_CACH_M": 260.1
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 1,
+          "TEN": "Bến xe Gia Lâm (MP-S0001)",
+          "KHOANG_CACH_M": 25.3
+        },
+        {
+          "MA_DIEM_DUNG": 570,
+          "TEN": "Điểm mô phỏng MP-S0570",
+          "KHOANG_CACH_M": 172.4
+        },
+        {
+          "MA_DIEM_DUNG": 452,
+          "TEN": "Điểm mô phỏng MP-S0452",
+          "KHOANG_CACH_M": 233.3
+        },
+        {
+          "MA_DIEM_DUNG": 2,
+          "TEN": "Điểm mô phỏng MP-S0002",
+          "KHOANG_CACH_M": 238.2
+        },
+        {
+          "MA_DIEM_DUNG": 132,
+          "TEN": "Điểm mô phỏng MP-S0132",
+          "KHOANG_CACH_M": 488.7
+        },
+        {
+          "MA_DIEM_DUNG": 453,
+          "TEN": "Điểm mô phỏng MP-S0453",
+          "KHOANG_CACH_M": 496.0
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 15,
+        "den": 7
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB05",
+      "loai": [
+        "CAT_BIEN_VANH_DAI_3"
+      ],
+      "diem_di": {
+        "ma": "CAU_GIAY",
+        "ten": "Cầu Giấy (công viên Cầu Giấy)",
+        "vi_do": 21.031,
+        "kinh_do": 105.796
+      },
+      "diem_den": {
+        "ma": "HA_DONG",
+        "ten": "Hà Đông (trung tâm)",
+        "vi_do": 20.9714,
+        "kinh_do": 105.7788
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "17:00:00",
+      "cac_gio_khoi_hanh_thu": [
+        "17:00:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 106,
+          "TEN": "Công viên Cầu Giấy (MP-S0106)",
+          "KHOANG_CACH_M": 116.3
+        },
+        {
+          "MA_DIEM_DUNG": 765,
+          "TEN": "Điểm mô phỏng MP-S0765",
+          "KHOANG_CACH_M": 324.2
+        },
+        {
+          "MA_DIEM_DUNG": 116,
+          "TEN": "Điểm mô phỏng MP-S0116",
+          "KHOANG_CACH_M": 334.0
+        },
+        {
+          "MA_DIEM_DUNG": 107,
+          "TEN": "Điểm mô phỏng MP-S0107",
+          "KHOANG_CACH_M": 339.9
+        },
+        {
+          "MA_DIEM_DUNG": 102,
+          "TEN": "Điểm mô phỏng MP-S0102",
+          "KHOANG_CACH_M": 354.6
+        },
+        {
+          "MA_DIEM_DUNG": 764,
+          "TEN": "Điểm mô phỏng MP-S0764",
+          "KHOANG_CACH_M": 388.1
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 55,
+          "TEN": "Hà Đông (MP-S0055)",
+          "KHOANG_CACH_M": 24.1
+        },
+        {
+          "MA_DIEM_DUNG": 56,
+          "TEN": "Điểm mô phỏng MP-S0056",
+          "KHOANG_CACH_M": 162.5
+        },
+        {
+          "MA_DIEM_DUNG": 619,
+          "TEN": "Điểm mô phỏng MP-S0619",
+          "KHOANG_CACH_M": 179.8
+        },
+        {
+          "MA_DIEM_DUNG": 72,
+          "TEN": "Điểm mô phỏng MP-S0072",
+          "KHOANG_CACH_M": 210.2
+        },
+        {
+          "MA_DIEM_DUNG": 54,
+          "TEN": "Điểm mô phỏng MP-S0054",
+          "KHOANG_CACH_M": 220.2
+        },
+        {
+          "MA_DIEM_DUNG": 162,
+          "TEN": "Điểm mô phỏng MP-S0162",
+          "KHOANG_CACH_M": 312.4
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 17,
+        "den": 16
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP038#H75",
+        "MP041#H81"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB06",
+      "loai": [
+        "CAT_BIEN_VANH_DAI_3",
+        "DIEM_DEN_NGOAI_VANH_DAI_3"
+      ],
+      "diem_di": {
+        "ma": "HO_GUOM",
+        "ten": "Hồ Gươm",
+        "vi_do": 21.0287,
+        "kinh_do": 105.8524
+      },
+      "diem_den": {
+        "ma": "BX_YEN_NGHIA",
+        "ten": "Bến xe Yên Nghĩa",
+        "vi_do": 20.9502,
+        "kinh_do": 105.7469
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "14:00:00",
+      "cac_gio_khoi_hanh_thu": [
+        "14:00:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 18,
+          "TEN": "Hồ Gươm (MP-S0018)",
+          "KHOANG_CACH_M": 116.7
+        },
+        {
+          "MA_DIEM_DUNG": 84,
+          "TEN": "Điểm mô phỏng MP-S0084",
+          "KHOANG_CACH_M": 302.2
+        },
+        {
+          "MA_DIEM_DUNG": 708,
+          "TEN": "Điểm mô phỏng MP-S0708",
+          "KHOANG_CACH_M": 313.9
+        },
+        {
+          "MA_DIEM_DUNG": 17,
+          "TEN": "Điểm mô phỏng MP-S0017",
+          "KHOANG_CACH_M": 357.6
+        },
+        {
+          "MA_DIEM_DUNG": 19,
+          "TEN": "Điểm mô phỏng MP-S0019",
+          "KHOANG_CACH_M": 373.6
+        },
+        {
+          "MA_DIEM_DUNG": 571,
+          "TEN": "Điểm mô phỏng MP-S0571",
+          "KHOANG_CACH_M": 394.8
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 68,
+          "TEN": "Bến xe Yên Nghĩa (MP-S0068)",
+          "KHOANG_CACH_M": 114.7
+        },
+        {
+          "MA_DIEM_DUNG": 67,
+          "TEN": "Điểm mô phỏng MP-S0067",
+          "KHOANG_CACH_M": 359.8
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 10,
+        "den": 2
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP001#H1"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB07",
+      "loai": [
+        "CHUYEN_TUYEN",
+        "QUA_SONG_HONG"
+      ],
+      "diem_di": {
+        "ma": "DONG_DA",
+        "ten": "Đống Đa (Ô Chợ Dừa)",
+        "vi_do": 21.0181,
+        "kinh_do": 105.8292
+      },
+      "diem_den": {
+        "ma": "LONG_BIEN",
+        "ten": "Long Biên (Aeon Mall Long Biên)",
+        "vi_do": 21.027,
+        "kinh_do": 105.899
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "08:30:00",
+      "cac_gio_khoi_hanh_thu": [
+        "08:30:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 277,
+          "TEN": "Điểm mô phỏng MP-S0277",
+          "KHOANG_CACH_M": 112.3
+        },
+        {
+          "MA_DIEM_DUNG": 278,
+          "TEN": "Điểm mô phỏng MP-S0278",
+          "KHOANG_CACH_M": 148.0
+        },
+        {
+          "MA_DIEM_DUNG": 247,
+          "TEN": "Điểm mô phỏng MP-S0247",
+          "KHOANG_CACH_M": 186.4
+        },
+        {
+          "MA_DIEM_DUNG": 246,
+          "TEN": "Điểm mô phỏng MP-S0246",
+          "KHOANG_CACH_M": 210.8
+        },
+        {
+          "MA_DIEM_DUNG": 248,
+          "TEN": "Điểm mô phỏng MP-S0248",
+          "KHOANG_CACH_M": 450.2
+        },
+        {
+          "MA_DIEM_DUNG": 279,
+          "TEN": "Điểm mô phỏng MP-S0279",
+          "KHOANG_CACH_M": 504.0
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 321,
+          "TEN": "Aeon Long Biên (MP-S0321)",
+          "KHOANG_CACH_M": 108.3
+        },
+        {
+          "MA_DIEM_DUNG": 322,
+          "TEN": "Điểm mô phỏng MP-S0322",
+          "KHOANG_CACH_M": 201.7
+        },
+        {
+          "MA_DIEM_DUNG": 330,
+          "TEN": "Điểm mô phỏng MP-S0330",
+          "KHOANG_CACH_M": 222.0
+        },
+        {
+          "MA_DIEM_DUNG": 331,
+          "TEN": "Điểm mô phỏng MP-S0331",
+          "KHOANG_CACH_M": 289.5
+        },
+        {
+          "MA_DIEM_DUNG": 467,
+          "TEN": "Điểm mô phỏng MP-S0467",
+          "KHOANG_CACH_M": 327.3
+        },
+        {
+          "MA_DIEM_DUNG": 329,
+          "TEN": "Điểm mô phỏng MP-S0329",
+          "KHOANG_CACH_M": 340.8
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 7,
+        "den": 11
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB08",
+      "loai": [
+        "PHUONG_AN_THAY_THE"
+      ],
+      "diem_di": {
+        "ma": "THANH_XUAN",
+        "ten": "Thanh Xuân (Ngã Tư Sở)",
+        "vi_do": 21.003,
+        "kinh_do": 105.82
+      },
+      "diem_den": {
+        "ma": "TAY_HO",
+        "ten": "Tây Hồ (đường Lạc Long Quân – Âu Cơ)",
+        "vi_do": 21.065,
+        "kinh_do": 105.82
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "11:00:00",
+      "cac_gio_khoi_hanh_thu": [
+        "11:00:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 38,
+          "TEN": "Ngã Tư Sở (MP-S0038)",
+          "KHOANG_CACH_M": 22.5
+        },
+        {
+          "MA_DIEM_DUNG": 526,
+          "TEN": "Điểm mô phỏng MP-S0526",
+          "KHOANG_CACH_M": 222.4
+        },
+        {
+          "MA_DIEM_DUNG": 39,
+          "TEN": "Điểm mô phỏng MP-S0039",
+          "KHOANG_CACH_M": 277.2
+        },
+        {
+          "MA_DIEM_DUNG": 37,
+          "TEN": "Điểm mô phỏng MP-S0037",
+          "KHOANG_CACH_M": 280.9
+        },
+        {
+          "MA_DIEM_DUNG": 539,
+          "TEN": "Điểm mô phỏng MP-S0539",
+          "KHOANG_CACH_M": 284.1
+        },
+        {
+          "MA_DIEM_DUNG": 219,
+          "TEN": "Điểm mô phỏng MP-S0219",
+          "KHOANG_CACH_M": 328.9
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 273,
+          "TEN": "Tây Hồ (MP-S0273)",
+          "KHOANG_CACH_M": 68.8
+        },
+        {
+          "MA_DIEM_DUNG": 369,
+          "TEN": "Điểm mô phỏng MP-S0369",
+          "KHOANG_CACH_M": 266.5
+        },
+        {
+          "MA_DIEM_DUNG": 272,
+          "TEN": "Điểm mô phỏng MP-S0272",
+          "KHOANG_CACH_M": 356.5
+        },
+        {
+          "MA_DIEM_DUNG": 271,
+          "TEN": "Điểm mô phỏng MP-S0271",
+          "KHOANG_CACH_M": 520.5
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 11,
+        "den": 4
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP022#H44",
+        "MP030#H59"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB09",
+      "loai": [
+        "CHUYEN_TUYEN"
+      ],
+      "diem_di": {
+        "ma": "BX_NUOC_NGAM",
+        "ten": "Bến xe Nước Ngầm",
+        "vi_do": 20.9645,
+        "kinh_do": 105.8425
+      },
+      "diem_den": {
+        "ma": "CAU_GIAY",
+        "ten": "Cầu Giấy (công viên Cầu Giấy)",
+        "vi_do": 21.031,
+        "kinh_do": 105.796
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "06:45:00",
+      "cac_gio_khoi_hanh_thu": [
+        "06:45:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 238,
+          "TEN": "Bến xe Nước Ngầm (MP-S0238)",
+          "KHOANG_CACH_M": 49.2
+        },
+        {
+          "MA_DIEM_DUNG": 753,
+          "TEN": "Điểm mô phỏng MP-S0753",
+          "KHOANG_CACH_M": 109.0
+        },
+        {
+          "MA_DIEM_DUNG": 431,
+          "TEN": "Điểm mô phỏng MP-S0431",
+          "KHOANG_CACH_M": 148.8
+        },
+        {
+          "MA_DIEM_DUNG": 430,
+          "TEN": "Điểm mô phỏng MP-S0430",
+          "KHOANG_CACH_M": 153.6
+        },
+        {
+          "MA_DIEM_DUNG": 629,
+          "TEN": "Điểm mô phỏng MP-S0629",
+          "KHOANG_CACH_M": 193.1
+        },
+        {
+          "MA_DIEM_DUNG": 513,
+          "TEN": "Điểm mô phỏng MP-S0513",
+          "KHOANG_CACH_M": 223.9
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 106,
+          "TEN": "Công viên Cầu Giấy (MP-S0106)",
+          "KHOANG_CACH_M": 116.3
+        },
+        {
+          "MA_DIEM_DUNG": 765,
+          "TEN": "Điểm mô phỏng MP-S0765",
+          "KHOANG_CACH_M": 324.2
+        },
+        {
+          "MA_DIEM_DUNG": 116,
+          "TEN": "Điểm mô phỏng MP-S0116",
+          "KHOANG_CACH_M": 334.0
+        },
+        {
+          "MA_DIEM_DUNG": 107,
+          "TEN": "Điểm mô phỏng MP-S0107",
+          "KHOANG_CACH_M": 339.9
+        },
+        {
+          "MA_DIEM_DUNG": 102,
+          "TEN": "Điểm mô phỏng MP-S0102",
+          "KHOANG_CACH_M": 354.6
+        },
+        {
+          "MA_DIEM_DUNG": 764,
+          "TEN": "Điểm mô phỏng MP-S0764",
+          "KHOANG_CACH_M": 388.1
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 16,
+        "den": 17
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP034#H68",
+        "MP040#H79"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB10",
+      "loai": [
+        "TRUC_TIEP_HOAC_CHUYEN_TUYEN"
+      ],
+      "diem_di": {
+        "ma": "DHQG",
+        "ten": "Đại học Quốc gia Hà Nội (Xuân Thủy)",
+        "vi_do": 21.038,
+        "kinh_do": 105.7826
+      },
+      "diem_den": {
+        "ma": "DHBK",
+        "ten": "Đại học Bách khoa Hà Nội",
+        "vi_do": 21.005,
+        "kinh_do": 105.8436
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "16:30:00",
+      "cac_gio_khoi_hanh_thu": [
+        "16:30:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 385,
+          "TEN": "Điểm mô phỏng MP-S0385",
+          "KHOANG_CACH_M": 159.9
+        },
+        {
+          "MA_DIEM_DUNG": 283,
+          "TEN": "Đại học Quốc gia Hà Nội (MP-S0283)",
+          "KHOANG_CACH_M": 161.3
+        },
+        {
+          "MA_DIEM_DUNG": 421,
+          "TEN": "Điểm mô phỏng MP-S0421",
+          "KHOANG_CACH_M": 187.0
+        },
+        {
+          "MA_DIEM_DUNG": 671,
+          "TEN": "Điểm mô phỏng MP-S0671",
+          "KHOANG_CACH_M": 273.6
+        },
+        {
+          "MA_DIEM_DUNG": 384,
+          "TEN": "Điểm mô phỏng MP-S0384",
+          "KHOANG_CACH_M": 295.2
+        },
+        {
+          "MA_DIEM_DUNG": 692,
+          "TEN": "Điểm mô phỏng MP-S0692",
+          "KHOANG_CACH_M": 336.3
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 28,
+          "TEN": "Đại học Bách khoa Hà Nội (MP-S0028)",
+          "KHOANG_CACH_M": 182.2
+        },
+        {
+          "MA_DIEM_DUNG": 27,
+          "TEN": "Điểm mô phỏng MP-S0027",
+          "KHOANG_CACH_M": 235.9
+        },
+        {
+          "MA_DIEM_DUNG": 133,
+          "TEN": "Điểm mô phỏng MP-S0133",
+          "KHOANG_CACH_M": 237.8
+        },
+        {
+          "MA_DIEM_DUNG": 281,
+          "TEN": "Điểm mô phỏng MP-S0281",
+          "KHOANG_CACH_M": 275.6
+        },
+        {
+          "MA_DIEM_DUNG": 241,
+          "TEN": "Điểm mô phỏng MP-S0241",
+          "KHOANG_CACH_M": 317.9
+        },
+        {
+          "MA_DIEM_DUNG": 80,
+          "TEN": "Điểm mô phỏng MP-S0080",
+          "KHOANG_CACH_M": 328.0
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 13,
+        "den": 15
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP014#H28",
+        "MP035#H69",
+        "MP040#H80"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB11",
+      "loai": [
+        "NGOAI_GIO_PHUC_VU"
+      ],
+      "diem_di": {
+        "ma": "DHBK",
+        "ten": "Đại học Bách khoa Hà Nội",
+        "vi_do": 21.005,
+        "kinh_do": 105.8436
+      },
+      "diem_den": {
+        "ma": "BX_MY_DINH",
+        "ten": "Bến xe Mỹ Đình",
+        "vi_do": 21.0282,
+        "kinh_do": 105.778
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "23:30:00",
+      "cac_gio_khoi_hanh_thu": [
+        "23:30:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 28,
+          "TEN": "Đại học Bách khoa Hà Nội (MP-S0028)",
+          "KHOANG_CACH_M": 182.2
+        },
+        {
+          "MA_DIEM_DUNG": 27,
+          "TEN": "Điểm mô phỏng MP-S0027",
+          "KHOANG_CACH_M": 235.9
+        },
+        {
+          "MA_DIEM_DUNG": 133,
+          "TEN": "Điểm mô phỏng MP-S0133",
+          "KHOANG_CACH_M": 237.8
+        },
+        {
+          "MA_DIEM_DUNG": 281,
+          "TEN": "Điểm mô phỏng MP-S0281",
+          "KHOANG_CACH_M": 275.6
+        },
+        {
+          "MA_DIEM_DUNG": 241,
+          "TEN": "Điểm mô phỏng MP-S0241",
+          "KHOANG_CACH_M": 317.9
+        },
+        {
+          "MA_DIEM_DUNG": 80,
+          "TEN": "Điểm mô phỏng MP-S0080",
+          "KHOANG_CACH_M": 328.0
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 113,
+          "TEN": "Bến xe Mỹ Đình (MP-S0113)",
+          "KHOANG_CACH_M": 57.1
+        },
+        {
+          "MA_DIEM_DUNG": 506,
+          "TEN": "Điểm mô phỏng MP-S0506",
+          "KHOANG_CACH_M": 96.2
+        },
+        {
+          "MA_DIEM_DUNG": 112,
+          "TEN": "Điểm mô phỏng MP-S0112",
+          "KHOANG_CACH_M": 153.8
+        },
+        {
+          "MA_DIEM_DUNG": 423,
+          "TEN": "Điểm mô phỏng MP-S0423",
+          "KHOANG_CACH_M": 212.9
+        },
+        {
+          "MA_DIEM_DUNG": 189,
+          "TEN": "Điểm mô phỏng MP-S0189",
+          "KHOANG_CACH_M": 224.6
+        },
+        {
+          "MA_DIEM_DUNG": 505,
+          "TEN": "Điểm mô phỏng MP-S0505",
+          "KHOANG_CACH_M": 260.1
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 15,
+        "den": 15
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP021#H42",
+        "MP033#H66"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ. Giờ 23:30 nằm ngoài mọi KHUNG_GIO (05:00–21:00) → ứng dụng cần trả 'không có chuyến'."
+    },
+    {
+      "ma_kich_ban": "KB12",
+      "loai": [
+        "CAT_BIEN_VANH_DAI_3",
+        "DIEM_DI_NGOAI_VANH_DAI_3"
+      ],
+      "diem_di": {
+        "ma": "DONG_ANH",
+        "ten": "Đông Anh (thị trấn)",
+        "vi_do": 21.137,
+        "kinh_do": 105.848
+      },
+      "diem_den": {
+        "ma": "HO_GUOM",
+        "ten": "Hồ Gươm",
+        "vi_do": 21.0287,
+        "kinh_do": 105.8524
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "07:00:00",
+      "cac_gio_khoi_hanh_thu": [
+        "07:00:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 336,
+          "TEN": "Đông Anh (MP-S0336)",
+          "KHOANG_CACH_M": 5.7
+        },
+        {
+          "MA_DIEM_DUNG": 817,
+          "TEN": "Điểm mô phỏng MP-S0817",
+          "KHOANG_CACH_M": 247.6
+        },
+        {
+          "MA_DIEM_DUNG": 337,
+          "TEN": "Điểm mô phỏng MP-S0337",
+          "KHOANG_CACH_M": 315.6
+        },
+        {
+          "MA_DIEM_DUNG": 542,
+          "TEN": "Điểm mô phỏng MP-S0542",
+          "KHOANG_CACH_M": 450.0
+        },
+        {
+          "MA_DIEM_DUNG": 338,
+          "TEN": "Điểm mô phỏng MP-S0338",
+          "KHOANG_CACH_M": 481.4
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 18,
+          "TEN": "Hồ Gươm (MP-S0018)",
+          "KHOANG_CACH_M": 116.7
+        },
+        {
+          "MA_DIEM_DUNG": 84,
+          "TEN": "Điểm mô phỏng MP-S0084",
+          "KHOANG_CACH_M": 302.2
+        },
+        {
+          "MA_DIEM_DUNG": 708,
+          "TEN": "Điểm mô phỏng MP-S0708",
+          "KHOANG_CACH_M": 313.9
+        },
+        {
+          "MA_DIEM_DUNG": 17,
+          "TEN": "Điểm mô phỏng MP-S0017",
+          "KHOANG_CACH_M": 357.6
+        },
+        {
+          "MA_DIEM_DUNG": 19,
+          "TEN": "Điểm mô phỏng MP-S0019",
+          "KHOANG_CACH_M": 373.6
+        },
+        {
+          "MA_DIEM_DUNG": 571,
+          "TEN": "Điểm mô phỏng MP-S0571",
+          "KHOANG_CACH_M": 394.8
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 5,
+        "den": 10
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP018#H35"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    },
+    {
+      "ma_kich_ban": "KB14",
+      "loai": [
+        "THAY_THE_KB08"
+      ],
+      "diem_di": {
+        "ma": "THANH_XUAN",
+        "ten": "Thanh Xuân (Ngã Tư Sở)",
+        "vi_do": 21.003,
+        "kinh_do": 105.82
+      },
+      "diem_den": {
+        "ma": "HO_TAY_THANH_NIEN",
+        "ten": "Hồ Tây – đường Thanh Niên",
+        "vi_do": 21.0465,
+        "kinh_do": 105.8375
+      },
+      "do_chinh_xac_toa_do": "XAP_XI (hiểu biết chung, sai số ước ~100–300 m; chưa đối chiếu nguồn chính thức)",
+      "ngay_dich_vu_du_kien": "2026-06-15",
+      "gio_khoi_hanh_du_kien": "11:00:00",
+      "cac_gio_khoi_hanh_thu": [
+        "11:00:00"
+      ],
+      "ban_kinh_tim_diem_dung_m": 600,
+      "diem_dung_gan_diem_di": [
+        {
+          "MA_DIEM_DUNG": 38,
+          "TEN": "Ngã Tư Sở (MP-S0038)",
+          "KHOANG_CACH_M": 22.5
+        },
+        {
+          "MA_DIEM_DUNG": 526,
+          "TEN": "Điểm mô phỏng MP-S0526",
+          "KHOANG_CACH_M": 222.4
+        },
+        {
+          "MA_DIEM_DUNG": 39,
+          "TEN": "Điểm mô phỏng MP-S0039",
+          "KHOANG_CACH_M": 277.2
+        },
+        {
+          "MA_DIEM_DUNG": 37,
+          "TEN": "Điểm mô phỏng MP-S0037",
+          "KHOANG_CACH_M": 280.9
+        },
+        {
+          "MA_DIEM_DUNG": 539,
+          "TEN": "Điểm mô phỏng MP-S0539",
+          "KHOANG_CACH_M": 284.1
+        },
+        {
+          "MA_DIEM_DUNG": 219,
+          "TEN": "Điểm mô phỏng MP-S0219",
+          "KHOANG_CACH_M": 328.9
+        }
+      ],
+      "diem_dung_gan_diem_den": [
+        {
+          "MA_DIEM_DUNG": 261,
+          "TEN": "Điểm mô phỏng MP-S0261",
+          "KHOANG_CACH_M": 86.8
+        },
+        {
+          "MA_DIEM_DUNG": 372,
+          "TEN": "Điểm mô phỏng MP-S0372",
+          "KHOANG_CACH_M": 107.3
+        },
+        {
+          "MA_DIEM_DUNG": 260,
+          "TEN": "Điểm mô phỏng MP-S0260",
+          "KHOANG_CACH_M": 269.1
+        },
+        {
+          "MA_DIEM_DUNG": 639,
+          "TEN": "Điểm mô phỏng MP-S0639",
+          "KHOANG_CACH_M": 271.9
+        },
+        {
+          "MA_DIEM_DUNG": 262,
+          "TEN": "Điểm mô phỏng MP-S0262",
+          "KHOANG_CACH_M": 337.6
+        },
+        {
+          "MA_DIEM_DUNG": 640,
+          "TEN": "Điểm mô phỏng MP-S0640",
+          "KHOANG_CACH_M": 377.4
+        }
+      ],
+      "so_diem_dung_gan": {
+        "di": 11,
+        "den": 12
+      },
+      "qa_lien_thong_tinh": "REACHABLE_STATIC",
+      "huong_tuyen_qua_ca_hai_dau_tinh": [
+        "MP022#H44",
+        "MP030#H59"
+      ],
+      "kha_thi_theo_thoi_gian": "NOT_TESTED",
+      "ghi_chu": "Không tính trước hành trình hay điểm TOPSIS. Liên thông tĩnh ≠ khả thi theo giờ."
+    }
+  ]
+}

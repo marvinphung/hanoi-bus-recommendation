@@ -1,0 +1,325 @@
+{
+  "cap_nhat": "2026-12-08T14:35:02+00:00",
+  "so_nguon_da_thu": 12,
+  "nguon": [
+    {
+      "ten_nguon": "World Bank – Hanoi GTFS, midday (MD)",
+      "trang_url": "https://datacatalog.worldbank.org/search/dataset/0038236/hanoi-vietnam-general-transit-feed-specification-gtfs",
+      "url_tai_that": "https://raw.githubusercontent.com/Promagicshow95/plugin_MIDOC/081a64f13b1806e2d8bce6d878f2ad3c32cf9e4a/gama.extension.GTFS/models/GTFS/includes/hanoi_gtfs_pm/",
+      "nha_cung_cap_goc": "World Bank Group (Development Data Hub), dataset 0038236",
+      "giay_phep": "CC BY 4.0",
+      "thuoc_tinh_trich_dan": "© World Bank Group, CC BY 4.0",
+      "ngay_truy_xuat": "2026-12-08T14:05:41+00:00",
+      "ngay_cong_bo": "2020-06-12",
+      "hieu_luc_dich_vu": "2018-01-01 → 2018-12-31",
+      "truong_co_san": [
+        "routes.txt",
+        "stops.txt",
+        "trips.txt",
+        "stop_times.txt",
+        "calendar.txt"
+      ],
+      "pham_vi_dia_ly": {
+        "vi_do": [
+          20.613893,
+          21.371821
+        ],
+        "kinh_do": [
+          105.389501,
+          106.075469
+        ]
+      },
+      "so_tuyen_route_id": 224,
+      "so_diem_dung": 7670,
+      "so_chuyen": 6713,
+      "trang_thai": "downloaded (qua bản sao)",
+      "han_che": [
+        "Lịch FULLW 2018-01-01→2018-12-31 (lịch sử)",
+        "Không có agency/shapes/fare/frequencies/calendar_dates",
+        "stop_name là mã giữ chỗ STOP_*",
+        "Không có điểm dừng dùng chung giữa các route_id (stop_id gắn theo route_id)",
+        "Giờ chạy đều, không có thời gian dừng, thời gian chuyến giống hệt nhau → nhiều khả năng sinh từ mô hình",
+        "Tải qua bản sao bên thứ ba; không đối chiếu được sha256 với tệp gốc World Bank (máy build không truy cập được datacatalogfiles.worldbank.org)"
+      ],
+      "nhat_ky_thu": [
+        {
+          "source_key": "wb_hanoi_gtfs_md",
+          "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038236/1/DR0046583/hanoi_gtfs_md.zip",
+          "kind": "zip",
+          "note": "URL gốc của World Bank",
+          "time": "2026-12-08T14:05:03+00:00",
+          "status": "inaccessible",
+          "reason": "ProxyError: HTTPSConnectionPool(host='datacatalogfiles.worldbank.org', port=443): Max retries exceeded with url: /ddh-published/0038236/1/DR0046583/hanoi_gtfs_md.zip (Cause"
+        },
+        {
+          "source_key": "wb_hanoi_gtfs_md",
+          "url": "https://hub.tumidata.org/dataset/be4bd93d-df74-4836-ad4b-2d9d1504fa70/resource/4b9a9939-ff2a-4fe9-985f-63b927b39655/download/hanoi_gtfs_md.zip",
+          "kind": "zip",
+          "note": "Bản sao của TUMI Datahub",
+          "time": "2026-12-08T14:05:22+00:00",
+          "status": "inaccessible",
+          "reason": "ProxyError: HTTPSConnectionPool(host='hub.tumidata.org', port=443): Max retries exceeded with url: /dataset/be4bd93d-df74-4836-ad4b-2d9d1504fa70/resource/4b9a9939-ff2a-4fe9"
+        },
+        {
+          "source_key": "wb_hanoi_gtfs_md",
+          "url": "https://raw.githubusercontent.com/Promagicshow95/plugin_MIDOC/081a64f13b1806e2d8bce6d878f2ad3c32cf9e4a/gama.extension.GTFS/models/GTFS/includes/hanoi_gtfs_pm/",
+          "kind": "files",
+          "note": "Bản sao bên thứ ba trên GitHub (thư mục tên 'hanoi_gtfs_pm' nhưng nội dung là feed MD: trip_id *_MD_*, giờ 09:30–18:58)",
+          "time": "2026-12-08T14:05:41+00:00",
+          "status": "downloaded",
+          "files": [
+            "calendar.txt",
+            "routes.txt",
+            "stops.txt",
+            "trips.txt",
+            "stop_times.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "ten_nguon": "World Bank – Hanoi GTFS, morning (AM)",
+      "trang_url": "https://datacatalog.worldbank.org/search/dataset/0038236/hanoi-vietnam-general-transit-feed-specification-gtfs",
+      "url_tai_that": "https://raw.githubusercontent.com/LongAloso/hanoi-busmap-web/d8706cfcad78dc4d4a88697f1b05e9f4e5d728f6/data/gtfs/hanoi_gtfs_am.zip",
+      "nha_cung_cap_goc": "World Bank Group (Development Data Hub), dataset 0038236",
+      "giay_phep": "CC BY 4.0",
+      "thuoc_tinh_trich_dan": "© World Bank Group, CC BY 4.0",
+      "ngay_truy_xuat": "2026-12-08T14:06:20+00:00",
+      "ngay_cong_bo": "2020-06-12",
+      "hieu_luc_dich_vu": "2018-01-01 → 2018-12-31",
+      "truong_co_san": [
+        "routes.txt",
+        "stops.txt",
+        "trips.txt",
+        "stop_times.txt",
+        "calendar.txt"
+      ],
+      "pham_vi_dia_ly": {
+        "vi_do": [
+          20.651359,
+          21.371821
+        ],
+        "kinh_do": [
+          105.389501,
+          106.075469
+        ]
+      },
+      "so_tuyen_route_id": 224,
+      "so_diem_dung": 6495,
+      "so_chuyen": 3024,
+      "trang_thai": "partial (qua bản sao; 31 route_id lỗi)",
+      "han_che": [
+        "Lịch FULLW 2018-01-01→2018-12-31 (lịch sử)",
+        "Không có agency/shapes/fare/frequencies/calendar_dates",
+        "stop_name là mã giữ chỗ STOP_*",
+        "Không có điểm dừng dùng chung giữa các route_id (stop_id gắn theo route_id)",
+        "Giờ chạy đều, không có thời gian dừng, thời gian chuyến giống hệt nhau → nhiều khả năng sinh từ mô hình",
+        "Tải qua bản sao bên thứ ba; không đối chiếu được sha256 với tệp gốc World Bank (máy build không truy cập được datacatalogfiles.worldbank.org)",
+        "31 route_id có stop_times tham chiếu điểm dừng của route khác (lỗi dữ liệu) – chuyến của chúng bị loại"
+      ],
+      "nhat_ky_thu": [
+        {
+          "source_key": "wb_hanoi_gtfs_am",
+          "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038236/1/DR0046582/hanoi_gtfs_am.zip",
+          "kind": "zip",
+          "note": "URL gốc của World Bank",
+          "time": "2026-12-08T14:05:43+00:00",
+          "status": "inaccessible",
+          "reason": "ProxyError: HTTPSConnectionPool(host='datacatalogfiles.worldbank.org', port=443): Max retries exceeded with url: /ddh-published/0038236/1/DR0046582/hanoi_gtfs_am.zip (Cause"
+        },
+        {
+          "source_key": "wb_hanoi_gtfs_am",
+          "url": "https://hub.tumidata.org/dataset/gtfs-hanoi-morning",
+          "kind": "zip",
+          "note": "Trang TUMI Datahub (AM)",
+          "time": "2026-12-08T14:06:01+00:00",
+          "status": "inaccessible",
+          "reason": "ProxyError: HTTPSConnectionPool(host='hub.tumidata.org', port=443): Max retries exceeded with url: /dataset/gtfs-hanoi-morning (Caused by ProxyError('Unable to connect to p"
+        },
+        {
+          "source_key": "wb_hanoi_gtfs_am",
+          "url": "https://raw.githubusercontent.com/LongAloso/hanoi-busmap-web/d8706cfcad78dc4d4a88697f1b05e9f4e5d728f6/data/gtfs/hanoi_gtfs_am.zip",
+          "kind": "zip",
+          "note": "Bản sao bên thứ ba trên GitHub; tệp zip có dấu thời gian nội bộ 2024-01-22 (trùng ngày TUMI tạo tài nguyên)",
+          "time": "2026-12-08T14:06:20+00:00",
+          "sha256_zip": "45ce53eaa54f775a8b1b8b225d382632056d424ecfd52b5202cd577ccb8ad564",
+          "status": "downloaded",
+          "files": [
+            "stops.txt",
+            "stop_times.txt",
+            "routes.txt",
+            "calendar.txt",
+            "trips.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "ten_nguon": "World Bank – Hanoi GTFS, afternoon (PM)",
+      "trang_url": "https://datacatalog.worldbank.org/search/dataset/0038236/hanoi-vietnam-general-transit-feed-specification-gtfs",
+      "url_tai_that": null,
+      "nha_cung_cap_goc": "World Bank Group (Development Data Hub), dataset 0038236",
+      "giay_phep": "CC BY 4.0",
+      "thuoc_tinh_trich_dan": "© World Bank Group, CC BY 4.0",
+      "ngay_truy_xuat": null,
+      "ngay_cong_bo": "2020-06-12",
+      "hieu_luc_dich_vu": null,
+      "truong_co_san": null,
+      "pham_vi_dia_ly": {
+        "vi_do": null,
+        "kinh_do": null
+      },
+      "so_tuyen_route_id": null,
+      "so_diem_dung": null,
+      "so_chuyen": null,
+      "trang_thai": "unavailable",
+      "han_che": [
+        "URL gốc bị chặn từ máy build; không tìm thấy bản sao công khai"
+      ],
+      "nhat_ky_thu": [
+        {
+          "source_key": "wb_hanoi_gtfs_pm",
+          "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038236/1/DR0046584/hanoi_gtfs_pm.zip",
+          "kind": "zip",
+          "note": "URL gốc của World Bank",
+          "time": "2026-12-08T14:06:21+00:00",
+          "status": "inaccessible",
+          "reason": "ProxyError: HTTPSConnectionPool(host='datacatalogfiles.worldbank.org', port=443): Max retries exceeded with url: /ddh-published/0038236/1/DR0046584/hanoi_gtfs_pm.zip (Cause"
+        },
+        {
+          "source_key": "wb_hanoi_gtfs_pm",
+          "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038236/1/DR0046584/hanoi_gtfs_pm.zip",
+          "kind": "zip",
+          "note": "URL gốc của World Bank",
+          "time": "2026-12-08T14:29:00+00:00",
+          "status": "inaccessible",
+          "reason": "ProxyError: HTTPSConnectionPool(host='datacatalogfiles.worldbank.org', port=443): Max retries exceeded with url: /ddh-published/0038236/1/DR0046584/hanoi_gtfs_pm.zip (Cause"
+        },
+        {
+          "source_key": "wb_hanoi_gtfs_pm",
+          "url": "https://datacatalogfiles.worldbank.org/ddh-published/0038236/1/DR0046584/hanoi_gtfs_pm.zip",
+          "kind": "zip",
+          "note": "URL gốc của World Bank",
+          "time": "2026-12-08T14:33:48+00:00",
+          "status": "inaccessible",
+          "reason": "ProxyError: HTTPSConnectionPool(host='datacatalogfiles.worldbank.org', port=443): Max retries exceeded with url: /ddh-published/0038236/1/DR0046584/hanoi_gtfs_pm.zip (Cause"
+        }
+      ]
+    },
+    {
+      "ten_nguon": "OpenStreetMap – mạng đường Hà Nội (bản cache Overpass/OSMnx, network_type=drive)",
+      "trang_url": "https://github.com/dung06coder/hanoi-bus-routing",
+      "url_tai_that": "https://raw.githubusercontent.com/dung06coder/hanoi-bus-routing/181f552f23b8352c270668f583b52a2e849a99c4/backend/cache/",
+      "nha_cung_cap_goc": "OpenStreetMap contributors",
+      "giay_phep": "ODbL 1.0 – © OpenStreetMap contributors",
+      "ngay_cong_bo": "2026-05-18T14:45:00Z",
+      "trang_thai": "downloaded (bản cache Overpass do bên thứ ba lưu)",
+      "pham_vi_dia_ly": "Toàn TP Hà Nội (4 ô), network_type=drive",
+      "han_che": [
+        "Chỉ có mạng đường cho xe (không có footway/vỉa hè riêng) → khoảng cách đi bộ thiên lớn (bảo thủ)",
+        "Không có quan hệ tuyến buýt (route=bus) và nút bus_stop trong bản cache"
+      ],
+      "nhat_ky_thu": [
+        {
+          "source_key": "osm_overpass_roads_2026_05_18",
+          "url": "https://raw.githubusercontent.com/dung06coder/hanoi-bus-routing/181f552f23b8352c270668f583b52a2e849a99c4/backend/cache/4c0dd5184ed8691d11718ceba8791a3be0fee7bb.json",
+          "kind": "file",
+          "time": "2026-12-08T14:06:39+00:00",
+          "status": "downloaded"
+        },
+        {
+          "source_key": "osm_overpass_roads_2026_05_18",
+          "url": "https://raw.githubusercontent.com/dung06coder/hanoi-bus-routing/181f552f23b8352c270668f583b52a2e849a99c4/backend/cache/5fe19e3fb682d4eefd003690cd9ed6f8bbc5bd3a.json",
+          "kind": "file",
+          "time": "2026-12-08T14:06:41+00:00",
+          "status": "downloaded"
+        },
+        {
+          "source_key": "osm_overpass_roads_2026_05_18",
+          "url": "https://raw.githubusercontent.com/dung06coder/hanoi-bus-routing/181f552f23b8352c270668f583b52a2e849a99c4/backend/cache/995842ee6966995487c2004fe1b9853e529b80a3.json",
+          "kind": "file",
+          "time": "2026-12-08T14:06:44+00:00",
+          "status": "downloaded"
+        },
+        {
+          "source_key": "osm_overpass_roads_2026_05_18",
+          "url": "https://raw.githubusercontent.com/dung06coder/hanoi-bus-routing/181f552f23b8352c270668f583b52a2e849a99c4/backend/cache/d64df5405656003d246ebacc3ac5e4138989b41b.json",
+          "kind": "file",
+          "time": "2026-12-08T14:06:45+00:00",
+          "status": "downloaded"
+        },
+        {
+          "source_key": "overpass_live",
+          "url": "https://overpass-api.de/api/interpreter",
+          "kind": "probe",
+          "time": "2026-12-08T14:06:48+00:00",
+          "status": "inaccessible",
+          "reason": "ProxyError: HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/status (Caused by ProxyError('Unable to connect to proxy', OSError('T"
+        }
+      ]
+    },
+    {
+      "ten_nguon": "TUMI Datahub – gtfs-hanoi",
+      "trang_url": "https://hub.tumidata.org/dataset/gtfs-hanoi",
+      "giay_phep": "Không ghi rõ trên TUMI; nguồn gốc World Bank (CC BY 4.0)",
+      "trang_thai": "inaccessible (từ máy build: proxy từ chối kết nối)",
+      "ghi_chu": "Trang đọc được qua công cụ web; tệp tải về không truy cập được từ shell."
+    },
+    {
+      "ten_nguon": "BusMaps – Hanoi GTFS",
+      "trang_url": "https://busmaps.com/en/vietnam/Transport-Hanoi/hanoi-gtfs",
+      "trang_thai": "paid (chỉ 'Request this dataset' / báo giá – bỏ qua theo ngân sách 0 đồng)",
+      "ghi_chu": "Trang công bố lịch 2026-07-09→2027-12-31, 164 tuyến, 4.794 điểm dừng (bus + metro) – mới hơn nhiều so với dữ liệu dùng ở đây."
+    },
+    {
+      "ten_nguon": "timbus.vn (Transerco)",
+      "trang_url": "https://timbus.vn/",
+      "trang_thai": "unavailable",
+      "ghi_chu": "Chỉ có giao diện tra cứu; không có tệp tải/API công khai được công bố; shell bị chặn. Không thu thập tự động."
+    },
+    {
+      "ten_nguon": "transerco.com.vn",
+      "trang_url": "https://transerco.com.vn/",
+      "trang_thai": "inaccessible (shell bị chặn)",
+      "ghi_chu": "Không thu thập."
+    },
+    {
+      "ten_nguon": "Geofabrik Vietnam extract",
+      "trang_url": "https://download.geofabrik.de/asia/vietnam.html",
+      "trang_thai": "inaccessible (shell bị chặn)"
+    },
+    {
+      "ten_nguon": "Biểu giá vé QĐ 18/2014/QĐ-UBND và QĐ 5290/QĐ-UBND (09/10/2024)",
+      "trang_url": "https://hoatieu.vn/phap-luat/gia-ve-xe-bus-ha-noi-210942",
+      "nguon_doi_chieu": [
+        "https://vnexpress.net/ha-noi-tang-gia-ve-xe-buyt-4802553.html",
+        "https://thoibaotaichinhvietnam.vn/gia-ve-xe-buyt-ha-noi-tang-tu-14-den-55-161455.html",
+        "https://tapchitoaan.vn/ha-noi-tang-gia-ve-xe-buyt-co-tro-gia-tu-ngay-11112098.html"
+      ],
+      "trang_thai": "downloaded (đọc qua công cụ web; số liệu nhập tay vào config/estimation.yaml)",
+      "giay_phep": "Văn bản hành chính/tin báo – chỉ trích số liệu",
+      "han_che": [
+        "Chưa đối chiếu bản gốc quyết định trên cổng văn bản pháp luật",
+        "Giá vé tháng 2024 chỉ ghi các mức tìm thấy trong tin báo"
+      ]
+    },
+    {
+      "ten_nguon": "Mô tả hướng tuyến Vành đai 3 (CT.37, ~65 km)",
+      "trang_url": "https://en.wikipedia.org/wiki/Ringway_3_(Hanoi)",
+      "nguon_doi_chieu": [
+        "https://thuviennhadat.vn/bat-dong-san/thoi-gian-thu-phi-vanh-dai-3-va-dai-lo-thang-long-da-co-hay-khong-17698.html"
+      ],
+      "trang_thai": "downloaded (đọc qua công cụ web; dùng để chọn đoạn OSM và kiểm tra chu vi)"
+    },
+    {
+      "ten_nguon": "Kho GitHub khác đã khảo sát (không dùng)",
+      "trang_url": [
+        "https://github.com/daivuongktx13/DSA.HanoiBusRoute",
+        "https://github.com/LeVDuan/Hanoi_bus",
+        "https://github.com/solibia/bus_network"
+      ],
+      "trang_thai": "incompatible",
+      "ghi_chu": "Không rõ giấy phép/niên đại hoặc định dạng không phải GTFS; không đưa vào để tránh trộn snapshot không tương thích."
+    }
+  ]
+}

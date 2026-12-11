@@ -1,0 +1,75 @@
+{
+  "generated": "2026-12-08T14:34:06+00:00",
+  "files": [
+    {
+      "path": "data/raw/gtfs/hanoi_gtfs_am/calendar.txt",
+      "bytes": 126,
+      "sha256": "358c3692e7fb5c68ea65940c044f3ef2b6811fbdaab0301127014741ca738e0a"
+    },
+    {
+      "path": "data/raw/gtfs/hanoi_gtfs_am/routes.txt",
+      "bytes": 7545,
+      "sha256": "6eb8be3c1591a85f04cd4d7b52de454e2d99c9a8365202eb6b02b8f02d0dec76"
+    },
+    {
+      "path": "data/raw/gtfs/hanoi_gtfs_am/stop_times.txt",
+      "bytes": 4452131,
+      "sha256": "3ef2aadcfc607717537999903e66fdb42dab83b0fb515b4411aefaece45002c6"
+    },
+    {
+      "path": "data/raw/gtfs/hanoi_gtfs_am/stops.txt",
+      "bytes": 306108,
+      "sha256": "80b98397a859c2f8e348e0fc1a3e8522d024e3017956f890b58bf06284063cd7"
+    },
+    {
+      "path": "data/raw/gtfs/hanoi_gtfs_am/trips.txt",
+      "bytes": 79049,
+      "sha256": "b65bdb1fe9e8495d3d2e9060f25567837fc710046cc9c8764aa778d8efb2042c"
+    },
+    {
+      "path": "data/raw/gtfs/hanoi_gtfs_md/calendar.txt",
+      "bytes": 126,
+      "sha256": "358c3692e7fb5c68ea65940c044f3ef2b6811fbdaab0301127014741ca738e0a"
+    },
+    {
+      "path": "data/raw/gtfs/hanoi_gtfs_md/routes.txt",
+      "bytes": 7545,
+      "sha256": "6eb8be3c1591a85f04cd4d7b52de454e2d99c9a8365202eb6b02b8f02d0dec76"
+    },
+    {
+      "path": "data/raw/gtfs/hanoi_gtfs_md/stop_times.txt",
+      "bytes": 10053684,
+      "sha256": "d652904fe681f9e71aba2b595e02fd02afdbde6f67fec03bc7e68c82a05c7464"
+    },
+    {
+      "path": "data/raw/gtfs/hanoi_gtfs_md/stops.txt",
+      "bytes": 362379,
+      "sha256": "8b78c62ee0a3dec1a90f717e13d52c87805194ba3bba199e806439eb8456875d"
+    },
+    {
+      "path": "data/raw/gtfs/hanoi_gtfs_md/trips.txt",
+      "bytes": 177599,
+      "sha256": "fe5bd96c4d357252d870d704a4a7ba3899cf14577d358d9f05b65c13a4f52636"
+    },
+    {
+      "path": "data/raw/osm/4c0dd5184ed8691d11718ceba8791a3be0fee7bb.json.gz",
+      "bytes": 4341337,
+      "sha256": "f959d2a4e64b64437e369cff3d9fb6521330c33067d7f5dc49de3439e66cb549"
+    },
+    {
+      "path": "data/raw/osm/5fe19e3fb682d4eefd003690cd9ed6f8bbc5bd3a.json.gz",
+      "bytes": 6501452,
+      "sha256": "f01643412bc5b75dba85e2170b4c5ac0cb95832f8f84886a1544663e2ad85b64"
+    },
+    {
+      "path": "data/raw/osm/995842ee6966995487c2004fe1b9853e529b80a3.json.gz",
+      "bytes": 1355920,
+      "sha256": "066aadcb702ec723f4379059fb10861c68df070c18ff2022dee049d65043a801"
+    },
+    {
+      "path": "data/raw/osm/d64df5405656003d246ebacc3ac5e4138989b41b.json.gz",
+      "bytes": 4504677,
+      "sha256": "a0602d89613b2f4dabd8b8e098d0e1346b5b10b8ff4818d8e7da522bee62b17b"
+    }
+  ]
+}

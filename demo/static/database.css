@@ -1,0 +1,42 @@
+.db-layout {display:grid;grid-template-columns:243px minmax(0,1fr);min-height:calc(100dvh - var(--nav-header));background:#f5f8fc}
+.db-sidebar {background:white;border-right:1px solid var(--nav-border);padding:20px 12px}
+.db-sidebar h2 {font-size:16px;margin:0 0 10px}
+.db-sidebar input,.db-main input,.db-main select {max-width:100%;height:34px;border:1px solid #d8e2ed;border-radius:6px;color:#172c44;background:white;padding:0 7px;font:inherit}
+#dbTables {display:grid;gap:3px;margin-top:13px}
+#dbTables button {font:600 11px ui-monospace,monospace;border:0;padding:8px 5px;text-align:left;background:white;color:#28405b;border-radius:6px;overflow-wrap:anywhere}
+#dbTables button:hover,#dbTables button.active {background:#e6f0ff;color:#124d98}
+#dbTables small {display:block;font:10px system-ui;color:#526a83;margin-top:3px}
+.db-main {padding:20px;min-width:0}
+.db-header {display:flex;gap:12px;align-items:start;justify-content:space-between;margin-bottom:15px;flex-wrap:wrap}
+.db-header h1,.db-table-head h2 {margin:0;font-size:23px;letter-spacing:-.035em;overflow-wrap:anywhere}
+.db-header p {font-size:12px;color:#516579;margin:3px 0}
+.db-tools {display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-bottom:8px;font-size:12px}
+.db-tools button,.db-action,.db-link {padding:6px 9px;border:1px solid #d7e2ef;background:#fff;color:#144e92;border-radius:6px;font-size:12px}
+.db-tools button.active,.db-tools button:hover,.db-action:hover {background:#e4efff}
+.db-link {padding:2px 5px}
+#erd {height:clamp(370px,65vh,760px);background-color:#fff;background-image:radial-gradient(#dae4f0 1px, transparent 1px);background-size:18px 18px;border:1px solid #d9e4f0;border-radius:9px}
+.db-caption,#dbNotice {font-size:12px;color:#52677c}
+#erdDetail {font-size:12px;display:grid;gap:7px}
+.db-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:7px;margin:10px 0}
+.db-stat {padding:11px;background:white;border:1px solid #e0e7ef;border-radius:7px;font-size:12px}
+.db-stat strong {display:block;font-size:19px}
+.db-table-head {display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:0 0 9px}
+.db-scroll {overflow:auto;max-height:60vh;border:1px solid #dce5f0;border-radius:7px;background:#fff;margin:7px 0}
+.db-scroll table {border-collapse:collapse;width:max-content;min-width:100%;font-size:12px}
+.db-scroll th,.db-scroll td {text-align:left;border-bottom:1px solid #e3ebf4;padding:7px 8px;max-width:340px;overflow-wrap:anywhere}
+.db-scroll th {position:sticky;top:0;background:#eef4fa;z-index:1;white-space:nowrap}
+.db-scroll th button {border:0;background:none;color:#1b528f;padding:0}
+.db-scroll td button {margin-left:4px}
+.db-scroll .null {color:#637991;font-family:monospace}
+.db-sql {white-space:pre-wrap;background:white;padding:12px;border:1px solid #dce5f0;overflow:auto;max-height:65vh}
+#dbEntity {background:white;border:1px solid #dce5f0;border-radius:8px;padding:12px;margin-top:12px}
+#dbDomainMap {height:410px;background:#ededdf;border-radius:7px;margin:9px 0}
+.popup-choice {display:block;margin-top:4px;padding:3px 7px;border:1px solid #b8cbe0;border-radius:4px;background:#f5f9ff;color:#123960}
+@media(max-width:740px){
+ .nav-header {gap:8px}.nav-tabs{gap:6px}.nav-tabs .tab{font-size:10px}
+ .db-layout {display:block}.db-sidebar{padding:8px}.db-sidebar h2{margin-bottom:3px}
+ #dbTables{display:flex;overflow-x:auto;max-width:100%;margin-top:5px}
+ #dbTables button{flex:none}
+ .db-main{padding:9px}.db-header h1,.db-table-head h2{font-size:19px}
+ #erd{height:52vh}
+}

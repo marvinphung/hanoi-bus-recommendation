@@ -1,0 +1,96 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hà Nội Bus · Hệ trợ giúp quyết định</title><link rel="stylesheet" href="/vendor/leaflet/leaflet.css"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/navigation.css"><link rel="stylesheet" href="/database.css"></head><body>
+<header class="nav-header">
+  <div class="nav-brand"><span class="nav-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="3" width="14" height="16" rx="3"/><path d="M5 12h14M8 19v2m8-2v2M10 6h4"/><circle cx="8.5" cy="15.5" r=".5"/><circle cx="15.5" cy="15.5" r=".5"/></svg></span><strong>Hà Nội Bus</strong></div>
+  <nav class="nav-tabs" aria-label="Chế độ hiển thị"><button id="tabUser" class="tab active" aria-pressed="true">Tìm lộ trình</button><button id="tabFlow" class="tab" aria-pressed="false">Quy trình xử lý</button><button id="tabDb" class="tab" aria-pressed="false">Cơ sở dữ liệu</button></nav>
+  <button class="source-button" id="sourceInfo" type="button" aria-label="Nguồn dữ liệu và giới hạn" title="Nguồn dữ liệu và giới hạn">ⓘ</button>
+</header>
+<main class="nav-main">
+<div id="userView">
+  <div class="navigation-layout">
+    <aside class="trip-sidebar" aria-label="Lập hành trình">
+      <div class="trip-setup">
+        <h1>Lập hành trình</h1>
+        <form id="form">
+          <div class="place-fields">
+            <div class="place-field">
+              <span class="place-dot start-dot" aria-hidden="true"></span>
+              <div class="place-text"><label for="originQuery">Điểm xuất phát</label><input id="originQuery" type="search" placeholder="Tên địa điểm hoặc địa chỉ" autocomplete="off" aria-controls="originMatches" aria-autocomplete="list"><div id="originMatches" class="place-matches" hidden></div><small id="originCoord" hidden></small><select id="origin" hidden aria-hidden="true"></select></div>
+              <button type="button" class="icon-control" id="pickO" aria-label="Chọn điểm xuất phát trên bản đồ" title="Chọn điểm xuất phát trên bản đồ">⌖</button>
+            </div>
+            <div class="place-field">
+              <span class="place-dot end-dot" aria-hidden="true"></span>
+              <div class="place-text"><label for="destinationQuery">Điểm đến</label><input id="destinationQuery" type="search" placeholder="Tên địa điểm hoặc địa chỉ" autocomplete="off" aria-controls="destinationMatches" aria-autocomplete="list"><div id="destinationMatches" class="place-matches" hidden></div><small id="destinationCoord" hidden></small><select id="destination" hidden aria-hidden="true"></select></div>
+              <button type="button" class="icon-control" id="pickD" aria-label="Chọn điểm đến trên bản đồ" title="Chọn điểm đến trên bản đồ">⌖</button>
+            </div>
+            <button type="button" class="icon-control swap-control" id="swap" aria-label="Đổi điểm đi và đến" title="Đổi điểm đi và đến">⇅</button>
+          </div>
+          <div class="trip-datetime">
+            <label>Ngày dữ liệu<input type="text" id="serviceDate" value="12/06/2018" readonly title="Ngày lịch sử cố định"></label>
+            <label>Giờ đi<input type="time" lang="vi" id="time" value="07:30" required></label>
+          </div>
+          <div class="presets" aria-label="Ưu tiên hành trình"><button type="button" data-w="40,20,25,15" class="chosen">Cân bằng</button><button type="button" data-w="90,2,4,4">Ưu tiên thời gian</button><button type="button" data-w="10,5,10,75">Ưu tiên chi phí</button><button type="button" data-w="10,10,75,5">Ưu tiên ít đi bộ</button><button type="button" data-w="10,75,10,5">Ưu tiên ít chuyển tuyến</button></div>
+<div class="pareto-choice"><label><input type="checkbox" id="paretoToggle" aria-describedby="paretoHelp"> Lọc Pareto</label><small id="paretoHelp">Chỉ giữ các lộ trình không bị phương án khác vượt trội trên cả bốn tiêu chí.</small></div><button class="primary" id="searchBtn" type="submit">Tìm lộ trình</button><p id="error" class="error" role="alert"></p>
+<details class="advanced"><summary>Tùy chỉnh trọng số TOPSIS</summary><div class="subhead"><h3>Trọng số</h3><span id="sumW">100%</span></div><div id="weights"></div><p class="hint">Trọng số được chuẩn hóa về tổng 100%.</p></details>
+<details class="advanced"><summary>Điều kiện nâng cao &amp; kịch bản</summary><label class="field">Kịch bản mẫu<select id="scenario"></select></label><label class="field">Chuyển tuyến tối đa<select id="transfer"><option value="0">0 lần</option><option value="1">1 lần</option><option value="2" selected>2 lần</option><option value="3">3 lần</option></select></label><div class="fieldrow"><label class="field">Đi bộ tối đa (m)<input type="number" id="walk" min="0" max="5000" step="50" value="1600" required></label><label class="field">Ngân sách (đ)<input type="number" id="fare" min="0" max="100000" step="1000" value="35000" required></label></div><label class="field">Chế độ lịch<select id="schedule"><option value="lai">Lịch nguồn + lịch ước lượng</option><option value="nguon">Chỉ chuyến có trong GTFS</option></select></label><div class="fieldrow"><label class="field">Tìm trạm trong (m)<input type="number" id="radius" min="100" max="1500" step="50" value="600"></label><label class="field">Thời gian tối đa (phút)<input type="number" id="duration" min="15" max="360" step="5" value="180"></label></div></details></form>
+        <p class="historical-note">Dữ liệu tuyến xe buýt phục vụ mô phỏng học thuật, dựa trên dữ liệu lịch sử và ước lượng.</p>
+      </div>
+      <section class="trip-sheet" aria-labelledby="sheetTitle">
+        <button id="sheetToggle" type="button" aria-expanded="true" aria-controls="sheetContent"><span id="sheetTitle">Hành trình</span><span id="resultCount" aria-live="polite">Đang nạp</span></button>
+        <div id="sheetContent"><p id="paretoMode" class="filter-mode"></p>
+          <div id="resultList"></div>
+          <div id="journey" class="journey"></div>
+        </div>
+      </section>
+    </aside>
+    <section class="map-stage" aria-label="Bản đồ hành trình Hà Nội">
+      <div id="map" aria-label="Bản đồ Hà Nội"></div>
+      <div class="map-overlay"><div class="map-caption"><span class="map-online-dot"></span><strong>Bản đồ Hà Nội</strong><span id="mapMode" role="status">Đang tải nền bản đồ</span></div>
+        <details class="map-options"><summary>Lớp bản đồ</summary><div>
+          <label><input type="checkbox" id="onlineMap" checked> Nền chi tiết trực tuyến</label>
+          <label><input type="checkbox" id="showAlternatives"> Tuyến thay thế</label>
+          <label><input type="checkbox" id="showStops"> Trạm trong vùng đang xem</label>
+          <label><input type="checkbox" id="showNetwork"> Mạng tuyến trong vùng</label>
+        </div></details>
+      </div>
+      <div class="map-action-stack"><button type="button" id="zoomIn" title="Phóng to" aria-label="Phóng to">+</button><button type="button" id="zoomOut" title="Thu nhỏ" aria-label="Thu nhỏ">−</button><button type="button" id="fit" title="Xem toàn hành trình" aria-label="Xem toàn hành trình">⌖</button></div>
+      <div id="mapHint" class="map-hint" role="status" hidden></div>
+      <div class="map-legend"><span><b class="legend-bus"></b> Xe buýt</span><span><b class="legend-walk"></b> Đi bộ ước lượng</span><span id="geometryStatus"></span></div>
+      <span id="status" hidden></span><span id="mapRecommendation" hidden></span>
+    </section>
+  </div>
+</div>
+<section id="workflowView" hidden><div class="heading flowHeading"><div><div class="eyebrow">IT4341 · PHÂN TÍCH THUẬT TOÁN</div><h1>Quy trình xử lý</h1><p>Quan sát từng bước thực thi thực tế. Bấm một nút để xem dữ liệu đầu vào và đầu ra.</p></div><div class="flowActions"><button class="outline" id="backUser">Chỉnh yêu cầu</button><button class="outline" id="exportFlow" disabled>Xuất nhật ký</button><button class="primary" id="runFlow">Chạy lại quy trình</button></div></div><div class="flowSummary"><span id="flowState">Chưa chạy</span><span id="flowRequest">Chưa có yêu cầu</span></div><section class="panel flowCanvas" aria-label="Sơ đồ workflow"><div class="flowBoard" id="flowBoard"></div></section><section class="panel flowInspector"><div class="paneltitle"><div><h2 id="inspectTitle">Chi tiết bước xử lý</h2><p class="muted" id="inspectDesc">Chọn một nút trên sơ đồ.</p></div><span id="inspectStatus" class="flowPill">—</span></div><div id="inspectBody" class="inspectBody"></div></section><section class="panel comparison"><div class="paneltitle"><div><h2>So sánh và phân tích TOPSIS</h2><p class="muted">Tất cả tiêu chí đều cần tối thiểu hóa. Điểm q càng lớn thì phương án càng phù hợp.</p></div><button id="export" class="outline" disabled>Xuất kết quả CSV</button></div><div class="tablewrap" id="compare"><p class="empty">Chưa có dữ liệu so sánh.</p></div><details id="calculation" class="calc"><summary>Chi tiết tính toán TOPSIS và thống kê tìm đường</summary><div id="calcBody"></div></details></section></section>
+<footer><span>Nhóm 4 · Hệ trợ giúp quyết định · GV: Trần Đình Khang</span><span>Nguyễn Quang Dũng · Trương Nguyên Minh · Trần Sỹ Nguyên · Phùng Minh Vũ</span></footer><section id="databaseView" hidden class="db-layout">
+  <aside class="db-sidebar">
+    <h2>Bảng dữ liệu</h2>
+    <input type="search" id="dbTableSearch" placeholder="Tìm tên bảng" aria-label="Tìm tên bảng">
+    <div id="dbTables"></div>
+  </aside>
+  <div class="db-main">
+    <header class="db-header"><div><h1>Cơ sở dữ liệu</h1><p>Dữ liệu lịch sử và ước lượng · SQLite chỉ đọc</p></div>
+      <div class="db-tools"><select id="erdMode" aria-label="Phạm vi sơ đồ"><option value="core">Lược đồ nghiệp vụ</option><option value="all">Toàn bộ cơ sở dữ liệu</option></select><button id="dbOverviewButton">Tổng quan</button><button id="dbErdButton">Lược đồ ERD</button></div>
+    </header>
+    <div id="dbNotice" role="status"></div>
+    <section id="dbOverview" hidden></section>
+    <section id="dbErd">
+      <div class="db-tools erd-tools">
+        <button id="erdFit">Vừa màn hình</button><button id="erdReset">Đặt lại</button><button id="erdExpand">Thu gọn cột</button>
+        <button id="erdPng">PNG</button><button id="erdMmd">Mermaid</button>
+      </div>
+      <p class="db-caption" role="status" id="erdScope"></p>
+      <div id="erd" aria-label="Sơ đồ quan hệ thực thể"></div>
+      <p class="db-caption">Kéo bảng để bố trí. Cuộn để thu phóng. Nhãn theo thứ tự số bản ghi cha / con. Chọn một bảng để xem liên kết.</p>
+      <div id="erdDetail"></div>
+    </section>
+    <section id="dbTable" hidden>
+      <div class="db-table-head"><h2 id="dbTableName"></h2><small id="dbTableCount"></small></div>
+      <nav class="db-tools" id="dbTabs" aria-label="Nội dung bảng">
+        <button data-tab="data">Dữ liệu</button><button data-tab="structure">Cấu trúc</button><button data-tab="constraints">Ràng buộc</button><button data-tab="relations">Liên kết</button><button data-tab="sql">Câu lệnh tạo bảng</button>
+      </nav>
+      <div id="dbTableBody"></div>
+      <section id="dbEntity" hidden></section>
+    </section>
+  </div>
+</section></main>
+<dialog id="about"><div class="dialoghead"><h2>Nguồn dữ liệu và giới hạn</h2><button id="closeAbout" class="outline">Đóng</button></div><p>Mạng xe buýt lịch sử lấy từ Hanoi GTFS của World Bank (lịch 2018, CC BY 4.0), kết hợp OSM (cache 18/05/2026, ODbL) và ước lượng. Dữ liệu chưa được xác minh với đơn vị vận hành.</p><p>Các tuyến có phần giao với vùng Vành đai 3 được giữ toàn bộ, kể cả các đoạn bên ngoài. Hình tuyến khớp đường OSM để minh họa, có đoạn dự phòng ước lượng. Tên điểm dừng là nhãn mô tả, không phải tên chính thức.</p><p>Chọn ngày dịch vụ cố định 12/06/2018 để không giả vờ lịch cũ còn hiệu lực. Giá vé lượt lịch sử theo CSDL. Lịch lai bổ sung chuyến theo giãn cách từ các khung ước lượng; chuyển tuyến có đệm 60 giây. Kết nối từ vị trí tự chọn đến trạm là khoảng cách Haversine × 1,3; kết nối giữa các trạm lấy từ CSDL, đều là ước lượng.</p><p>Định tuyến đa tiêu chí theo vòng, mỗi vòng là một lượt lên xe; tối đa một liên kết đi bộ giữa hai lượt lên xe. Giữ tối đa 10 nhãn không bị vượt trội tại mỗi điểm dừng mỗi vòng trong chế độ đa dạng. TOPSIS xếp hạng trên tập khả thi được chọn sau bước lọc tùy chọn, không cam kết liệt kê tất cả lộ trình tối ưu toàn cục.</p><p>Nguồn: <a href="https://datacatalog.worldbank.org/search/dataset/0038236/hanoi-vietnam-general-transit-feed-specification-gtfs" target="_blank" rel="noopener">World Bank Hanoi GTFS</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap và ODbL</a>. Xem reports/FINAL_REPORT.md trong project.</p></dialog>
+<script src="/vendor/leaflet/leaflet.js"></script><script src="/navigation-map.js"></script><script src="/places.js"></script><script src="/vendor/cytoscape/cytoscape.min.js"></script><script src="/database.js"></script><script src="/app.js"></script></body></html>

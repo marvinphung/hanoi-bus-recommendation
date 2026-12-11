@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-08T14:34:06+00:00",
+  "results": {
+    "wb_hanoi_gtfs_md": {
+      "status": "cached",
+      "local_dir": "data/raw/gtfs/hanoi_gtfs_md"
+    },
+    "wb_hanoi_gtfs_am": {
+      "status": "cached",
+      "local_dir": "data/raw/gtfs/hanoi_gtfs_am"
+    },
+    "wb_hanoi_gtfs_pm": {
+      "status": "unavailable"
+    },
+    "osm_overpass_roads_2026_05_18": {
+      "status": "cached",
+      "local_dir": "data/raw/osm",
+      "files_ok": 4
+    }
+  }
+}
